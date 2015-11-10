@@ -15,17 +15,16 @@
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
 <p>     залежно від параметра, результат буде згруповано по днях, тижях, місяцях, або роках.
 <li><code> by: str,</li></code>
- 
-<p><code>{"turnover"</code>: Оборот,</p>
-<p><code> "qty"</code>: Кількість проданих товарів,</p>
+<br><p><code>{"turnover"</code>: Оборот,</p>
+<p><code>"qty"</code>: Кількість проданих товарів,</p>
 <code>"stock_qty"</code>: Кількість товарів на залишку,
-<p><code> "profit"</code>: прибуток,</p>
+<p><code>"profit"</code>: прибуток,</p>
 <p><code>"stock_value"</code>: собівартість товарів на залишку,</p>
-<p><code> "sold_product_value"</code>: собівартість проданих товарів,</p>
-<code> default: "turnover"}</code>: поле, по якому хочемо отримати результат вибірки.
+<p><code>"sold_product_value"</code>: собівартість проданих товарів,</p>
+<code>default:"turnover"}</code>: поле, по якому хочемо отримати результат вибірки.
 
-<div><li><code>show: str,</div></li></code>
-<p><code>{"name": &#60;category_name&#62;</code>для назв колонок,</p>
+<li><code>show: str,</div></li></code>
+<br><p><code>{"name": &#60;category_name&#62;</code>для назв колонок,</p>
 <p><code> "id"&#60;:category_id&#62;</code> для назв колонок,</p>
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code>для назв колонок,</p>
 <p><code> default:"name"</code></p></ul>
@@ -59,7 +58,7 @@
 </table>
     <p><b>Examples:</b>
 <p><code>dw = datawiz.DW()</p></code>
-<p><code> dw.get_categories_sale(categories = [50599, 50600, "sum"],by='turnover',</p></code>
+<p><code>dw.get_categories_sale(categories = [50599, 50600, "sum"],by='turnover',</p></code>
 <p><code>shops = [305, 306, 318, 321],</p></code>
 <p><code>date_from = datetime.date(2015, 8, 9),</p></code>
 <p><code>date_to = datetime.date(2015, 9, 9),</p></code>
