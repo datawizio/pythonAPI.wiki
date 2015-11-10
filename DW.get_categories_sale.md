@@ -1,5 +1,5 @@
 
-<h1>get_categories_sale(self, **kwargs) &ndash;Повертає продажі по категоріях.</h1>
+<h3>get_categories_sale(self, **kwargs) &ndash;Повертає продажі по категоріях.</h3>
 <p><b>Parameters:</b>
 
 <ul>
