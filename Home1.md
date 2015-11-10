@@ -1,1 +1,1 @@
-`get_category(self, category_id=None)` Повертає категорію,або дерево категорій
+[DW.get_category(self, category_id=None)](https://github.com/datawizio/pythonAPI) Повертає категорію
