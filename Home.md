@@ -1,1 +1,1 @@
-DW.get_categories_sale Повертає дані по продажах заданих категорій за вказаний час
+[DW.get_categories_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_sale) Повертає дані по продажах заданих категорій за вказаний час
