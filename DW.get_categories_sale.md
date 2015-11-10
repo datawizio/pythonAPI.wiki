@@ -1,5 +1,5 @@
 
-<h1>get_categories_sale(self, **kwargs)</h1>
+<h1>get_categories_sale(self, **kwargs) &ndash;Повертає продажі по категоріях.</h1>
 <p><b>Parameters:</b>
 
 <ul>
@@ -57,7 +57,7 @@
     <p><b>Examples</b>
 <div><code>dw = datawiz.DW()</code>
 <div><code> dw.get_categories_sale(categories = [50599, 50600, "sum"],by='turnover',</code>
-<div>,code>shops = [305, 306, 318, 321],</code>
+<div><code>shops = [305, 306, 318, 321],</code>
 <div><code>date_from = datetime.date(2015, 8, 9),</code>
 <div><code>date_to = datetime.date(2015, 9, 9),</code>
 <div><code>interval = datawiz.WEEKS)</code>
