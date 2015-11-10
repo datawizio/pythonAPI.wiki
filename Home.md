@@ -1,1 +1,2 @@
 [DW.get_categories_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_sale) Повертає дані по продажах заданих категорій за вказаний час
+[DW.get_category](https://github.com/datawizio/pythonAPI/wiki/get_category(self,-category_id=None)) Повертає категорію, або дерево категорій
