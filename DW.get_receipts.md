@@ -22,7 +22,7 @@
            ],
            де cartitems залежить від аргумента type
            Для type = "full" :
-       
+     
            [
                {
                    "product_id": <product_id>,
