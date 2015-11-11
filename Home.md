@@ -1,9 +1,9 @@
-[DW.get_categories_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_sale) Повертає дані по продажах заданих категорій за вказаний час
-<p>[DW.get_category](https://github.com/datawizio/pythonAPI/wiki/DW.get_category) Повертає категорію або дерево категорій
-<p>[DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info#get_client_info) Надає інформацію про клієнта
-<p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари для категорій або продуктів.
-<p>[DW.get_product](https://github.com/datawizio/pythonAPI/wiki/DW.get_product) Повертає інформацію про продукт продукт.
-<p>[DW.get_products_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_sale) Повертає продажі по продукту. Показує кількість продажів обраного продукт, його частку в обороті магазину, частоту потрапляння в чеки.
+[DW.get_categories_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_sale) Повертає дані по продажах заданих категорій за вказаний період. Показує оборот товару за вказаний період, кількість проданого товару за обраний проміжок часу, залишок товару на складі у обраний період, його собівартість. Результат групується по днях, тижнях, місяцях, роках.
+<p>[DW.get_category](https://github.com/datawizio/pythonAPI/wiki/DW.get_category) Повертає категорію або дерево категорій.Показує назву обраної каткгорії,список товарів,які до неї входять, а також батьківську та дочірню категорії.
+<p>[DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info#get_client_info) Надає інформацію про клієнта. Показує ім'я клієнта,назви магазинів його мережі,дані від моменту реєстрації першого чеку до  моменту реєстрації останнього чеку по всіх магазинах мережі клієнта.
+<p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари категорій та товарів, достовірність і підтримку кожної пари. 
+<p>[DW.get_product](https://github.com/datawizio/pythonAPI/wiki/DW.get_product) Повертає інформацію про товар.
+<p>[DW.get_products_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_sale) Повертає продажі по товарах. Показує кількість продажів обраного товару, його частку в обороті магазину, частоту потрапляння в чеки.
 <p>[DW.get_receipt](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipt) Повертає інформацію по чеку. Показує список товарів у чеку,найменування та вартість кожного товару, загальну суму покупки та час її здійснення.
 <p>[DW.get_receipts](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipts) Повертає інформацію по чеках.Показує список товарів у кожному чеку, найменування та вартість товару в кожному окремому чеку, загальну суму покупки та час її здійснення зафіксовану на кожному чеку із масиву вибраного для аналізу.
 <p>[DW. get_shops](https://github.com/datawizio/pythonAPI/wiki/DW.-get_shops) Повертає інформацію по магазину. Показує назву магазину, його адресу, розташування на карті та координати.
