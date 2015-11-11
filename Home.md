@@ -7,3 +7,4 @@
 <p>[DW.get_receipt](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipt) Повертає інформацію по чеку. Показує список товарів у чеку,найменування та вартість кожного товару, загальну суму покупки та час її здійснення.
 <p>[DW.get_receipts](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipts) Повертає інформацію по чеках.Показує список товарів у кожному чеку, найменування та вартість товару в кожному окремому чеку, загальну суму покупки та час її здійснення зафіксовану на кожному чеку із масиву вибраного для аналізу.
 <p>[DW. get_shops](https://github.com/datawizio/pythonAPI/wiki/DW.-get_shops) Повертає інформацію по магазину. Показує назву магазину, його адресу, розташування на карті та координати.
+<p>[DW.id2name](https://github.com/datawizio/pythonAPI/wiki/DW.id2name) Повертає імена категорій або продуктів.
