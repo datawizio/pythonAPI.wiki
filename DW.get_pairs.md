@@ -1,4 +1,4 @@
-get_pairs(self, **kwargs)
+get_pairs
  Parameters:
  |      ------------
  |      date_from: datetime
