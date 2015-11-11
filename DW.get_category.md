@@ -1,4 +1,4 @@
-<h3> get_category(self, category_id=None)</h3>
+<h3> get_category</h3>
 <p><b>Parameters:</b></p>
     
 <p><code>category_id: int, default:None</code></p>
