@@ -59,9 +59,10 @@
     <p><b>Examples:</b>
 <pre><code>dw = datawiz.DW()
 dw.get_categories_sale(categories = [50599, 50600, "sum"],by='turnover',
-shops = [305, 306, 318, 321],
+                       shops = [305, 306, 318, 321],
 date_from = datetime.date(2015, 8, 9),
 date_to = datetime.date(2015, 9, 9)
-interval = datawiz.WEEKS)</pre></code>
+interval = datawiz.WEEKS)
+</code></pre>
 <p>
      Повертає дані обороту по категоріях з id [50599, 50600], з 9-8-2015 по 9-9-2015 по магазинах [305, 306, 318, 321], згрупованні по тижнях.</p>
