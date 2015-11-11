@@ -4,4 +4,4 @@
 <p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари для категорій або продуктів.
 <p>[DW.get_product](https://github.com/datawizio/pythonAPI/wiki/DW.get_product) Повертає інформацію про продукт продукт.
 <p>[DW.get_products_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_sale) Повертає продажі по продукту. Показує кількість продажів обраного продукт, його частку в обороті магазину, частоту потрапляння в чеки.
-<p>[DW.get_receipt](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipt) Повертає інформацію по чеку.Показує список соварів у чеку,вартість клжного товару,загальну суму покупки та час її здійснення.
+<p>[DW.get_receipt](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipt) Повертає інформацію по чеку.Показує список соварів у чеку,вартість кожного товару, загальну суму покупки та час її здійснення.
