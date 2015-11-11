@@ -12,8 +12,8 @@
 <p><code> pair_by: str, ["category", "product"], default: "category"</code> побудова пар для категорій чи продуктів.
 <p><code>map: int, default: 1 </code>на якому рівні рахувати супутні товари.
 <p><code>show: str, ['id', 'name', 'both'], default: 'id'</code> показувати id, ім’я, або обидва параметри.</p>     <p><b>Returns:</p></b>
-Повертає об’єкт DataFrame з результатами вибірки
-<p>Для параметра show = "id"</p>
+<p>Повертає об’єкт DataFrame з результатами вибірки.</p>
+<p>Для параметра show = "id".</p>
 <table>
     <tr>
         <td> 0 name</td>
@@ -57,4 +57,4 @@ dw.get_pairs(date_from = datetime.date(2015, 10, 1),
 <ul>date_to = datetime.date(2015, 10, 3),
 category_id = 50601,
 show = 'both')</ul></pre></code>
-Побудувати пари за період 2015, 10, 1 - 2015, 10, 3 для категорії 50601,показати id та ім’я категорій.
+<p>Побудувати пари за період 2015, 10, 1 - 2015, 10, 3 для категорії 50601,показати id та ім’я категорій.</p>
