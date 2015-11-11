@@ -14,17 +14,17 @@
 Якщо ж заданий тільки один з параметрів то замість іншого буде використанно перший або останій день відповідно існування магазину.</p></i>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
 <p>     залежно від параметра, результат буде згруповано по днях, тижях, місяцях, або роках.
-<li><code> by: str,</li></code>
-<br><p><code>{"turnover"</code>: Оборот,</p>
+<li><code>by: str,</li></code>
+<ul><p><code>{"turnover"</code>: Оборот,</p>
 <p><code>"qty"</code>: Кількість проданих товарів,</p>
 <code>"stock_qty"</code>: Кількість товарів на залишку,
 <p><code>"profit"</code>: прибуток,</p>
 <p><code>"stock_value"</code>: собівартість товарів на залишку,</p>
 <p><code>"sold_product_value"</code>: собівартість проданих товарів,</p>
-<code>default:"turnover"}</code>: поле, по якому хочемо отримати результат вибірки.
+<code>default:"turnover"}</code>: поле, по якому хочемо отримати результат вибірки.</ul>
 
-<li><code>show: str,</div></li></code>
-<br><p><code>{"name": &#60;category_name&#62;</code>для назв колонок,</p>
+<li><code>show:str,</li></code>
+<ul><code>{"name": &#60;category_name&#62;</code>для назв колонок,
 <p><code> "id"&#60;:category_id&#62;</code> для назв колонок,</p>
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code>для назв колонок,</p>
 <p><code> default:"name"</code></p></ul>
