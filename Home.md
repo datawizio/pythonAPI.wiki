@@ -9,3 +9,4 @@
 <p>[DW. get_shops](https://github.com/datawizio/pythonAPI/wiki/DW.-get_shops) Повертає інформацію по магазину. Показує назву магазину, його адресу, розташування на карті та координати.
 <p>[DW.id2name](https://github.com/datawizio/pythonAPI/wiki/DW.id2name) Повертає імена категорій або продуктів.
 <p>[DW.name2id](https://github.com/datawizio/pythonAPI/wiki/DW.name2id) Повертає id категорій або продуктів.
+<p>[DW.search](https://github.com/datawizio/pythonAPI/wiki/DW.search) Пошук по назвах категорій або продуктів.
