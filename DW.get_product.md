@@ -13,5 +13,5 @@
            "unit_name": <unit_name>
        }
 <p><b>Examples:</b></p>
-<p>dw = datawiz.DW()</p>
-<p>dw.get_product(2280001)</p>
+<pre><code>dw = datawiz.DW()
+dw.get_product(2280001)<code></pre>
