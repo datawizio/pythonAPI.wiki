@@ -22,7 +22,7 @@
                      <code>"stock_value"</code>: собівартість товарів на залишку,
                      <code>"sold_product_value"</code>: собівартість проданих товарів,
                      <code>"self_price_per_product"</code>: ціна за одиницю товару,
-                     <code>default: "turnover"}</code> поле, по якому хочемо отримати результат вибірки.
+                     <code>default: "turnover"}</code>поле, по якому хочемо отримати результат вибірки.
 </pre>
 
 <p><li><code>show: str,</code></li></p>
