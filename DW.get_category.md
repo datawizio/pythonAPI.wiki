@@ -20,7 +20,7 @@
            "parent_category_name": <parent_category_name>
        }
 <p><b>Example:</b></p>
-<p><code>dw = datawiz.DW()</code></p>
-<p><code>dw.get_category(51171)</code></p>
+<pre><code>dw = datawiz.DW()
+dw.get_category(51171)</code></pre>
    
  
