@@ -22,7 +22,9 @@
 <p><code>"profit"</code>: прибуток,</p>
 <p><code>"stock_value"</code>: собівартість товарів на залишку,</p>
 <p><code>"sold_product_value"</code>: собівартість проданих товарів,</p>
-<code>default:"turnover"}</code>: поле, по якому хочемо отримати результат вибірки.</ul>
+<code>default:"turnover"}</code>: 
+<p>поле, по якому хочемо отримати результат вибірки.</p>
+</ul>
 
 <li><code>show:str,</li></code>
 <ul><code>{"name": &#60;category_name&#62;</code>для назв колонок,
