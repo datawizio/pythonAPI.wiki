@@ -14,15 +14,15 @@
 <p>Якщо ж заданий тільки один з параметрів то замість нього буде використанно перший або останій день існування магазину.</p>
 <p><code>interval: str,{"days","months","weeks","years", default: "days" }</code> залежно від параметра, результат буде згруповано по днях, тижях, місяцях, або роках.</p>
 <p><li><code>by: str,</li></code></p>
-<pre>                     <code>{"turnover"</code>: Оборот,
+<pre>                     <code>{"turnover":</code> оборот,
                      <code>"qty":</code> кількість проданих товарів,
-                     <code>"stock_qty"</code>: кількість товарів на залишку,
-                     <code>"receipts_qty"</code>: кількість чеків,
-                     <code>"profit"</code>: прибуток,
-                     <code>"stock_value"</code>: собівартість товарів на залишку,
-                     <code>"sold_product_value"</code>: собівартість проданих товарів,
-                     <code>"self_price_per_product"</code>: ціна за одиницю товару,
-                     <code>default: "turnover"}</code>поле, по якому хочемо отримати результат вибірки.
+                     <code>"stock_qty":</code> кількість товарів на залишку,
+                     <code>"receipts_qty":</code> кількість чеків,
+                     <code>"profit":</code> прибуток,
+                     <code>"stock_value":</code> собівартість товарів на залишку,
+                     <code>"sold_product_value":</code> собівартість проданих товарів,
+                     <code>"self_price_per_product":</code> ціна за одиницю товару,
+                     <code>default:"turnover"}</code>поле, по якому хочемо отримати результат вибірки.
 </pre>
 
 <p><li><code>show: str,</code></li></p>
@@ -67,4 +67,4 @@ dw.get_products_sale(products = [2833024, 2286946, 'sum'],by='turnover',</code>
                               date_from = datetime.date(2015, 8, 9), 
                               date_to = datetime.date(2015, 9, 9),
                               interval = datawiz.WEEKS)</pre>
-<p>Повертає дані по обороту товараів з id [2833024, 2286946], з 9-8-2015 по 9-9-2015 по магазинах  [305, 306, 318, 321], згруповані по тижнях.</p>
+<p>Повертає дані по обороту товараів з id [2833024, 2286946], з 9.8.2015 по 9.9.2015 по магазинах  [305, 306, 318, 321], згруповані по тижнях.</p>
