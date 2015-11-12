@@ -6,7 +6,7 @@
 <p>Список id.</p>
 <p><li><code>typ: str {'category', 'products'}, default: "category"</code></li></p>
 <br/>
-<p>Тип id (для категорій, чи продуктів).</p>
+<p>Тип id (для категорій, чи товарів).</p>
 </ul>
 <p><b>Returns:</b></p>
 <p>Повертає словник де ключами є id, а значеннями імена.</p>
