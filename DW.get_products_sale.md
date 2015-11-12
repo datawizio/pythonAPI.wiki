@@ -61,8 +61,8 @@
  </tr>
 </table>
 <p><b>Examples:</b></p>
-<p><code>dw = datawiz.DW()</code></p>
-<pre><code>dw.get_products_sale(products = [2833024, 2286946, 'sum'],by='turnover',</code>
+<pre><code>dw = datawiz.DW()</code>
+dw.get_products_sale(products = [2833024, 2286946, 'sum'],by='turnover',</code>
                               shops = [305, 306, 318, 321], 
                               date_from = datetime.date(2015, 8, 9), 
                               date_to = datetime.date(2015, 9, 9),
