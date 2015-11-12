@@ -27,9 +27,9 @@
 </ul>
 
 <li><code>show:str,</li></code>
-<ul><code>{"name": &#60;category_name&#62;</code>для назв колонок,
+<ul><code>{"name": &#60;category_name&#62;</code> для назв колонок,
 <p><code> "id"&#60;:category_id&#62;</code> для назв колонок,</p>
-<p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code>для назв колонок,</p>
+<p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code> для назв колонок,</p>
 <p><code> default:"name"</code></p></ul>
 <p><b> Returns:</b>
 <p>Повертає об’єкт DataFrame з результатами вибірки.
