@@ -13,7 +13,7 @@
 <li><code> price_to: int, default:10000 </code><p>ціна до.</li></p>
 <li><code> pair_by: str, ["category", "product"], default: "category"</code><p> побудова пар для категорій чи продуктів.</li></p>
 <li><code>map: int, default: 1 </code><p>на якому рівні рахувати супутні товари.</li></p>
-<li><code>show: str, ['id', 'name', 'both'], default: 'id'</code><p> показувати id, ім’я, або обидва параметри</li></p>
+<li><code>show: str, ['id', 'name', 'both'], default: 'id'</code><p> показувати id, ім’я або обидва параметри</li></p>
 </ul>
 
 <p><b>Returns:</b></p>
@@ -36,7 +36,7 @@
     </tr>
 </table>
  <p> ... </p>
-<p>Для параметра show = "both"</p>
+<p>Для параметра show = "both".</p>
 <table>
     <tr>
         <td>0 name</td>
@@ -55,11 +55,11 @@
         <td>&#60;data&#62;</td>
     </tr>
 </table>
-<p>При pair_by = "category", функція будує пари для категорій (або категорії, указаної в category_id),pair_by = "product" - для продуктів (або продукта, указаного в product_id).</p>
+<p>При pair_by = "category", функція будує пари для категорій (або категорії, указаної в category_id), pair_by = "product" - для товарів (або товару, указаного в product_id).</p>
 <p><b>Examples:</p></b>
 <pre><code>dw = datawiz.DW()
 dw.get_pairs(date_from = datetime.date(2015, 10, 1),
 <ul>date_to = datetime.date(2015, 10, 3),
 category_id = 50601,
 show = 'both')</ul></pre></code>
-<p>Побудувати пари за період 2015, 10, 1 - 2015, 10, 3 для категорії 50601,показати id та ім’я категорій.</p>
+<p>В результаті отримали пари за період з 2015.10.1 по 2015.10.3 для категорії 50601, показали id та ім’я категорій.</p>
