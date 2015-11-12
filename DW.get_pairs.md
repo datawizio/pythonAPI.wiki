@@ -1,18 +1,20 @@
 <h3>get_pairs &#8211; повертає пари для категорій або продуктів.</h3>
 <p><i>Повертає пари категорій та товарів, достовірність і підтримку кожної пари.</i></p>
 <p><b>Parameters:</b></p>
-<li><code>date_from: datetime</code></li> початкова дата періоду побудови пар.
-<li><code>date_to: datetime</code></li> кінцева дата періоду побудови пар.
-<li><code>shops: int, list</code></li> id магазину або список магазинів.
-<li><code>hours: list [&#60;0...23&#62;, &#60;0...23&#62;, ...]</code></li>години.
-<li><code>week_day:  int&#60;0...6&#62;, default: "all"</code></li>день тижня.
-<li><code>product_id: int</code>,</li> id продукта.
-<li><code>category_id: int </code></li.id категорії.
-<li><code> price_from: int, defaul:0</code></li>ціна від.
-<li><code> price_to: int, default:10000 </code></li>ціна до.
-<li><code> pair_by: str, ["category", "product"], default: "category"</code></li> побудова пар для категорій чи продуктів.
-<li><code>map: int, default: 1 </code></li>на якому рівні рахувати супутні товари.
-<li><code>show: str, ['id', 'name', 'both'], default: 'id'</code></li> показувати id, ім’я, або обидва параметри.
+<ul>
+<li><code>date_from: datetime</code><p>початкова дата періоду побудови пар.</li></p>
+<li><code>date_to: datetime</code><p>кінцева дата періоду побудови пар.</li></p>
+<li><code>shops: int, list</code></li><p>id магазину або список магазинів.</li></p>
+<li><code>hours: list [&#60;0...23&#62;, &#60;0...23&#62;, ...]</code><p>години.</li></p>
+<li><code>week_day:  int&#60;0...6&#62;, default: "all"</code><p>день тижня.</li></p>
+<li><code>product_id: int</code><p>id продукта.</li></p>
+<li><code>category_id: int </code><p>id категорії.</li></p>
+<li><code> price_from: int, defaul:0</code><p>ціна від.</li></p>
+<li><code> price_to: int, default:10000 </code><p>ціна до.</li></p>
+<li><code> pair_by: str, ["category", "product"], default: "category"</code><p> побудова пар для категорій чи продуктів.</li></p>
+<li><code>map: int, default: 1 </code><p>на якому рівні рахувати супутні товари.</li></p>
+<li><code>show: str, ['id', 'name', 'both'], default: 'id'</code><p> показувати id, ім’я, або обидва параметри</li></p>
+</ul>
 
 <p><b>Returns:</b></p>
 <p>Повертає об’єкт DataFrame з результатами вибірки.</p>
