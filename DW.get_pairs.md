@@ -8,8 +8,8 @@
 <li><code>week_day:  int&#60;0...6&#62;, default: "all"</code></li>день тижня.
 <li><code>product_id: int</code>,</li> id продукта.
 <li><code>category_id: int </code></li.id категорії.
-<li><code> price_from: int, defaul:</code></li> 0 ціна від.
-<li><code> price_to: int, default: </code></li>10000 ціна до.
+<li><code> price_from: int, defaul:0</code></li>ціна від.
+<li><code> price_to: int, default:10000 </code></li>ціна до.
 <li><code> pair_by: str, ["category", "product"], default: "category"</code></li> побудова пар для категорій чи продуктів.
 <li><code>map: int, default: 1 </code></li>на якому рівні рахувати супутні товари.
 <li><code>show: str, ['id', 'name', 'both'], default: 'id'</code></li> показувати id, ім’я, або обидва параметри.
