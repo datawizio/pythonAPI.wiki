@@ -1,10 +1,9 @@
 <h3>name2id &#8211; повертає ідентифікатор категорій або товарів.</h3>
 </p><b>Parameters:</b></p>
-
-       name_list: list [<int>, <int>, <int>, ...]
-       Список імен
-       typ: str ['category', 'products'], default: "category"
-       Тип імен (для категорій, чи продуктів)
+<p><li><code>name_list: list [&#60;int&#62;, &#60;int&#62;, &#60;int&#62;, ...],</code></li></p>
+<p>Список імен.</p>
+<p><li><code>typ: str ['category', 'products'], default: "category"</code></li></p>
+<p>Тип імен (для категорій, чи продуктів).</p>
 <p><b>Returns:</b></p>
 <p>Повертає словник, де ключами є імена, а значеннями id</p>
        {'<category_name>': <category_id>
