@@ -12,7 +12,7 @@
 <p>Якщо ж заданий тільки один з параметрів, то замість нього буде використанно перший або останій день існування магазину.</p>
 <p><code>type: str, {'full', 'short'}</code> Тип виводу товарів в чеку <code>default: 'full'</code>
 <p><code>loyalty: int, list</code>id клієнта або список іd клієнтів програми лояльності</p>
-<p><code>only_loyalty: bool</code>Якщо True, повертає тільки чеки клієнтів програми лояльності<code>default: False</code></p>
+<p><code>only_loyalty: bool, default: False</code>Якщо <code>True</code>, повертає тільки чеки клієнтів програми лояльності<code></code></p>
 <p><b>Returns:</b></p>
 <p>Повертає список з чеками.</p>
            [
