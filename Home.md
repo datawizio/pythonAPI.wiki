@@ -11,3 +11,5 @@
 <p>[DW.id2name](https://github.com/datawizio/pythonAPI/wiki/DW.id2name) Повертає імена категорій або товарів.
 <p>[DW.name2id](https://github.com/datawizio/pythonAPI/wiki/DW.name2id) Повертає ідентифікатор категорій або товарів.
 <p>[DW.get_parent](https://github.com/datawizio/pythonAPI/wiki/DW.get_parent) Повертає батьківські категорії певного рівня
+<p>[DW.get_loyalty_customer](https://github.com/datawizio/pythonAPI/wiki/DW.get_loyalty_customer) 
+Повертає дані по клієнтах програми лояльності
