@@ -14,7 +14,7 @@
 або шлях до файлу *.csv
 
 ####Params
-- `columns: list, default: ['cashier_id', 'name']`
+- `columns: list, default: ['cashier_id', 'name']`   
 Упорядкований список колонок таблиці в файлі *.csv
 - `splitter: str, default: ";"`   
 Розділювач даних в файлі *.csv
