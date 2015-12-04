@@ -13,7 +13,7 @@
 ```
 або шлях до файлу *.csv
 
-####Parameters
+####Parameters:
 - `columns: list, default: ['cashier_id', 'name']`   
 Упорядкований список колонок таблиці в файлі *.csv
 - `splitter: str, default: ";"`   
@@ -21,7 +21,7 @@
 - `skip_chunks: int, default: 0`   
 Кількість блоків даних, які необхідно пропустити
 
-####Examples
+####Examples:
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_cashiers('/home/user/cashiers.csv', skip_chunks=2)
