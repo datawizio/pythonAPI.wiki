@@ -1,4 +1,4 @@
-####Up_DW.upload_categories - відправляє на сервер дані категорій
+####Up_DW.upload_categories - відправляє на сервер дані категорій.
 
 Приймає список об’єктів категорії в форматі
 
@@ -14,7 +14,7 @@
 ```
 або шлях до файлу *.csv
 
-####Params
+####Parameters:
 - `columns: list, default: ['category_id', 'name', 'parent_id']`   
 Упорядкований список колонок таблиці в файлі *.csv
 - `splitter: str, default: ";"`   
@@ -22,7 +22,7 @@
 - `skip_chunks: int, default: 0`   
 Кількість блоків даних, які необхідно пропустити
 
-####Examples
+####Examples:
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_categories('/home/user/categories.csv', skip_chunks=2)
