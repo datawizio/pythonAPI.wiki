@@ -1,6 +1,6 @@
 ### **DW.get_parent** - повертає батьківські категорії певного рівня
 
-**Params**
+**Parameters**
 * `categories: int, list`
 id категорії або список категорій
 * `level: int,default:1`
