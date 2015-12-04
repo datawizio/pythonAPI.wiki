@@ -1,4 +1,6 @@
-####Up_DW.upload_terminals - відправляє на сервер дані терміналів
+####Up_DW.upload_terminals - відправляє на сервер дані терміналів.
+
+Відправляє на сервер інформацію про термінали.
 
 Приймає список об’єктів терміналу
 
@@ -12,17 +14,19 @@
             ...
         ]
 ```
-або шлях до файлу *.csv
+або шлях до файлу *.csv.
 
-####Params
+####Parameters:
 - `columns: list, default: ['terminal_id', 'shop_id', 'name']`   
-Упорядкований список колонок таблиці в файлі *.csv
-- `splitter: str, default: ";"`   
-Розділювач даних в файлі *.csv
-- `skip_chunks: int, default: 0`   
-Кількість блоків даних, які необхідно пропустити
+Упорядкований список колонок таблиці в файлі *.csv.
 
-####Examples
+- `splitter: str, default: ";"`   
+Розділювач даних в файлі *.csv.
+
+- `skip_chunks: int, default: 0`   
+Кількість блоків даних, які необхідно пропустити.
+
+####Examples:
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_terminals('/home/user/terminals.csv', skip_chunks=2)
