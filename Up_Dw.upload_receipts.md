@@ -25,6 +25,8 @@
 ```
 <p>або шлях до файлу *.csv</p>
 
+####Parameters:
+
 - `columns: list,`   
 ``` 
 default: [
