@@ -1,4 +1,6 @@
-####Up_DW.upload_loyalty_client_info - відправляє на сервер дані клієнтів програми лояльності
+####Up_DW.upload_loyalty_client_info - відправляє на сервер дані клієнтів програми лояльності.
+
+_Відправляє на сервер інформацію про клієнтів програми лояльності._
 
 Приймає список об’єктів клієнта
 
@@ -15,7 +17,7 @@
 ```
 або шлях до файлу *.csv
 
-####Params
+####Parameters:
 - `columns: list,`   
 ```
  default: 
@@ -31,13 +33,15 @@
                            'email'
                            ]
 ```  
-Упорядкований список колонок таблиці в файлі *.csv
-- `splitter: str, default: ";"`   
-Розділювач даних в файлі *.csv
-- `skip_chunks: int, default: 0`   
-Кількість блоків даних, які необхідно пропустити
+Упорядкований список колонок таблиці в файлі *.csv.
 
-####Examples
+- `splitter: str, default: ";"`   
+Розділювач даних в файлі *.csv.
+
+- `skip_chunks: int, default: 0`   
+Кількість блоків даних, які необхідно пропустити.
+
+####Examples:
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_loyalty_client_info('/home/user/clients.csv', skip_chunks=2)
