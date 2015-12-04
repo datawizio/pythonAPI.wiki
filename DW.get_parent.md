@@ -17,9 +17,8 @@ id категорії або список категорій
 <category_id>: <parent_category_id>
 ...
 }`
-***
 
-**Examples**
+**Examples:**
 ```
 dw = datawiz.DW() 
 dw.get_parent([34555, 34556], level=2)
