@@ -13,7 +13,7 @@
 ```
 або шлях до файлу *.csv
 
-####Params
+####Parameters
 - `columns: list, default: ['cashier_id', 'name']`   
 Упорядкований список колонок таблиці в файлі *.csv
 - `splitter: str, default: ";"`   
