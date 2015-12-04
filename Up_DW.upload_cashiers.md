@@ -13,7 +13,7 @@ _Відправляє на сервер інформацію про касирі
             ...
         ]
 ```
-Aбо шлях до файлу *.csv
+Aбо шлях до файлу *.csv.
 
 ####Parameters:
 - `columns: list, default: ['cashier_id', 'name']`   
