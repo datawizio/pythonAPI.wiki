@@ -17,7 +17,7 @@
 `cardno: str, list`
 <p>номер карти клієнта або список номерів</p>
 
-####Returns
+####Returns:
 Повертає об’єкт DataFrame з результатами вибірки
 <table>
 <tr><td></td><td>last_visit</td><td>spend</td><td>number_visits</td><td>shop_name1</td><td>...</td><td>shop_nameN</td></tr>
