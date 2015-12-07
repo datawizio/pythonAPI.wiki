@@ -24,6 +24,6 @@
 ```
 <p><b>Example:</b></p>
 <pre><code>dw = datawiz.DW()
-dw.get_category(51171)</code></pre>
+dw.get_category(categories = [51171, 51172])</code></pre>
    
  
