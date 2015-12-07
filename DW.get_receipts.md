@@ -10,7 +10,7 @@
 </ul>
 <p>Якщо проміжок <code>[date_from, date_to]</code> не заданий, вибірка буде за весь час існування магазину.</p>
 <p>Якщо ж заданий тільки один з параметрів, то замість нього буде використанно перший або останій день існування магазину.</p>
-<p><code>type: str, {'full', 'short'}</code> Тип виводу товарів в чеку <code>default: 'full'</code>
+<p><code>type: str, {'full', 'short', 'info'}</code> Тип виводу товарів в чеку <code>default: 'full'</code>
 <p><code>loyalty: int, list</code>id клієнта або список іd клієнтів програми лояльності</p>
 <p><code>only_loyalty: bool, default: False</code><br/>Якщо <code>True</code>, повертає тільки чеки клієнтів програми лояльності<code></code></p>
 <p><b>Returns:</b></p>
@@ -48,7 +48,14 @@
            ]
        
            для type = "short"
-               [<product1_id>, <product2_id>, ... , <productN_id>]
+               [<product1_id>, <product2_id>, ... , <productN_id>]</code>   
+
+<p>для <code>type = "info"</code> функція повертає об’єкт DataFrame у вигляді</p>
+<table>
+<tr><td>date</td><td>loyalty_id</td><td>receipt_id</td><td>turnover</td></tr>
+<tr><td>&lt;date&gt;</td><td>&lt;loyalty_id&gt;</td><td>&lt;receipt_id&gt;</td><td>&lt;turnover&gt;</td></tr>
+</table>
+
 <p><b>Examples:</b></p>
        dw = datawiz.DW()
        dw.get_receipts(categories = [50599, 50600],
