@@ -17,13 +17,16 @@ _Повертає дані по клієнтах програми лояльно
 `loyalty_id: int, list`
 <p>Іd клієнта або список id.</p>
 `cardno: str, list`
-<p>Номер карти клієнта або список номерів.</p>
+<p>Номер карти клієнта або список номерів.</p>   
+`type: str, {"loyalty_id", "cardno", "name"}, default: loyalty_id`   
+<p>Тип ідентифікатора клієнта (id, номер карти, або ім’я)</p>
 
 ####Returns:
 Повертає об’єкт DataFrame з результатами вибірки.
 <table>
-<tr><td></td><td>last_visit</td><td>spend</td><td>number_visits</td><td>shop_name1</td><td>...</td><td>shop_nameN</td></tr>
+<tr><td>loyalty_id</td><td>last_visit</td><td>spend</td><td>number_visits</td><td>shop_name1</td><td>...</td><td>shop_nameN</td></tr>
 <tr><td>&lt;loyalty_id&gt;</td><td>&lt;last_visit&gt;</td><td>&lt;spend&gt;</td><td>&lt;number_visits_total&gt;</td><td>&lt;number_visits&gt;</td><td> </td><td>&lt;number_visits&gt;</td></tr>
 <tr><td>...<td></tr>
 <tr><td>&lt;loyalty_id&gt;</td><td>&lt;last_visit&gt;</td><td>&lt;spend&gt;</td><td>&lt;number_visits_total&gt;</td><td>&lt;number_visits&gt;</td><td> </td><td>&lt;number_visits&gt;</td></tr>
-</table>
+</table>   
+<p>де перша колонка залежить від <code>type</code></p>
