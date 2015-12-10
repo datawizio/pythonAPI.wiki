@@ -33,3 +33,9 @@
 Відправляє на сервер інформацію про термінали.
 <p>[Up_Dw.upload_units](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_units) 
 Відправляє на сервер інформацію щодо одиниць виміру.
+<p>[Up_DW.upload_to_service](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_to_service)</p>
+Запускає на сервері процес переносу даних
+<p>[Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache)</p>
+Запускає на сервері процес кешування даних
+<p>[Up_DW.clear_receipts]</p>
+Запускає на сервері процес видалення чеків
