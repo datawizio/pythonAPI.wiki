@@ -37,5 +37,5 @@
 Запускає на сервері процес переносу даних
 <p>[Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache)
 Запускає на сервері процес кешування даних
-<p>[Up_DW.clear_receipts]
+<p>[Up_DW.clear_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.clear_receipts)
 Запускає на сервері процес видалення чеків
