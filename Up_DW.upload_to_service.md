@@ -11,5 +11,7 @@
 Вказує, чи необхідно запускати процес кешування після виконанн основного процесу   
 
 <b>Examples</b>   
+```
 dw_up = Up_DW(API_KEY='my_private_api_key', API_SECRET = 'my_secret')
 dw_up.upload_to_service('my_email@mail.com', cache=False)
+```
