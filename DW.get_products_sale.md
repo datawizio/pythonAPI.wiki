@@ -16,12 +16,11 @@
 <p><li><code>by: str,</li></code></p>
 <pre>                     <code>{"turnover":</code> оборот,
                      <code>"qty":</code> кількість проданих товарів,
-                     <code>"stock_qty":</code> кількість товарів на залишку,
                      <code>"receipts_qty":</code> кількість чеків,
                      <code>"profit":</code> прибуток,
-                     <code>"stock_value":</code> собівартість товарів на залишку,
                      <code>"sold_product_value":</code> собівартість проданих товарів,
                      <code>"self_price_per_product":</code> ціна за одиницю товару,
+                     <code>"price":</code> середня ціна за одиницю товару,
                      <code>default:"turnover"}</code>поле, по якому хочемо отримати результат вибірки.
 </pre>
 
