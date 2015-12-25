@@ -19,7 +19,7 @@
                      <code>"receipts_qty":</code> кількість чеків,
                      <code>"profit":</code> прибуток,
                      <code>"sold_product_value":</code> собівартість проданих товарів,
-                     <code>"self_price_per_product":</code> ціна за одиницю товару,
+                     <code>"self_price_per_product":</code> ціна без націнки за одиницю товару,
                      <code>"price":</code> середня ціна за одиницю товару,
                      <code>default:"turnover"}</code>
 
