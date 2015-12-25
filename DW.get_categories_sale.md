@@ -18,9 +18,7 @@
 <li><code>by: str,</li></code>
 <ul><p><code>{"turnover"</code>: оборот,</p>
 <p><code>"qty"</code>: кількість проданих товарів,</p>
-<code>"stock_qty"</code>: кількість товарів на залишку,
 <p><code>"profit"</code>: прибуток,</p>
-<p><code>"stock_value"</code>: собівартість товарів на залишку,</p>
 <p><code>"sold_product_value"</code>: собівартість проданих товарів,</p>
 <code>default:"turnover"}</code>: 
 <p>поле, по якому хочемо отримати результат вибірки.</p>
