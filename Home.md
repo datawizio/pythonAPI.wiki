@@ -1,4 +1,4 @@
-## Upload
+## Upload tutorial
 
 ## Download
 [DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info#get_client_info) Надає інформацію про клієнта. Показує ім'я клієнта, назви магазинів його мережі, дату реєстрації першого та останнього чеків клієнта в мережі.
