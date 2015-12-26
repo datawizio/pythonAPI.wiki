@@ -1,3 +1,6 @@
+## Upload
+
+## Download
 [DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info#get_client_info) Надає інформацію про клієнта. Показує ім'я клієнта, назви магазинів його мережі, дату реєстрації першого та останнього чеків клієнта в мережі.
 <p>[DW.get_shops](https://github.com/datawizio/pythonAPI/wiki/DW.-get_shops) Повертає інформацію по магазину: назву магазину, його адресу, розташування на карті та координати.
 <p>[DW.get_product](https://github.com/datawizio/pythonAPI/wiki/DW.get_product) Повертає інформацію про товар: назву товару, артикул, штрих-код, код категорії, одиниці вимірювання.
@@ -6,14 +9,17 @@
 <p>[DW.get_categories_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_sale) Повертає дані по продажах заданих категорій за вказаний період. Показує оборот товару за вказаний період, кількість проданого товару, залишок товару на складі, його собівартість. Результат групується по днях, тижнях, місяцях, роках.
 <p>[DW.get_receipt](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipt) Повертає інформацію по чеку, показує список товарів у чеку, найменування та вартість кожного товару, загальну суму покупки та час її здійснення.
 <p>[DW.get_receipts](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipts) Повертає інформацію по чеках, показує список товарів у кожному чеку, найменування та вартість товару в кожному чеку, вартість чеків та час їх видачі.
-<p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари категорій та товарів, достовірність і підтримку кожної пари.
 <p>[DW.get_products_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_stock) Повертає дані товарів на залишку
+## Utils
+<p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари категорій та товарів, достовірність і підтримку кожної пари.
 <p>[DW.search](https://github.com/datawizio/pythonAPI/wiki/DW.search) Пошук по назвах категорій або товарів.
 <p>[DW.id2name](https://github.com/datawizio/pythonAPI/wiki/DW.id2name) Повертає імена категорій або товарів.
 <p>[DW.name2id](https://github.com/datawizio/pythonAPI/wiki/DW.name2id) Повертає ідентифікатор категорій або товарів.
 <p>[DW.get_parent](https://github.com/datawizio/pythonAPI/wiki/DW.get_parent) Повертає батьківські категорії певного рівня.
+## Loyalty
 <p>[DW.get_loyalty_customer](https://github.com/datawizio/pythonAPI/wiki/DW.get_loyalty_customer) 
 Повертає дані по клієнтах програми лояльності.
+## Upload
 <p>[Up_DW.upload_cashiers](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_cashiers) 
 Відправляє на сервер інформацію про касирів.
 <p>[Up_DW.upload_categories](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_categories) 
@@ -36,6 +42,7 @@
 Відправляє на сервер інформацію щодо одиниць виміру.
 <p>[Up_DW.upload_to_service](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_to_service)
 Запускає на сервері процес переносу даних
+### Manage server
 <p>[Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache)
 Запускає на сервері процес кешування даних
 <p>[Up_DW.clear_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.clear_receipts)
