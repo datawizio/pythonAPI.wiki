@@ -1,6 +1,3 @@
-## Upload tutorials
-<p>[Upload data via file](https://github.com/datawizio/pythonAPI/wiki/Upload_File_Tutorial) Туторіал по загрузці кліентських даних с використанням файлів
-<p>[Upload data via API](https://github.com/datawizio/pythonAPI/wiki/Upload_object) Туторіал по загрузці клієнтських даних через API
 ## Getting data
 [DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info#get_client_info) Надає інформацію про клієнта. Показує ім'я клієнта, назви магазинів його мережі, дату реєстрації першого та останнього чеків клієнта в мережі.
 <p>[DW.get_shops](https://github.com/datawizio/pythonAPI/wiki/DW.-get_shops) Повертає інформацію по магазину: назву магазину, його адресу, розташування на карті та координати.
