@@ -20,6 +20,7 @@
 <p><code>"qty"</code>: кількість проданих товарів,</p>
 <p><code>"profit"</code>: прибуток,</p>
 <p><code>"sold_product_value"</code>: собівартість проданих товарів,</p>
+<p><code>"receipts_qty"</code>: кількість чеків</p>,
 <code>default:"turnover"}</code>: 
 <p>поле, по якому хочемо отримати результат вибірки.</p>
 </ul>
