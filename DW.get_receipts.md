@@ -5,8 +5,8 @@
 <li><code>products: int,list</code><p>id товару або список з id, по яких буде робитися вибірка.</li></p>
 <li><code>shops: int,list</code><p>id магазину або список з id, по яких буде робитися вибірка.</li></p>
 <li><code>weekday:  int {понеділок - 0, неділя - 6}</code><p>день тижня по якому буде робитися вибірка.</li></p>
-<li><code>date_from: datetime</code><p>початкова дата вибірки.</li></p>
-<li><code>date_to: datetime</code><p>кінцева дата вибірки.</li></p>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code><p>початкова дата вибірки.</li></p>
+<li><code>date_to: datetime, str {%Y-%m-%d}</code><p>кінцева дата вибірки.</li></p>
 </ul>
 <p>Якщо проміжок <code>[date_from, date_to]</code> не заданий, вибірка буде за весь час існування магазину.</p>
 <p>Якщо ж заданий тільки один з параметрів, то замість нього буде використанно перший або останій день існування магазину.</p>
