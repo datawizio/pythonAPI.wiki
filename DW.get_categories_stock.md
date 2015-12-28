@@ -1,0 +1,59 @@
+##DW.get_categories_stock - повертає інформацію по залишкам категорій товарів
+
+####<b>Parameters</b>   
+`categories: int, list`   
+ id категорії, або список з id по яких буде робитися вибірка   
+`shops: int, list`   
+id магазину, або список з id по яких буде робитися вибірка   
+`date_from: datetime`   
+початкова дата вибірки   
+`date_to: datetime`   
+кінцева дата вибірки   
+
+Якщо заданий тільки `date_to`, вибірка буде проводитись тільки для `date_to`   
+Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`   
+`by: str,`
+```
+        {'qty': Кількість товарів на залишку,
+         'stock_value': собівартість товарів на залишку},
+          default: "qty"   
+```
+поле, по якому хочемо отримати результат вибірки.   
+`show: str,`
+```
+                    {"name": <category_name> для назв колонок,
+                     "id": <category_id> для назв колонок,
+                     "both": <category_id>_
+                     <category_name> для назв колонок,
+                     default: "id" }
+```
+тип імені колонок
+
+
+
+
+####<b>Returns</b>   
+Повертає об’єкт DataFrame в форматі
+<table>
+<tr><td></td><td>category1</td><td>category2</td><td>...categoryN</td></tr>
+<tr><td>date1</td><td>by</td><td>by</td><td>by</td></tr>
+<tr><td>date2</td><td>by</td><td>by</td><td>by</td></tr>
+<tr><td>...</td></tr>
+<tr><td>dateN</td><td>by</td><td>by</td><td>by</td></tr>
+
+
+
+</table>
+
+
+####<b>Examples</b>   
+```
+dw = datawiz.DW()
+            dw.get_categories_stock(categories = [68805, 69607], by='stock_value',
+				shops = [601, 641],
+				date_from = datetime.date(2015, 8, 9),
+				date_to = datetime.date(2015, 9, 9),
+				)
+```
+Повернути дані вартості товарів на залишку для категорій   
+з id `[68805, 69607]`, від `9-8-2015` до `9-9-2015` по магазинах  `[601, 641]`,
