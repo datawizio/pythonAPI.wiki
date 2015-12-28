@@ -11,7 +11,8 @@
 <p>[DW.get_receipt](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipt) Повертає інформацію по чеку, показує список товарів у чеку, найменування та вартість кожного товару, загальну суму покупки та час її здійснення.
 <p>[DW.get_receipts](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipts) Повертає інформацію по чеках, показує список товарів у кожному чеку, найменування та вартість товару в кожному чеку, вартість чеків та час їх видачі.
 <p>[DW.get_products_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_stock) Повертає дані товарів на залишку
-<p>[DW.get_categories_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_stock) Повертає дані товарів на залишку по категоріям   
+<p>[DW.get_categories_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_stock) Повертає дані товарів на залишку по категоріям  
+<p>[DW.get_lost_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_lost_sales) Повертає дані по товарних дірках   
 ## Utils
 <p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари категорій та товарів, достовірність і підтримку кожної пари.
 <p>[DW.search](https://github.com/datawizio/pythonAPI/wiki/DW.search) Пошук по назвах категорій або товарів.
