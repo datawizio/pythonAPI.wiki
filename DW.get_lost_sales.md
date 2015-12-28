@@ -5,9 +5,9 @@
  id категорії, для якої хочемо отримати результат
 `shops: int, list`   
 id магазину, або список з id по яких буде робитися вибірка   
-`date_from: datetime`   
+`date_from: datetime, str {%Y-%m-%d}`   
 початкова дата вибірки   
-`date_to: datetime`   
+`date_to: datetime, str {%Y-%m-%d}`   
 кінцева дата вибірки
 
 
