@@ -11,7 +11,8 @@
 <p>[DW.get_categories_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_stock) Повертає дані товарів на залишку по категоріям  
 <p>[DW.get_lost_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_lost_sales) Повертає дані по товарних дірках   
 <p>[DW.get_sales_plan](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_plan)
-Повертає інформацію по плану продаж
+Повертає інформацію по плану продаж   
+<p>[DW.get_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales) Повертає інформацію по акціям
 ## Utils
 <p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари категорій та товарів, достовірність і підтримку кожної пари.
 <p>[DW.search](https://github.com/datawizio/pythonAPI/wiki/DW.search) Пошук по назвах категорій або товарів.
