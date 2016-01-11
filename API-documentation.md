@@ -13,7 +13,7 @@
 <p>[DW.get_sales_plan](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_plan)
 Повертає інформацію по плану продаж   
 <p>[DW.get_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales) Повертає інформацію по акціям
-<p>[DW.get_sale_info(https://github.com/datawizio/pythonAPI/wiki/DW.get_sale_info)] Повертає інформацію для окремої акції
+<p>[DW.get_sale_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_sale_info)] Повертає інформацію для окремої акції
 ## Utils
 <p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари категорій та товарів, достовірність і підтримку кожної пари.
 <p>[DW.search](https://github.com/datawizio/pythonAPI/wiki/DW.search) Пошук по назвах категорій або товарів.
