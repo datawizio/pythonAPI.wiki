@@ -30,7 +30,7 @@ units = [{"unit_id": "UNIT-IDENTIFIER-1",
         "name": "UNIT-2"}]
 dw.upload_units(units)
 
-#Завантажуємо дані магазинів
+#Загружаем данные магазинов
 shops = [{"shop_id": "SHOP-IDENTIFIER-1",
         "name": "SHOP-1",
         "address": "Golovna st. 25",
@@ -41,7 +41,7 @@ shops = [{"shop_id": "SHOP-IDENTIFIER-1",
         "open_date": "2014-05-27"}]
 dw.upload_shops(shops)
 
-#Завантажуємо дані категорій
+#Загружаем данные категорий
 categories = [{"category_id": "CATEGORY-IDENTIFIER-1",
               "name": "PARENT-CATEGORY",
               "parent_id": None},
@@ -50,7 +50,7 @@ categories = [{"category_id": "CATEGORY-IDENTIFIER-1",
               "parent_id": "CATEGORY-IDENTIFIER-1"}]
 dw.upload_categories(categories)
 
-#Завантажуємо дані терміналів
+#Загружаем данные терминалов
 terminals = [{"terminal_id": "TERMINAL-IDENTIFIER-1",
               "shop_id": "SHOP-IDENTIFIER-1",
               "name": "TERMINAL-1"},
@@ -59,14 +59,14 @@ terminals = [{"terminal_id": "TERMINAL-IDENTIFIER-1",
               "name": "TERMINAL-2"}]
 dw.upload_terminals(terminals)
 
-#Завантажуємо дані касирів
+#Загружаем данные кассиров
 [{"cashier_id": "CASHIER-IDENTIFIER-1",
              "name":"CASHIER-1"},
  {"cashier_id": "CASHIER-IDENTIFIER-2",
              "name":"CASHIER-2"}]
 dw.upload_cashiers(cashiers)
 
-#Завантажуємо дані товарів
+#Загружаем данные товаров
 products = [{"product_id": "PRODUCT-IDENTIFIER-1",
 			 "article": "PRODUCT-ARTICLE",
 			 "barcode": None,
@@ -83,20 +83,20 @@ products = [{"product_id": "PRODUCT-IDENTIFIER-1",
              "unit_id": "UNIT-IDENTIFIER-2"}]
 dw.upload_products(products)
 
-#Завантажуємо дані клієнтів програми лояльності
+#Загружаем данные клиентов программ лояльности 
 clients = [{"loyalty_id": "CLIENT-IDENTIFIER-1",
             "cardno": "435756ee345cc453",
-            "client_name": u"Дмитро Констянтинович Переп`юк",
+            "client_name": u"Дмитрий Константинович Перепьюк",
  	        "client_birthday": "1995-7-16",
             "is_male": True},
             {"loyalty_id": "CLIENT-IDENTIFIER-2",
              "cardno": "435756ee345cc454",
-             "client_name": u"Валентина Константинівна Переп`юк",
+             "client_name": u"Валентина Константиновна Перепьюк",
  		     "client_birthday": "1985-10-12",
              "is_male": False}]
 dw.upload_loyalty_client_info(clients)
 
-#Завантажуємо дані чеків
+#Загружаем данные чеков
 cartitems = [{"order_no":"1",
               "product_id": "PRODUCT-IDENTIFIER-1",
               "base_price": 5.0,
@@ -125,7 +125,7 @@ receipts = [{'order_id': 'RECEIPT-IDENTIFIER-1',
 }]
 dw.upload_receipts(receipts)
 
-#Завантажуємо дані цін на товари
+#Загружаем данные цен на товары 
 prices = [{"shop_id": "SHOP-IDENTIFIER-1",
            "product_id": "PRODUCT-IDENTIFIER-1",
            "date": "2015-6-22",
@@ -138,7 +138,7 @@ prices = [{"shop_id": "SHOP-IDENTIFIER-1",
           "price": 3.0}]
 dw.upload_price(prices)
 
-#Завантажуємо дані залишів товарів
+#Загружаем данные остатков товаров 
 inventory = [{"shop_id": "SHOP-IDENTIFIER-1",
     	     "product_id": "PRODUCT-IDENTIFIER-1",
              "date": "2015-6-22",
@@ -147,7 +147,7 @@ inventory = [{"shop_id": "SHOP-IDENTIFIER-1",
              "stock_total_price": 122.5}]
 dw.upload_inventory(inventory)
 
-#Запускаємо процес індексації даних.
+#Запускаем процесс индексации данных.
 dw.upload_to_service('<email>')
 ```
-Після завершення кешування отримаємо листа на вказану електронну адресу. Процес кешування може тривати від кількох хвилин до кількох годин
+После завершения кэширования получаем письмо на указанный электронный адрес. Процесс кэширования может длиться от нескольких минут до нескольких часов.
