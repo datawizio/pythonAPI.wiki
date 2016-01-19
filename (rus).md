@@ -3,7 +3,7 @@
 
 
 
-###Крок 1 - установка бібліотеки datawiz   
+###Шаг 1 - установка бібліотеки datawiz   
 ```
 git clone https://github.com/datawizio/pythonAPI.git
 cd pythonAPI
