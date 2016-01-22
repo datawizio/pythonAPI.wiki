@@ -1,0 +1,47 @@
+##DW.get_sales_dynamics - повертає інформацію динаміки товарних акцій
+
+####<b>Parameters</b>   
+`sale_id: int, list`   
+ id акції, або список id   
+`shops: int, list`   
+id магазину, або список з id по яких буде робитися вибірка   
+`date_from: datetime, str {%Y-%m-%d}`   
+початкова дата вибірки   
+`date_to: datetime, str {%Y-%m-%d}`   
+кінцева дата вибірки   
+`show: str, {"id", "name", "both", default="name"}`   
+Тип назв колонок   
+`by: str`   
+```        
+          {'turnover': оборот,
+           'receipts_qty': кількість чеків, 
+            default="turnover"}
+```   
+Поле, по якому хочемо отримати результат вибірки   
+
+
+####<b>Returns</b>   
+Повертає об’єкт DataFrame в форматі
+<table>
+<tr><td></td><td>Sale1</td><td>Sale2</td><td>Sale3</td><td>...</td><td>SaleN</td></tr>
+<tr><td>date</td><td>&lt;by&gt;</td><td>&lt;by&gt;</td><td>&lt;by&gt;</td><td></td><td>&lt;by&gt;</td></tr>
+<tr><td>date</td><td>&lt;by&gt;</td><td>&lt;by&gt;</td><td>&lt;by&gt;</td><td></td><td>&lt;by&gt;</td></tr>
+<tr><td>date</td><td>&lt;by&gt;</td><td>&lt;by&gt;</td><td>&lt;by&gt;</td><td></td><td>&lt;by&gt;</td></tr>
+
+
+
+
+</table>
+
+
+####<b>Examples</b>   
+```
+dw = datawiz.DW()
+            dw.get_sales_dynamics(
+                                date_from='2015-5-1',
+                                date_to='2015-11-1',
+                                by='receipts_qty', 
+                                show='both'
+				)
+```
+Повернути дані по кількості чеків для акцій, що проходили в період з `1-5-2015` до `1-11-2015`, для назв колонок використати ідентифікатор та ім`я акції
