@@ -1,20 +1,20 @@
-##DW.get_sales - повертає інформацію по товарних акціях
+##DW.get_sales - возвращает информацию по товарным акциям
 
 ####<b>Parameters</b>   
 `sale_id: int, list`   
- id акції, або список id   
+ id акции или список id   
 `shops: int, list`   
-id магазину, або список з id по яких буде робитися вибірка   
+id магазина или список с id по которым будет делаться выборка 
 `date_from: datetime, str {%Y-%m-%d}`   
-початкова дата вибірки   
+начальная дата виборки   
 `date_to: datetime, str {%Y-%m-%d}`   
-кінцева дата вибірки
+конечная дата виборки
 
 
 
 
 ####<b>Returns</b>   
-Повертає об’єкт DataFrame в форматі
+Возвращает объект DataFrame в формат
 <table>
 <tr><td>date_from</td><td>date_to</td><td>profit</td><td>qty</td><td>receipts_qty</td><td>sale_id</td><td>turnover</td></tr>
 <tr><td>&lt;date_from&gt;</td><td>&lt;date_to&gt;</td><td>&lt;profit&gt;</td><td>&lt;qty&gt;</td><td>&lt;receipts_qty&gt;</td><td>&lt;sale_id&gt;</td><td>&lt;turnover&gt;</td></tr>
@@ -34,4 +34,4 @@ dw = datawiz.DW()
 				date_to = datetime.date(2015, 9, 9),
 				)
 ```
-Повернути дані акцій, що проходили в період з `9-8-2015` до `9-9-2015`
+Вернуть данные акций, проходивших в период с `9-8-2015` до `9-9-2015`
