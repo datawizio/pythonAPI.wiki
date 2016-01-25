@@ -29,4 +29,4 @@ _Возвращает данные по клиентам программы ло
 <tr><td>...<td></tr>
 <tr><td>&lt;loyalty_id&gt;</td><td>&lt;last_visit&gt;</td><td>&lt;spend&gt;</td><td>&lt;number_visits_total&gt;</td><td>&lt;number_visits&gt;</td><td> </td><td>&lt;number_visits&gt;</td></tr>
 </table>   
-<p>де первая колонка зависит от <code>type</code></p>
+<p>где первая колонка зависит от <code>type</code></p>
