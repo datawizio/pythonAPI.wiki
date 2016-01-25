@@ -5,7 +5,7 @@
 <li><code>date_from: datetime</code><p>начальная дата периода построения пар.</li></p>
 <li><code>date_to: datetime</code><p>конечная дата периода построения пар.</li></p>
 <li><code>shops: int, list</code></li><p>id магазина или список магазинов.</li></p>
-<li><code>hours: list [&#60;0...23&#62;, &#60;0...23&#62;, ...]</code><p>часа.</li></p>
+<li><code>hours: list [&#60;0...23&#62;, &#60;0...23&#62;, ...]</code><p>часы.</li></p>
 <li><code>week_day:  int&#60;0...6&#62;, default: "all"</code><p>день недели.</li></p>
 <li><code>product_id: int</code><p>id продукта.</li></p>
 <li><code>category_id: int </code><p>id категории.</li></p>
