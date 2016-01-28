@@ -1,5 +1,5 @@
-<h3>get_pairs &#8211; возвращает пары для категорий или продуктов.</h3>
-<p><i>Возвращает пары категорий и продуктов, достоверность и поддержку каждой пары.</i></p>
+<h3>get_pairs &#8211; возвращает пары для категорий или товаров.</h3>
+<p><i>Возвращает пары категорий и товаров, достоверность и поддержку каждой пары.</i></p>
 <p><b>Parameters:</b></p>
 <ul>
 <li><code>date_from: datetime</code><p>начальная дата периода построения пар.</li></p>
@@ -13,7 +13,7 @@
 <li><code> price_to: int, default:10000 </code><p>цена до.</li></p>
 <li><code> pair_by: str, ["category", "product"], default: "category"</code><p> построение пар для категорий или продуктов.</li></p>
 <li><code>map: int, default: 1 </code><p>на каком уровне считать сопутствующие товары.</li></p>
-<li><code>show: str, ['id', 'name', 'both'], default: 'id'</code><p> показывать id, имя или оба параметра</li></p>
+<li><code>show: str, ['id', 'name', 'both'], default: 'id'</code><p> показывать id, имя или оба параметра.</li></p>
 </ul>
 
 <p><b>Returns:</b></p>
