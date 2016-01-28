@@ -1,5 +1,5 @@
 ## Getting data
-[DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info#get_client_info-(rus)) Предоставляет информацию о клиенте. Показывает имя клиента, названия магазинов его сети, дату регистрации первого и последнего чеков клиента в сети.
+[DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info-(rus)) Предоставляет информацию о клиенте. Показывает имя клиента, названия магазинов его сети, дату регистрации первого и последнего чеков клиента в сети.
 <p>[DW.get_shops](https://github.com/datawizio/pythonAPI/wiki/DW.-get_shops) Возвращает информацию по магазину: название магазина, его адрес, местоположение на карте и координаты.
 <p>[DW.get_product](https://github.com/datawizio/pythonAPI/wiki/DW.get_product) Возвращает информацию о товаре: название товара, артикул, штрих-код, код категории, единицы измерения. 
 <p>[DW.get_products_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_sale) Возвращает данные по продажам заданных товаров за указанный период. Показывает оборот товара за указанный период, количество проданного товара, остаток товара на складе, его себестоимость. Результат группируется по дням, неделям, месяцам, годам .
