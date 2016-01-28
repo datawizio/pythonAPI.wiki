@@ -1,3 +1,7 @@
 <p>[Get data API](https://github.com/datawizio/pythonAPI/wiki/API-documentation)
 <p>[Upload data via API](https://github.com/datawizio/pythonAPI/wiki/Upload-data)
 <p>[Tutorials](https://github.com/datawizio/pythonAPI/wiki/Tutorials)
+
+<p>[Get data API](https://github.com/datawizio/pythonAPI/wiki/API-documentation-(rus))
+<p>[Upload data via API](https://github.com/datawizio/pythonAPI/wiki/Upload-data-(rus))
+<p>[Tutorials](https://github.com/datawizio/pythonAPI/wiki/Tutorials-(rus))
