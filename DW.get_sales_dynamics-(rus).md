@@ -4,7 +4,7 @@
 `sale_id: int, list`   
  id акции или список id   
 `shops: int, list`   
-id магазина или список с id по которым будет делаться выборка
+id магазина или список с id, по которым будет делаться выборка
 `date_from: datetime, str {%Y-%m-%d}`   
 начальная дата выборки 
 `date_to: datetime, str {%Y-%m-%d}`   
