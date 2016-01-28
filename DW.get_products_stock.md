@@ -3,9 +3,9 @@
 ####<b>Parameters</b>   
 `categories: int, list`   
  id категорії або список з id, по яких буде робитися вибірка   
-`products: int, list`   
+    `products: int, list`   
 id товару або список з id, по яких буде робитися вибірка   
-`shops: int, list`   
+    `shops: int, list`   
 id магазину або список з id, по яких буде робитися вибірка   
 `date_from: datetime, str {%Y-%m-%d}`   
 початкова дата вибірки   
