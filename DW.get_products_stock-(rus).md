@@ -1,11 +1,11 @@
 ##DW.get_products_stock - возвращает информацию по остаткам товаров
 
 ####<b>Parameters</b>   
-`categories: int, list`   
-   id категории, или список с id по которым будет делаться выборка 
-    `products: int, list`   
-   id продукта или список с id по которым будет делаться выборка
-     `shops: int, list`   
+`categories: int, list`
+id категории, или список с id по которым будет делаться выборка 
+`products: int, list`
+id продукта или список с id по которым будет делаться выборка
+`shops: int, list`   
 id магазина или список с id по которым будет делаться выборка  
  `date_from: datetime, str {%Y-%m-%d}`   
 начальная дата виборки   
