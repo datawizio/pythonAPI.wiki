@@ -15,7 +15,7 @@ _Отправляет на сервер информацию про магази
             ...
         ]
 ```
-или путь к *.csv.
+или путь к файлу *.csv.
 
 ####Parameters:
 - `columns: list, default: ['shop_id', 'name', 'address', 'open_date']`   
