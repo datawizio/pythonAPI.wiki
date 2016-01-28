@@ -15,7 +15,7 @@ _Отправляет на сервер информацию про цены т�
             }
         ]
 ```
-или путь к до файлу *.csv.
+или путь к файлу *.csv.
 
 ####Parameters:
 - `columns: list, default: ['product_id', 'date', 'shop_id', 'original_price', 'price']`   
