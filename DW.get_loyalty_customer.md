@@ -29,4 +29,4 @@ _Повертає дані по клієнтах програми лояльно
 <tr><td>...<td></tr>
 <tr><td>&lt;loyalty_id&gt;</td><td>&lt;last_visit&gt;</td><td>&lt;spend&gt;</td><td>&lt;number_visits_total&gt;</td><td>&lt;number_visits&gt;</td><td> </td><td>&lt;number_visits&gt;</td></tr>
 </table>   
-<p>де перша колонка залежить від `type`.</p>
+<p>де перша колонка залежить від <code>type</code>.</p>
