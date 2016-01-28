@@ -3,11 +3,11 @@
 ####<b>Parameters</b>   
 `categories: int, list`   
  id категории, или список с id по которым будет делаться выборка 
-`products: int, list`   
+ `products: int, list`   
 id продукта или список с id по которым будет делаться выборка
-`shops: int, list`   
+ `shops: int, list`   
 id магазина или список с id по которым будет делаться выборка  
-`date_from: datetime, str {%Y-%m-%d}`   
+ `date_from: datetime, str {%Y-%m-%d}`   
 начальная дата виборки   
 `date_to: datetime, str {%Y-%m-%d}`   
 конечная дата виборки   
