@@ -18,7 +18,7 @@ user = dw.register_user('<name>', '<email>', '<password>')
 print user['API_KEY'], ':' , user['API_SECRET']
 ```
 Сохраняем пару email:ключ для дальнейшего доступа к API 
-###Шаг 3 - загрузки данных 
+###Шаг 3 - загрузка данных 
 ```
 #Инициализируем экземпляр класса 
 dw = Up_DW(API_KEY=user['API_KEY'], API_SECRET = user['API_SECRET'])
