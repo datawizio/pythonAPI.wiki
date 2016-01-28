@@ -1,4 +1,4 @@
-<h3>get_pairs &#8211; повертає пари для категорій або продуктів.</h3>
+<h3>get_pairs &#8211; повертає пари категорій або товарів.</h3>
 <p><i>Повертає пари категорій та товарів, достовірність і підтримку кожної пари.</i></p>
 <p><b>Parameters:</b></p>
 <ul>
@@ -55,7 +55,7 @@
         <td>&#60;data&#62;</td>
     </tr>
 </table>
-<p>При pair_by = "category", функція будує пари для категорій (або категорії, указаної в category_id), pair_by = "product" - для товарів (або товару, указаного в product_id).</p>
+<p>При pair_by = "category", функція будує пари для категорій (або категорії, указаної в category_id), pair_by = "product" - для товарів (або товару, вказаного в product_id).</p>
 <p><b>Examples:</p></b>
 <pre><code>dw = datawiz.DW()
 dw.get_pairs(date_from = datetime.date(2015, 10, 1),
