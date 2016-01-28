@@ -1,24 +1,24 @@
 ## Upload
 <p>[Up_DW.upload_cashiers](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_cashiers-(rus)) 
-Отправляет на сервер информацию про кассиров.
+Отправляет на сервер информацию о кассирах.
 <p>[Up_DW.upload_categories](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_categories-(rus)) 
-Отправляет на сервер информацию про категории товаров.
+Отправляет на сервер информацию о категориях товаров.
 <p>[Up_DW.upload_inventory](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_inventory-(rus)) 
-Отправляет на сервер информацию про товары на остатке.
+Отправляет на сервер информацию о товарах на остатке.
 <p>[Up_DW.upload_loyalty_client_info](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loyalty_client_info-(rus)) 
-Отправляет на сервер информацию про клиентов программы лояльности.
+Отправляет на сервер информацию о клиентах программы лояльности.
 <p>[Up_DW.upload_price](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_price-(rus)) 
-Отправляет на сервер информацию про цены товаров.
+Отправляет на сервер информацию о ценах товаров.
 <p>[Up_Dw.upload_products](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_products-(rus)) 
-Отправляет на сервер информацию про товары.
+Отправляет на сервер информацию о товарах.
 <p>[Up_Dw.upload_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_receipts-(rus)) 
 Отправляет на сервер информацию по чекам.
 <p>[Up_DW.upload_shops](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_shops-(rus)) 
-Отправляет на сервер информацию про магазины.
+Отправляет на сервер информацию о магазинах.
 <p>[Up_DW.upload_terminals](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_terminals-(rus)) 
-Отправляет на сервер информацию про терминалы.
+Отправляет на сервер информацию о терминалах.
 <p>[Up_Dw.upload_units](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_units-(rus)) 
-Отправляет на сервер информацию про единицы измерения.
+Отправляет на сервер информацию о единицах измерения.
 <p>[Up_DW.upload_to_service](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_to_service-(rus))
 Запускает на сервере процесс переноса данных.
 ### Manage server
