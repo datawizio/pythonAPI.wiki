@@ -20,11 +20,11 @@
 <p>[Up_Dw.upload_units](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_units) 
 Відправляє на сервер інформацію щодо одиниць виміру.
 <p>[Up_DW.upload_to_service](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_to_service)
-Запускає на сервері процес переносу даних
+Запускає на сервері процес переносу даних.
 ### Manage server
 <p>[Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache)
-Запускає на сервері процес кешування даних
+Запускає на сервері процес кешування даних.
 <p>[Up_DW.clear_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.clear_receipts)
-Запускає на сервері процес видалення чеків
+Запускає на сервері процес видалення чеків.
 <p>[Up_DW.register_user](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.register_user)
-Створює нового тестового користувача
+Створює нового тестового користувача.
