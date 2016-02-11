@@ -1,3 +1,5 @@
+## Downloading Dump
+<p>[DW.download_data](https://github.com/datawizio/pythonAPI/wiki/DW.download_data) Завантажує дані користувача.
 ## Getting data
 [DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info#get_client_info) Надає інформацію про клієнта. Показує ім'я клієнта, назви магазинів його мережі, дату реєстрації першого та останнього чеків клієнта в мережі.
 <p>[DW.get_shops](https://github.com/datawizio/pythonAPI/wiki/DW.-get_shops) Повертає інформацію по магазину: назву магазину, його адресу, розташування на карті та координати.
@@ -22,7 +24,6 @@
 <p>[DW.id2name](https://github.com/datawizio/pythonAPI/wiki/DW.id2name) Повертає імена категорій або товарів.
 <p>[DW.name2id](https://github.com/datawizio/pythonAPI/wiki/DW.name2id) Повертає ідентифікатор категорій або товарів.
 <p>[DW.get_parent](https://github.com/datawizio/pythonAPI/wiki/DW.get_parent) Повертає батьківські категорії певного рівня.
-<p>[DW.download_data](https://github.com/datawizio/pythonAPI/wiki/DW.download_data) Завантажує дані користувача
 ## Loyalty
 <p>[DW.get_loyalty_customer](https://github.com/datawizio/pythonAPI/wiki/DW.get_loyalty_customer) 
 Повертає дані по клієнтах програми лояльності.
