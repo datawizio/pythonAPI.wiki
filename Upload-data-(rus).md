@@ -1,3 +1,6 @@
+## Uploading Dump
+<p>[Up_DW.upload_data](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_data)
+Загружает на сервис данные пользователя.
 ## Upload
 <p>[Up_DW.upload_cashiers](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_cashiers-(rus)) 
 Отправляет на сервер информацию о кассирах.
