@@ -1,3 +1,6 @@
+## Uploading Dump
+<p>[Up_DW.upload_data](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_data)
+Завантажує на сервіс дані користувача.
 ## Upload
 <p>[Up_DW.upload_cashiers](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_cashiers) 
 Відправляє на сервер інформацію про касирів.
@@ -21,8 +24,6 @@
 Відправляє на сервер інформацію щодо одиниць виміру.
 <p>[Up_DW.upload_to_service](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_to_service)
 Запускає на сервері процес переносу даних.
-<p>[Up_DW.upload_data](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_data)
-Завантажує на сервіс дані користувача.
 ### Manage server
 <p>[Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache)
 Запускає на сервері процес кешування даних.
