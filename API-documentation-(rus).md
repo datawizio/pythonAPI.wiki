@@ -1,3 +1,5 @@
+## Downloading Dump
+<p>[DW.download_data](https://github.com/datawizio/pythonAPI/wiki/DW.download_data) Загружает данные пользователя.
 ## Getting data
 [DW.get_client_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_client_info-(rus)) Предоставляет информацию о клиенте. Показывает имя клиента, названия магазинов его сети, дату регистрации первого и последнего чеков клиента в сети.
 <p>[DW.get_shops](https://github.com/datawizio/pythonAPI/wiki/DW.-get_shops-(rus)) Возвращает информацию по магазину: название магазина, его адрес, местоположение на карте и координаты.
