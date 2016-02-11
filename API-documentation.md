@@ -15,6 +15,7 @@
 <p>[DW.get_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales) Повертає інформацію по акціях.
 <p>[DW.get_sale_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_sale_info) Повертає інформацію для окремої акції.
 <p>[DW.get_sales_dynamics](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_dynamics) Повернути дані динаміки товарних акцій.
+<p>[DW.get_loyalty_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_loyalty_sales) Повернути дані продажів по клієнтах програми лояльності.
 ## Utils
 <p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs) Повертає пари категорій та товарів, достовірність і підтримку кожної пари.
 <p>[DW.search](https://github.com/datawizio/pythonAPI/wiki/DW.search) Пошук по назвах категорій або товарів.
