@@ -6,14 +6,23 @@
 
 Названия файлов с данными:  
 `shops.csv` - магазины   
+
 `cashiers.csv` - кассиры   
+
 `units.csv` - единицы измерения
+
 `categories.csv` - категории товаров 
+
 `clients.csv` - клиенты программы лояльности 
+
 `terminals.csv` - кассовые терминалы   
+
 `products.csv` - товары   
+
 `receipts.csv` - чеки   
+
 `prices.csv` - цены на товары   
+
 `inventory.csv` - остатки товаров
 
 ####<b>Returns</b>   
