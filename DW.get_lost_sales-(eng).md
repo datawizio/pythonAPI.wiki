@@ -1,0 +1,39 @@
+##DW.get_lost_sales - returns the information about lost sales
+
+####<b>Parameters</b>   
+`category: int`   
+ id category that we want to get results
+`shops: int, list`   
+id shop or list with id that the sample will be done
+`date_from: datetime, str {%Y-%m-%d}`   
+the start date of the sample   
+`date_to: datetime, str {%Y-%m-%d}`   
+the end date of the sample.
+
+
+
+
+####<b>Returns</b>   
+Returns object DataFrame in the format
+<table>
+<tr><td></td><td>Avg sales</td><td>Losing days</td><td>Losing turnover</td><td>Lost sales quantity</td><td>Product name</td></tr>
+<tr><td>&lt;product_id&gt;</td><td>data</td><td>data</td><td>data</td><td>data</td><td>data</td></tr>
+<tr><td>&lt;product_id&gt;</td><td>data</td><td>data</td><td>data</td><td>data</td><td>data</td></tr>
+<tr><td>...</td></tr>
+<tr><td>&lt;product_id&gt;</td><td>data</td><td>data</td><td>data</td><td>data</td><td>data</td></tr>
+
+
+
+</table>
+
+
+####<b>Examples</b>   
+```
+dw = datawiz.DW()
+            dw.get_lost_sales(category = 68805,
+				shops = [601, 641],
+				date_from = datetime.date(2015, 8, 9),
+				date_to = datetime.date(2015, 9, 9),
+				)
+```
+Returns data about lost sales for category `68805` from `9-8-2015` to `9-9-2015` by shops  `[601, 641]`.
