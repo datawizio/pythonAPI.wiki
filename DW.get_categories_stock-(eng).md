@@ -21,10 +21,10 @@ If set only `date_from`, the sample will be doing from `date_from`
 field on which we want to get the result of the sample.   
 `show: str,`
 ```
-                    {"name": <category_name> or columns name,
-                     "id": <category_id> or columns name,
+                    {"name": <category_name> for columns name,
+                     "id": <category_id> for columns name,
                      "both": <category_id>_
-                     <category_name> or columns name,
+                     <category_name> for columns name,
                      default: "id" }
 ```
 Type of the columns name
