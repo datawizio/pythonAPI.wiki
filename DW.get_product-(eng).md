@@ -1,5 +1,5 @@
 <h3>get_product &#8211; returns information about good.</h3>
-<p><i>Returns information about good: goods name, identifier, category code, Повертає інформацію про товар: назву товару, штрих-код, код категорії, unit of measurement.</i.</p>
+<p><i>Returns information about good: goods name, identifier, category code, unit of measurement.</i.</p>
 <p><b>Parameters:</b></p>
 <p><code>products: int, list</code></p>   
 <p>ID good or list id</p>    
