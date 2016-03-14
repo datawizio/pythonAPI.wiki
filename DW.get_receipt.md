@@ -1,9 +1,9 @@
-<h3>get_receipt &#8211; повертає інформацію по чеку.</h3>
-<p><i> Показує список товарів у чеку, найменування та вартість кожного товару, загальну суму покупки та час її здійснення.</i></p>
+<h3>get_receipt &#8211; returns the information about check.</h3>
+<p><i> Show the list of goods in check, the name and price of ever good, the total sum and time where it done.</i></p>
 <p><b>Parameters:</b></p>
 <p><code>receipt_id: int</code></p>
 <p><b>Returns:</b></p>
-<p>Повертає словник в форматі json.</p>
+<p>Returns dictionary in format json.</p>
  <pre><code>
 {
      "date": &#60;receipt_date&#62;,
