@@ -1,4 +1,4 @@
-### **DW.get_parent** - returna parent categories to certain level.
+### **DW.get_parent** - returns parent categories to certain level.
 
 **Parameters:**
 * `categories: int, list`
