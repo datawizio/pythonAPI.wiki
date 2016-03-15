@@ -5,9 +5,9 @@
 
 <ul>
 <li><code>categories: int,list</code><p>id category or a list with id, by which we do request get data.</li>
-<p>Given parameter "sum" at the last element in list we will to get additional column with the sum of chosen metric.</p>
-<li><code>shops: int,list</code> <p>id shop or list with id, which we will  to get data.</li>
-<li><code>weekday: int {Monday - 0, Sunday - 6}</code> <p>day of week, which will we to get data.</li>
+<p>Given parameter "sum" at the last element in list we will get additional column with the sum of chosen metric.</p>
+<li><code>shops: int,list</code> <p>id shop or list with id, by which we do request get data.</li>
+<li><code>weekday: int {Monday - 0, Sunday - 6}</code> <p>day of week, by which we do request get data.</li>
 <li><code>date_from: datetime, str {%Y-%m-%d}</code> <p> From which day we select the data.</li>
 <li><code>date_to: datetime, str {%Y-%m-%d}</code> <p> To which day we select the data.</li>
 
@@ -22,7 +22,7 @@ If set only one of parameters, instead of the other will to use the first or the
 <p><code>"sold_product_value"</code>: sold product value,</p>
 <p><code>"receipts_qty"</code>: quantity receipts</p>,
 <code>default:"turnover"}</code>: 
-<p>which metric will be returned. For ex. if we choose turnover, on returned dataframe we will get turnover by each category, if we set qty, we will get qty of sold products.</p>
+<p>which metric will be returned. For ex. if we choose turnover, on returned dataframe we will get turnover by each category, if we set quantity, we will get qty of sold products.</p>
 </ul>
 
 <li><code>show:str,</li></code>
