@@ -1,5 +1,5 @@
 
-<h3>get_categories_sale &ndash; повертає дані обороту по категоріях.</h3>
+<h3>get_categories_sale &ndash; returns data traffic by category.</h3>
 <p><i>Returns sales data by set categories for the period. Show the product turnover for the specified period, the quantity of sold goods, the balance of goods in stock, its cost. The result is grouped by days, weeks, months, years.</i></p>
 <p><b>Parameters:</b>
 
