@@ -1,6 +1,6 @@
 
 <h3>get_categories_sale &ndash; returns sale data by category.</h3>
-<p><i>Returns category sale data such as the sold goods quantity, the quantity of products left in the stock, self price. The result can be grouped by days, weeks, months, years.</i></p>
+<p><i>Returns category sale data such as the sold goods quantity, the quantity of products left in the stock, the self price. The result can be grouped by days, weeks, months, years.</i></p>
 <p><b>Parameters:</b>
 
 <ul>
