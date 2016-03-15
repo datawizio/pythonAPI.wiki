@@ -31,7 +31,7 @@ If set only one of parameters, instead of the other will to use the first or the
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code> for columns names,</p>
 <p><code> default:"name"</code></p></ul>
 <p><b> Returns:</b>
-<p>Returns the object DataFrame with the result of the sample.
+<p>Returns the object DataFrame with the result of the returned data.
 <div><table>
     <tr>
         <td></td>
