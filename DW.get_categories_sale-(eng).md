@@ -22,7 +22,7 @@ If set only one of parameters, instead of the other will to use the first or the
 <p><code>"sold_product_value"</code>: sold product value,</p>
 <p><code>"receipts_qty"</code>: quantity receipts</p>,
 <code>default:"turnover"}</code>: 
-<p>field on which we want to get the result of returned data.</p>
+<p>which metric will be returned. For ex. if we choose turnover, on returned dataframe we will get turnover by each category, if we set qty, we will get qty of sold products.</p>
 </ul>
 
 <li><code>show:str,</li></code>
