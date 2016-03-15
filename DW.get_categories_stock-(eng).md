@@ -1,24 +1,24 @@
-##DW.get_categories_stock - returns the information by the balance of product categories
+##DW.get_categories_stock - returns the information by the quantity of categories products left
 
 ####<b>Parameters</b>   
 `categories: int, list`   
- id categories or a list with id, which will be doing the sample.  
+ id categories or a list with id, by which we do request get data.  
 `shops: int, list`   
-id shop or list with id, which will be doing the sample   
+id shop or list with id, by which we do request get data   
 `date_from: datetime, str {%Y-%m-%d}`   
-the start date of the sample  
+from which day we select the data. 
 `date_to: datetime, str {%Y-%m-%d}`   
-the final date of the sample.   
+to which day we select the data.   
 
-If set only `date_to`, the sample will be doing only for `date_to`   
-If set only `date_from`, the sample will be doing from `date_from`   
+If set only `date_to`, on returned dataframe we will do only for `date_to`   
+If set only `date_from`, on returned dataframe we will do from `date_from`   
 `by: str,`
 ```
-        {'qty': quantity goods in stock,
-         'stock_value': goods value in the stock},
+        {'qty': quantity of goods left ,
+         'stock_value': self price goods left},
           default: "qty"   
 ```
-field on which we want to get the result of the sample.   
+which metric will be returned..   
 `show: str,`
 ```
                     {"name": <category_name> for columns name,
@@ -55,5 +55,5 @@ dw = datawiz.DW()
 				date_to = datetime.date(2015, 9, 9),
 				)
 ```
-Returns the data value of goods by category ends  
+Returns the data price of goods left by categories
 з id `[68805, 69607]`, from `9-8-2015` to `9-9-2015` to the shops  `[601, 641]`.
