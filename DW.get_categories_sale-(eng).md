@@ -1,20 +1,20 @@
 
-<h3>get_categories_sale &ndash; returns data traffic by category.</h3>
-<p><i>Returns sales data by set categories for the period. Show the product turnover for the specified period, the quantity of sold goods, the balance of goods in stock, its cost. The result is grouped by days, weeks, months, years.</i></p>
+<h3>get_categories_sale &ndash; returns turnover data by category.</h3>
+<p><i>Returns category sale data for given period. Can return turnover period, the quantity of sold goods, the stock of goods, cost. The result can be grouped by days, weeks, months, years.</i></p>
 <p><b>Parameters:</b>
 
 <ul>
-<li><code>categories: int,list</code><p>id category or a list with id, which will be doing the sample.</li>
-<p>Having transferred parameter "sum" the last element in list we will getting additional column with the sum of appropriate indicator.</p>
-<li><code>shops: int,list</code> <p>id shop or list with id, which will have been done the sample.</li>
-<li><code>weekday: int {Monday - 0, Sunday - 6}</code> <p>day of week, which will have been done the sample.</li>
-<li><code>date_from: datetime, str {%Y-%m-%d}</code> <p> the start date of the sample.</li>
-<li><code>date_to: datetime, str {%Y-%m-%d}</code> <p> the final date of sampling.</li>
+<li><code>categories: int,list</code><p>id category or a list with id, which we will to get data.</li>
+<p>Give parameter "sum" the last element in list we will to get additional column with the sum of appropriate indicator.</p>
+<li><code>shops: int,list</code> <p>id shop or list with id, which we will  to get data.</li>
+<li><code>weekday: int {Monday - 0, Sunday - 6}</code> <p>day of week, which will we to get data.</li>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code> <p> the start date by choosing parameter.</li>
+<li><code>date_to: datetime, str {%Y-%m-%d}</code> <p> the final date by choosing parameter.</li>
 
-<p><i>If the interval <code>[date_from, date_to]</code> is not set, the sample will be for all time of existence the shop.
-If set only one of parameters, instead of the other will use the first or the last day of existence store.</p></i>
+<p><i>If the interval <code>[date_from, date_to]</code> is not set, we will returned data for all time of existence the shop.
+If set only one of parameters, instead of the other will to use the first or the last day of existence store.</p></i>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
-<p>     depends on the parameters, the results will be grouped by days, weeks, months, or years.
+<p>     depends on the parameters, the results we can grouped by days, weeks, months, or years.
 <li><code>by: str,</li></code>
 <ul><p><code>{"turnover"</code>: turnover,</p>
 <p><code>"qty"</code>: quantity sold goods,</p>
@@ -22,7 +22,7 @@ If set only one of parameters, instead of the other will use the first or the la
 <p><code>"sold_product_value"</code>: sold product value,</p>
 <p><code>"receipts_qty"</code>: quantity receipts</p>,
 <code>default:"turnover"}</code>: 
-<p>field on which we want to get the result of the sample.</p>
+<p>field on which we want to get the result of retirned data.</p>
 </ul>
 
 <li><code>show:str,</li></code>
