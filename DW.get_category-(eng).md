@@ -1,9 +1,9 @@
 <h3>get_category &#8211;  returns the category or category tree.</h3>
-<p><i>Shows the name of category, goods list that it includes, parent and subsidiary categories.</i></p>
+<p><i>Can return for given the name of category and the goods list that it includes, the parent and subsidiary categories.</i></p>
 <p><b>Parameters:</b></p>
     
 <p><code>categories: int,list, default:None</code></p>
-<p>id categories or category list that it is to choose. If it is unknown will be used the highest level category.</p>
+<p>id categories or category list which we choose. If it is not set, so by default server gonna use the highest category level.</p>
 <p><b>Returns:</b>   
 returns category object or list of objects types </p>
 ```
