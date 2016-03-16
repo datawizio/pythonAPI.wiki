@@ -1,5 +1,5 @@
 <h3>get_category &#8211;  returns the category or category tree.</h3>
-<p><i>Can return for given the name of category, the goods list witch it includes, the parent and subsidiary categories.</i></p>
+<p><i>Can return for given the name of category, the goods list which it includes, the parent and subsidiary categories.</i></p>
 <p><b>Parameters:</b></p>
     
 <p><code>categories: int,list, default:None</code></p>
