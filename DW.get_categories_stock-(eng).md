@@ -1,4 +1,4 @@
-##DW.get_categories_stock - returns the information by the quantity of categories products left
+##DW.get_categories_stock - Returns the information by the quantity of categories products left
 
 ####<b>Parameters</b>   
 `categories: int, list`   
