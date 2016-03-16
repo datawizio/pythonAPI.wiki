@@ -3,7 +3,7 @@
 <p><b>Parameters:</b></p>
     
 <p><code>categories: int,list, default:None</code></p>
-<p>id categoriy or categories list which we choose. If it is not set, so by default server gonna use the highest category level.</p>
+<p>id category or categories list which we choose. If it is not set, so by default server gonna use the highest category level.</p>
 <p><b>Returns:</b>   
 returns category object or list of objects types </p>
 ```
