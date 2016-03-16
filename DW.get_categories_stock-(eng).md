@@ -1,4 +1,4 @@
-##DW.get_categories_stock - Returns the information by the quantity of categories products left
+##DW.get_categories_stock - returns the information by the quantity of categories products left
 
 ####<b>Parameters</b>   
 `categories: int, list`   
@@ -18,7 +18,7 @@ If set only `date_from`, on returned dataframe we will do from `date_from`
          'stock_value': self price goods left},
           default: "qty"   
 ```
-which metric will be returned..   
+which metric will be returned.   
 `show: str,`
 ```
                     {"name": <category_name> for columns name,
