@@ -1,5 +1,5 @@
 <h3>get_shops &#8211; returns the information about shop.</h3>
-<p><i>Returns the information about shop: name of shop, its adress, location on the map and coordinates.</i></p>
+<p><i>Returns the information about shop: name, adress, location on the map and coordinates.</i></p>
 <p><b>Returns:</b></p>
 <p>Returns the clients shops list.</p>
        [ {
