@@ -1,8 +1,8 @@
-##DW.download_data - launch process downloading cliens data
+##DW.download_data - start the downloading cliens data process 
 
 ####<b>Parameters</b>   
 `path: str`   
-Way, where will be created the archive with users data. If it is unknown will be used the way by placing the library datawiz
+Way, where will be create the archive with users data. If it is not set, so by default server gonna use the placing in the library datawiz  
 
 
 ####<b>Returns</b>   
