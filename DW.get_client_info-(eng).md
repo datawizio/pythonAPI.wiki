@@ -1,5 +1,5 @@
 <h3>get_client_info &#8211; get client info.</h3>
-<p><i>Returns for data do: 
+<p><i>Returns information for data do: 
 clients name, 
 shops name in chain,
 the start and the last receipt date.</i></p>
