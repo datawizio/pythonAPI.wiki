@@ -2,8 +2,7 @@
 <p><i>Returns for data do: 
 clients name, 
 shops name in chain,
-the start receipt date  
-the last receipt date.</i></p>
+the start and the last receipt date.</i></p>
 <p><b>Returns:</b></p>
 <p>returns information about client.</p>
        {
