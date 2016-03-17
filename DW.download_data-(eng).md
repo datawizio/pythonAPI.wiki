@@ -2,11 +2,10 @@
 
 ####<b>Parameters</b>   
 `path: str`   
-Way, where will be create the archive with users data. If it is not set, so by default server gonna use the placing in the library datawiz  
-
+Path, where will be create the current catalog with users data. If path not default, so gonna use the path placing  in the datawiz library
 
 ####<b>Returns</b>   
-Create the archive users data, which includes: shops, cash registers, cashiers, units, products, oddments, prices and checks.
+Create the  current catalog users data, which includes: shops, cash registers, cashiers, units, products, products left, prices and receipts.
 
 
 ####Examples
