@@ -1,5 +1,5 @@
 
-<h3>get_categories_sale &ndash; returns data on turnover by categories.</h3>
+<h3>get_categories_sale &ndash; returns data on turnover classifying by categories.</h3>
 <p><i>Returns data about sales of preset categories during a specified period. Shows the turnover of products during a specified period, quantity of sold products, commodity stock, its production cost. The results are classified by days, weeks, months, and years.</i></p>
 <p><b>Parameters:</b>
 
