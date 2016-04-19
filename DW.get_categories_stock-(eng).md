@@ -11,6 +11,7 @@ starting date of the selection
 ending date of the selection.   
 
 If only `date_to` is set, then only `date_to` will be used for selection 
+
 If only `date_from` is set, then `date_from` will be used for starting of the selection   
 `by: str,`
 ```
