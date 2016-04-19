@@ -5,18 +5,18 @@
 
 <ul>
 <li><code>categories: int,list</code><p>id of the category or a list of ids that will be used for selection.</li>
-<p>Passing the parameter “sum” as the last element of the list, you'll get an additional column with a sum of the correspondent indicator.</p>
+<p>Passing the parameter “sum” as the last element of the list, you'll get an additional column with a sum of the corresponding indicator.</p>
 <li><code>shops: int,list</code> <p>id of a shop or a list of ids that will be used for selection.</li>
 <li><code>weekday: int {monday - 0, sunday - 6}</code> <p>day of the week that will be used for selection.</li>
 <li><code>date_from: datetime, str {%Y-%m-%d}</code> <p> starting date of the selection.</li>
 <li><code>date_to: datetime, str {%Y-%m-%d}</code> <p> ending date of the selection.</li>
 
-<p><i>If the interval <code>[date_from, date_to]</code> has not been set, all period of the shop existence will be used for the selection.
+<p><i>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for the selection.
 If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p></i>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
 <p>     depending on the parameter, the results will be grouped by days, weeks, months or years.
 <li><code>by: str,</li></code>
-<ul><p><code>{"turnover"</code>: оборот,</p>
+<ul><p><code>{"turnover"</code>: turnover,</p>
 <p><code>"qty"</code>: quantity of sold products,</p>
 <p><code>"profit"</code>: profit,</p>
 <p><code>"sold_product_value"</code>: self cost of sold products,</p>
