@@ -2,15 +2,15 @@
 
 ####<b>Parameters</b>   
 `categories: int, list`   
- id of the category or a list of ids that will be used for selection   
+ id of the category or a list of ids that will be used for the selection   
 `shops: int, list`   
-id of the shop or a list of ids that will be used for selection 
+id of the shop or a list of ids that will be used for the selection 
 `date_from: datetime, str {%Y-%m-%d}`   
 starting date of the selection   
 `date_to: datetime, str {%Y-%m-%d}`   
 ending date of the selection.   
 
-If only `date_to` is set, then only `date_to` will be used for selection 
+If only `date_to` is set, then only `date_to` will be used for the selection 
 
 If only `date_from` is set, then `date_from` will be used for starting of the selection   
 `by: str,`
@@ -56,5 +56,4 @@ dw = datawiz.DW()
 				date_to = datetime.date(2015, 9, 9),
 				)
 ```
-Returns data about cost of products on the balance for categories with id
-з id `[68805, 69607]`, from `9-8-2015` till `9-9-2015` for shops `[601, 641]`.
+Returns data about cost of products on the balance for categories with id `[68805, 69607]`, from `9-8-2015` till `9-9-2015` for shops `[601, 641]`.
