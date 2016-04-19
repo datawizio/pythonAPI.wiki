@@ -1,7 +1,7 @@
 <h3>get_shops &#8211; returns information about a shop.</h3>
 <p><i>Returns information about a shop: name of the shop, its address, location on the map and its geographic position.</i></p>
 <p><b>Returns:</b></p>
-<p>Returns a list of shops of a user.</p>
+<p>Returns a list of user's shops.</p>
        [ {
            '<shop_id>': {
                            "name": <shop_name>,
