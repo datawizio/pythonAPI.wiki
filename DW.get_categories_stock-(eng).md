@@ -34,7 +34,7 @@ type of column name
 
 
 ####<b>Returns</b>   
-Returns object DataFrame in a format 
+Returns object 'DataFrame' in the format 
 <table>
 <tr><td></td><td>category1</td><td>category2</td><td>...categoryN</td></tr>
 <tr><td>date1</td><td>by</td><td>by</td><td>by</td></tr>
