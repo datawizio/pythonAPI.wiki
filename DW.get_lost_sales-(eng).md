@@ -4,7 +4,7 @@
 `category: int`   
  id of the category that will be used for getting results, 
 `shops: int, list`   
-id of the shop or a list of ids that will be used for selection 
+id of the shop or a list of ids that will be used for the selection 
 `date_from: datetime, str {%Y-%m-%d}`   
 starting date of the selection   
 `date_to: datetime, str {%Y-%m-%d}`   
@@ -14,7 +14,7 @@ ending date of the selection.
 
 
 ####<b>Returns</b>   
-Returns object DataFrame in the format
+Returns object 'DataFrame' in the format
 <table>
 <tr><td></td><td>Avg sales</td><td>Losing days</td><td>Losing turnover</td><td>Lost sales quantity</td><td>Product name</td></tr>
 <tr><td>&lt;product_id&gt;</td><td>data</td><td>data</td><td>data</td><td>data</td><td>data</td></tr>
