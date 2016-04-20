@@ -1,5 +1,5 @@
 <h3>get_category &#8211;  returns a category or a category tree.</h3>
-<p><i>Shows the name of a chosen category, list of products belonging to it, and also parent and child category.</i></p>
+<p><i>Shows the name of a chosen category, list of products belonging to it, parent and child category.</i></p>
 <p><b>Parameters:</b></p>
     
 <p><code>categories: int,list, default:None</code></p>
