@@ -6,7 +6,7 @@
 <ul>
 <li><code>categories: int,list</code><p>id of the category or a list of ids that will be used for selection.</li>
 <p>Passing the parameter “sum” as the last element of the list, you'll get an additional column with a sum of the corresponding indicator.</p>
-<li><code>shops: int,list</code> <p>id of a shop or a list of ids that will be used for selection.</li>
+<li><code>shops: int,list</code> <p>id of the shop or a list of ids that will be used for selection.</li>
 <li><code>weekday: int {monday - 0, sunday - 6}</code> <p>day of the week that will be used for selection.</li>
 <li><code>date_from: datetime, str {%Y-%m-%d}</code> <p> starting date of the selection.</li>
 <li><code>date_to: datetime, str {%Y-%m-%d}</code> <p> ending date of the selection.</li>
