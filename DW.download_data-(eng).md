@@ -2,7 +2,7 @@
 
 ####<b>Parameters</b>   
 `path: str`   
-Path where archive with a user's data will be created. If it is not set, then path to Datawiz library will be used.
+Path where archive with a user's data will be created. If it is not set, then the path to Datawiz library will be used.
 
 
 ####<b>Returns</b>   
