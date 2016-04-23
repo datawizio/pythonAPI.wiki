@@ -1,12 +1,12 @@
-##Up_DW.register_user - registers a new testing client  
+##Up_DW.register_user - registers a new test user
 
 <b>Parameters</b>   
 `name: str`   
- Name of a client    
+ Name of a user
 `email: str`   
 E-mail address    
 `password: str`   
-Password of a client    
+Password of a user
 
 <b>Returns</b>   
 Returns wordindex in the format 'JSON'   
