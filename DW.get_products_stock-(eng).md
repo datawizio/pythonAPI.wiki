@@ -9,20 +9,20 @@ id of the product or a list of ids that will be used for selection.
 id of the shop or a list of ids that will be used for selection.
 
 `date_from: datetime, str {%Y-%m-%d}`   
-starting date of the selection 
+starting date of selection 
 
 `date_to: datetime, str {%Y-%m-%d}`   
-ending date of the selection.   
+ending date of selection.   
 
-If only `date_to` is set, then only  `date_to` will be used for the selection.
-If only `date_from` is set, then `date_from` will be used for starting of the selection
+If only `date_to` is set, then only  `date_to` will be used for selection.
+If only `date_from` is set, then `date_from` will be used for starting of selection
 `by: str,`
 ```
         {'qty': Quantity of products on the balance,
          'stock_value': self-cost  products on the balance},
           default: "qty"   
 ```
-characteristics that will be used for receiving results of the selection.   
+characteristics that will be used for receiving selectio nresults.   
 `show: str,`
 ```
                     {"name": <product_name> for names of columns,
