@@ -12,7 +12,7 @@
 <p>If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p>
 <p><code>type: str, {'full', 'short', 'info'}</code> Type of products output in a receipt <code>default: 'full'</code>
 <p><code>loyalty: int, list</code>id of the client or a list of ids of loyalty program clients</p>
-<p><code>only_loyalty: bool, default: False</code><br/>If <code>True</code>, returns receipts of loyalty program clients only <code></code></p>
+<p><code>only_loyalty: bool, default: False</code><br/>If it is <code>True</code>, receipts of loyalty program clients are returned only <code></code></p>
 <p><b>Returns:</b></p>
 <p>Returns a list of receipts.</p>
            [
