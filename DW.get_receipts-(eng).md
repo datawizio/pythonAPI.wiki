@@ -1,10 +1,10 @@
 <h3>get_receipts &#8211; returns information about receipts.</h3>
-<p><i>Shows list of products in every receipt, name and cost of a product in every receipt, cost of receipts and their issuing time.</i></p>
+<p><i>Shows a list of products in every receipt, name and cost of a product in every receipt, cost of receipts and their issuing time.</i></p>
 <p><b>Parameters:</b></p>
 <ul>
 <li><code>products: int,list</code><p>id of the product or a list of ids that will be used for selection.</li></p>
 <li><code>shops: int,list</code><p>id of the shop or a list of ids that will be used for selection.</li></p>
-<li><code>weekday:  int {понеділок - 0, неділя - 6}</code><p>day of the week that will be used for selection.</li></p>
+<li><code>weekday:  int {monday - 0, sunday - 6}</code><p>day of the week that will be used for selection.</li></p>
 <li><code>date_from: datetime, str {%Y-%m-%d}</code><p>starting date of selection.</li></p>
 <li><code>date_to: datetime, str {%Y-%m-%d}</code><p>ending date of selection.</li></p>
 </ul>
@@ -50,7 +50,7 @@
            for type = "short"
                [<product1_id>, <product2_id>, ... , <productN_id>]</code>   
 
-<p>для <code>type = "info"</code> the function returns object 'DataFrame' organized as</p>
+<p>for <code>type = "info"</code> the function returns object 'DataFrame' organized as</p>
 <table>
 <tr><td>date</td><td>loyalty_id</td><td>receipt_id</td><td>turnover</td></tr>
 <tr><td>&lt;date&gt;</td><td>&lt;loyalty_id&gt;</td><td>&lt;receipt_id&gt;</td><td>&lt;turnover&gt;</td></tr>
