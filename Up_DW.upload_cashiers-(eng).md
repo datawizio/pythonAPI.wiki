@@ -1,8 +1,8 @@
 ####Up_DW.upload_cashiers - uploads data about cashiers to the server.
 
-_Sends information about cashiers to the server._
+_Uploads information about cashiers to the server._
 
-Receives a list of objects of a cashier.
+Gets a list of objects of a cashier.
 
 ```
         [
