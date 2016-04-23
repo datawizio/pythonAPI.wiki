@@ -20,7 +20,7 @@ Or a path to the file  *.csv.
 Sorted list of columns in the file *.csv.
 
 - `splitter: str, default: ";"`   
-Data splitter of the file *.csv.
+Splitter of data in the file *.csv.
 
 - `skip_chunks: int, default: 0`   
 Number of data blocks that have to be omitted.
