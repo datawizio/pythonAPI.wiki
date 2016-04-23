@@ -7,8 +7,10 @@
 id of the product or a list of ids that will be used for selection.
     `shops: int, list`   
 id of the shop or a list of ids that will be used for selection.
+
 `date_from: datetime, str {%Y-%m-%d}`   
 starting date of the selection 
+
 `date_to: datetime, str {%Y-%m-%d}`   
 ending date of the selection.   
 
