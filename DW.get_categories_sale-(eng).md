@@ -8,10 +8,10 @@
 <p>Passing the parameter “sum” as the last element of the list, you'll get an additional column with a sum of the corresponding indicator.</p>
 <li><code>shops: int,list</code> <p>id of the shop or a list of ids that will be used for selection.</li>
 <li><code>weekday: int {monday - 0, sunday - 6}</code> <p>day of the week that will be used for selection.</li>
-<li><code>date_from: datetime, str {%Y-%m-%d}</code> <p> starting date of the selection.</li>
-<li><code>date_to: datetime, str {%Y-%m-%d}</code> <p> ending date of the selection.</li>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code> <p> starting date of selection.</li>
+<li><code>date_to: datetime, str {%Y-%m-%d}</code> <p> ending date of selection.</li>
 
-<p><i>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for the selection.
+<p><i>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for selection.
 If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p></i>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
 <p>     depending on the parameter, the results will be grouped by days, weeks, months or years.
@@ -22,7 +22,7 @@ If only one parameter has been set, then the first or the last day of shop exist
 <p><code>"sold_product_value"</code>: self cost of sold products,</p>
 <p><code>"receipts_qty"</code>: quantity of receipts</p>,
 <code>default:"turnover"}</code>: 
-<p>characteristics that will be used for receiving results of the selection.</p>
+<p>characteristics that will be used for receiving results of selection.</p>
 </ul>
 
 <li><code>show:str,</li></code>
@@ -31,7 +31,7 @@ If only one parameter has been set, then the first or the last day of shop exist
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code> for names of columns,</p>
 <p><code> default:"name"</code></p></ul>
 <p><b> Returns:</b>
-<p>Returns object 'DataFrame' with results of the selection.
+<p>Returns object 'DataFrame' with selection results .
 <div><table>
     <tr>
         <td></td>
