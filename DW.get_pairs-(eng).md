@@ -6,10 +6,10 @@
 <li><code>date_to: datetime</code><p>ending date of period of pairs production.</li></p>
 <li><code>shops: int, list</code></li><p>id of the shop or a list of shops.</li></p>
 <li><code>hours: list [&#60;0...23&#62;, &#60;0...23&#62;, ...]</code><p>hours.</li></p>
-<li><code>week_day:  int&#60;0...6&#62;, default: "all"</code><p>day of week.</li></p>
+<li><code>week_day:  int&#60;0...6&#62;, default: "all"</code><p>day of the week.</li></p>
 <li><code>product_id: int</code><p>id of the product.</li></p>
-<li><code>category_id: int </code><p>id of the catefory.</li></p>
-<li><code> price_from: int, defaul:0</code><p>price fromвід.</li></p>
+<li><code>category_id: int </code><p>id of the category.</li></p>
+<li><code> price_from: int, defaul:0</code><p>price from.</li></p>
 <li><code> price_to: int, default:10000 </code><p>price to.</li></p>
 <li><code> pair_by: str, ["category", "product"], default: "category"</code><p> forming of pairs for categories or products.</li></p>
 <li><code>map: int, default: 1 </code><p>level that will be used for counting of accompanying products.</li></p>
@@ -17,7 +17,7 @@
 </ul>
 
 <p><b>Returns:</b></p>
-<p>Returns object 'DataFrame' with results of the selection.</p>
+<p>Returns object 'DataFrame' with selection results.</p>
 <p>For a parameter show = "id".</p>
 <table>
     <tr>
@@ -55,7 +55,7 @@
         <td>&#60;data&#62;</td>
     </tr>
 </table>
-<p>При pair_by = "category", the function forms pairs for categories (or category defined in  category_id), pair_by = "product" - for products (or a product defined in product_id).</p>
+<p>In case pair_by = "category", the function forms pairs for categories (or category defined in  category_id), pair_by = "product" - for products (or a product defined in product_id).</p>
 <p><b>Examples:</p></b>
 <pre><code>dw = datawiz.DW()
 dw.get_pairs(date_from = datetime.date(2015, 10, 1),
