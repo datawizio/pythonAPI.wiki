@@ -22,4 +22,4 @@ Returns wordindex, where id of category is the key, and id of parent category is
 dw = datawiz.DW() 
 dw.get_parent([34555, 34556], level=2)
 ```
-We returned id of parent categories of 2nd level for categories 34555, 34556.
+We have returned id of parent categories of 2nd level for categories 34555, 34556.
