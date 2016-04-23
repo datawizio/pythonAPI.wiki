@@ -12,7 +12,7 @@
 <p>[DW.get_products_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_stock) Returns data about products on the balance.
 <p>[DW.get_categories_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_stock) Returns data about products on the balance grouped by categories.
 <p>[DW.get_lost_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_lost_sales) Returns data about lost sales.
-<p>[DW.get_sales_plan](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_plan) Returns data about sales plan.
+<p>[DW.get_sales_plan](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_plan) Returns data about sales plans.
 <p>[DW.get_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales) Returns information about sales.
 <p>[DW.get_sale_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_sale_info) Returns information about particular sales.
 <p>[DW.get_sales_dynamics](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_dynamics) Returns data about dynamics of product sales.
