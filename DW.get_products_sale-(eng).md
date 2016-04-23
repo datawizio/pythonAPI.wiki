@@ -7,10 +7,10 @@
 <li><code>categories: int,list</code> <p>id of the category or a list of ids that will be used for selection.</li></p>
 <li><code>shops: int,list</code><p>id of the shop or a list of ids that will be used for selection.</li></p>
 <li><code>weekday:  int {monday - 0, sunday - 6}</code><p>day of week that will be used for selection.</li></p>
-<li><code>date_from: datetime, str {%Y-%m-%d}</code><p>starting date of the selection.</li></p>
-<li><code>date_to: datetime, str {%Y-%m-%d}</code><p>ending date of the selection.</li></p>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code><p>starting date of selection.</li></p>
+<li><code>date_to: datetime, str {%Y-%m-%d}</code><p>ending date of selection.</li></p>
 </ul>
-<p>If the interval <code> [date_from, date_to]</code> has not been set, all the time of the shop existence will be used for the selection.</p>
+<p>If the interval <code> [date_from, date_to]</code> has not been set, all the time of the shop existence will be used for selection.</p>
 <p>If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p>
 <p><code>interval: str,{"days","months","weeks","years", default: "days" }</code> depending on the parameter, the results will be grouped by days, weeks, months or years.</p>
 <p><li><code>by: str,</li></code></p>
