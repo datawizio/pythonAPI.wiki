@@ -4,10 +4,10 @@ _Returns data about clients of loyalty program._
 
 ####Parameters:
 `date_from: datetime.date, str {%Y-%m-%d}` 
-<p>Starting date of the selection.</p>
+<p>Starting date of selection.</p>
 `date_to: datetime.date, str {%Y-%m-%d}` 
-<p>Ending date of the selection.</p>
-<p>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for the selection. If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p>
+<p>Ending date of selection.</p>
+<p>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for selection. If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p>
 `shops: int, list`
 <p>Id of the shop or a list of ids.</p>
 `name: str, list`
@@ -20,7 +20,7 @@ _Returns data about clients of loyalty program._
 <p>Type of identifier of a client (id, card number or name)</p>
 
 ####Returns:
-Returns object 'DataFrame' with results of the selection.
+Returns object 'DataFrame' with selection results.
 <table>
 <tr><td>loyalty_id</td><td>last_visit</td><td>spend</td><td>number_visits</td><td>shop_name1</td><td>...</td><td>shop_nameN</td></tr>
 <tr><td>&lt;loyalty_id&gt;</td><td>&lt;last_visit&gt;</td><td>&lt;spend&gt;</td><td>&lt;number_visits_total&gt;</td><td>&lt;number_visits&gt;</td><td> </td><td>&lt;number_visits&gt;</td></tr>
