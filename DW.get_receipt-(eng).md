@@ -3,7 +3,7 @@
 <p><b>Parameters:</b></p>
 <p><code>receipt_id: int</code></p>
 <p><b>Returns:</b></p>
-<p>Returns wordindex in the format json.</p>
+<p>Returns wordindex in the format 'json'.</p>
  <pre><code>
 {
      "date": &#60;receipt_date&#62;,
