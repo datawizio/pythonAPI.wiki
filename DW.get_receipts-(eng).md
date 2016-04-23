@@ -24,7 +24,7 @@
                },
                ....
            ],
-           where cartitems depends on the argument 'type'.
+           where 'cartitems' depends on the argument 'type'.
            For type = "full" :
      
            [
