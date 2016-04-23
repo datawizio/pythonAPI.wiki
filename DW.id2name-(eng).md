@@ -3,7 +3,7 @@
 <ul>
 <p><li><code>id_list: list [&#60;int&#62;, &#60;int&#62;, &#60;int&#62;, ...]</code></li></p>
 <br/>
-<p>List of id.</p>
+<p>List of ids.</p>
 <p><li><code>typ: str {'category', 'products'}, default: "category"</code></li></p>
 <br/>
 <p>Type of id (for categories or products).</p>
