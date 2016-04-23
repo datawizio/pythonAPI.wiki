@@ -4,11 +4,11 @@
 `category: int`   
  id of the category that will be used for getting results, 
 `shops: int, list`   
-id of the shop or a list of ids that will be used for the selection 
+id of the shop or a list of ids that will be used for selection 
 `date_from: datetime, str {%Y-%m-%d}`   
-starting date of the selection   
+starting date of selection   
 `date_to: datetime, str {%Y-%m-%d}`   
-ending date of the selection.
+ending date of selection.
 
 
 
