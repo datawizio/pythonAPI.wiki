@@ -1,10 +1,10 @@
-##DW.get_products_stock - Returns data about products on the balance.
+##DW.get_products_stock - Returns data about stock.
 
 ####<b>Parameters</b>   
 `categories: int, list`   
- id of the category or a list of ids that will be used for selection   
+ id of the category or a list of ids that will be used for selection.   
     `products: int, list`   
-id of the product or a list of ids that will be used for selection.
+id of the product or a list of ids that will be used for selection.  
     `shops: int, list`   
 id of the shop or a list of ids that will be used for selection.
 
@@ -22,7 +22,7 @@ If only `date_from` is set, then `date_from` will be used for starting of select
          'stock_value': self-cost  products on the balance},
           default: "qty"   
 ```
-characteristics that will be used for receiving selectio nresults.   
+characteristics that will be used for receiving selection results.   
 `show: str,`
 ```
                     {"name": <product_name> for names of columns,
@@ -59,4 +59,4 @@ dw = datawiz.DW()
 				date_to = datetime.date(2015, 9, 9),
 				)
 ```
-Returns data about cost of products on the balance for categories with id `[68805, 69607]`, from `9-8-2015` till `9-9-2015` for shops `[601, 641]`.
+Returns data about cost of stock for categories with id `[68805, 69607]`, from `9-8-2015` till `9-9-2015` for shops `[601, 641]`.
