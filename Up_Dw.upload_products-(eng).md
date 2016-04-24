@@ -1,6 +1,6 @@
 ####Up_DW.upload_products - uploads data about products to the server.
 
-_Uploads data about products to the server._
+_Uploads information about products to the server._
 
 Gets a list of objects of the product in the format 
 
