@@ -5,7 +5,7 @@
 <p>id of the category or a list of categories.</p>
 
 * `level: int,default:1`
-<p>level of parent category.</p>
+<p>level of the parent category.</p>
 
 
 **Returns:**
