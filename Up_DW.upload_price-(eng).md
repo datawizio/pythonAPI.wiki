@@ -1,6 +1,6 @@
 ####Up_DW.upload_price - uploads data about prices for products to the server.
 
-_Uploads data about prices for products to the server._
+_Uploads information about prices for products to the server._
 
 Gets a list of objects of the price 
 
