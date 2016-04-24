@@ -1,5 +1,5 @@
 <h3>get_receipt &#8211; returns information about the receipt.</h3>
-<p><i> shows the list of products in the receipt, name and cost of every product, total cost of purchasing and time of its making.</i></p>
+<p><i> Shows the list of products in the receipt, name and cost of every product, total cost of purchasing and time of its making.</i></p>
 <p><b>Parameters:</b></p>
 <p><code>receipt_id: int</code></p>
 <p><b>Returns:</b></p>
