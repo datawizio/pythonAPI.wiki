@@ -9,8 +9,8 @@
 <p>[DW.get_categories_sale](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_sale) Returns data about sales of chosen categories during a given period. Shows the turnover of products during a given period, quantity of sold products, stock, its production cost. The results are grouped by days, weeks, months, and years.
 <p>[DW.get_receipt](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipt) Returns information about the receipt, shows the list of products in the receipt, name and cost of every product, total cost of purchasing and time of its making.
 <p>[DW.get_receipts](https://github.com/datawizio/pythonAPI/wiki/DW.get_receipts) Returns information about receipts, shows list of products in every receipt, name and cost of a product in every receipt, cost of receipts and their issuing time. 
-<p>[DW.get_products_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_stock) Returns data about products on the balance.
-<p>[DW.get_categories_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_stock) Returns data about products on the balance grouped by categories.
+<p>[DW.get_products_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_products_stock) Returns data about stock.
+<p>[DW.get_categories_stock](https://github.com/datawizio/pythonAPI/wiki/DW.get_categories_stock) Returns data about stock grouped by categories.
 <p>[DW.get_lost_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_lost_sales) Returns data about lost sales.
 <p>[DW.get_sales_plan](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_plan) Returns data about sales plans.
 <p>[DW.get_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales) Returns information about sales.
