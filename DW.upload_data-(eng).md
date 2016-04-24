@@ -10,7 +10,7 @@ Names of data files:
 `units.csv` - units of measurement    
 `categories.csv` - categories of products    
 `clients.csv` - clients of loyalty program     
-`terminals.csv` - POS    
+`terminals.csv` - terminals   
 `products.csv` - products  
 `receipts.csv` - receipts  
 `prices.csv` - prices for products   
