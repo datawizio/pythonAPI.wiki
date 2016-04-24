@@ -1,6 +1,6 @@
 ####Up_DW.upload_loyalty_client_info - uploads data about clients of loyalty programs to the server.
 
-_Uploads data about clients of loyalty programs to the server._
+_Uploads information about clients of loyalty programs to the server._
 
 Gets a list of objects of the client 
 
