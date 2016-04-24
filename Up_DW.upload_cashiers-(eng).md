@@ -17,7 +17,7 @@ Or a path to the file  *.csv.
 
 ####Parameters:
 - `columns: list, default: ['cashier_id', 'name']`   
-Sorted list of columns in the file *.csv.
+Sorted list of columns in the table in the file *.csv.
 
 - `splitter: str, default: ";"`   
 Splitter of data in the file *.csv.
