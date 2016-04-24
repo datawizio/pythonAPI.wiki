@@ -1,4 +1,4 @@
-##DW.get_categories_stock - returns information about products on the balance grouped by categories
+##DW.get_categories_stock - returns information about stock grouped by categories
 
 ####<b>Parameters</b>   
 `categories: int, list`   
@@ -56,4 +56,4 @@ dw = datawiz.DW()
 				date_to = datetime.date(2015, 9, 9),
 				)
 ```
-Returns data about cost of products on the balance for categories with id `[68805, 69607]`, from `9-8-2015` till `9-9-2015` for shops `[601, 641]`.
+Returns data about cost of stock for categories with id `[68805, 69607]`, from `9-8-2015` till `9-9-2015` for shops `[601, 641]`.
