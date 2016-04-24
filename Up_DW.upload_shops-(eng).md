@@ -1,6 +1,6 @@
 ####Up_DW.upload_shops - uploads data about shops to the server.
 
-_Uploads data about shops to the server._
+_Uploads information about shops to the server._
 
 Gets a list of objects of the shop 
 
