@@ -1,4 +1,4 @@
-##DW.get_products_stock - Returns data about stock.
+##DW.get_products_stock - returns data about stock.
 
 ####<b>Parameters</b>   
 `categories: int, list`   
