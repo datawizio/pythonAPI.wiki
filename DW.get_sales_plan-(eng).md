@@ -58,4 +58,4 @@ dw = datawiz.DW()
 				date = datetime.date(2015, 8, 1),
 				)
 ```
-To return data about sales plans for the category `68805` in the period of  `August 2015` for shops  `[601, 641]`,
+Returns data about sales plans for the category `68805` in the period of  `August 2015` for shops  `[601, 641]`,
