@@ -10,7 +10,7 @@
 
 **Returns:**
 
-Returns wordindex, where id of category is the key, and id of parent category is the value.
+Returns wordindex, where id of category is the key, and id of parent category is the value.   
 `{
 <category_id>: <parent_category_id>
 ...
