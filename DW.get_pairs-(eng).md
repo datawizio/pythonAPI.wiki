@@ -3,7 +3,7 @@
 <p><b>Parameters:</b></p>
 <ul>
 <li><code>date_from: datetime</code><p>starting date of period of pairs forming.</li></p>
-<li><code>date_to: datetime</code><p>ending date of period of pairs production.</li></p>
+<li><code>date_to: datetime</code><p>ending date of period of pairs forming.</li></p>
 <li><code>shops: int, list</code></li><p>id of the shop or a list of shops.</li></p>
 <li><code>hours: list [&#60;0...23&#62;, &#60;0...23&#62;, ...]</code><p>hours.</li></p>
 <li><code>week_day:  int&#60;0...6&#62;, default: "all"</code><p>day of the week.</li></p>
