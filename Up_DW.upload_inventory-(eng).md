@@ -1,5 +1,5 @@
 ####Up_DW.upload_inventory - uploads inventory data to the server.
-_Uploads inventory data to the server на залишку._
+_Uploads inventory information to the server .
 
 Gets a list of objects of the product 
 
