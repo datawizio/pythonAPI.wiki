@@ -2,7 +2,7 @@
 <p>[Up_DW.upload_data](https://github.com/datawizio/pythonAPI/wiki/DW.upload_data-(eng))
 Uploads a client's data to the server.
 ## Upload
-<p>[Up_DW.upload_cashiers](hhttps://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_cashiers-(eng)) 
+<p>[Up_DW.upload_cashiers](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_cashiers-(eng)) 
 Uploads information about cashiers to the server.
 <p>[Up_DW.upload_categories](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_categories-(eng)) 
 Uploads information about categories of products to the server.
