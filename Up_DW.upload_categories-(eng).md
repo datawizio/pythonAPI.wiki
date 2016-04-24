@@ -1,6 +1,6 @@
 ####Up_DW.upload_categories - uploads data about categories to the server.
 
-Uploads information about categories of products to the server._
+Uploads information about categories of products to the server.
 
 Gets a list of objects of the category in the format 
 
