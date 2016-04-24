@@ -24,7 +24,7 @@
                      <code>default:"turnover"}</code>
 
 </pre>
-characteristics that will be used for receiving results of the selection.
+characteristics that will be used for receiving selection results.
 
 <p><li><code>show: str,</code></li></p>
 
@@ -34,7 +34,7 @@ characteristics that will be used for receiving results of the selection.
             "both": &#60;category_id&#62;_&#60;category_name&#62; for names of columns,
             default: "name".</code></pre>
 <p><b>Returns:</b></p>
-<p>returns object 'DataFrame' with results of the selection</p>
+<p>returns object 'DataFrame' with selection results</p>
 <table>
     <tr>
         <td></td>
