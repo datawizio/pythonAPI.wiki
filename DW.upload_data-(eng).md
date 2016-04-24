@@ -5,16 +5,16 @@
 Path where an archive with a client's data is located    
 
 Names of data files:   
-`shops.csv` - shops
-`cashiers.csv` - cashiers
+`shops.csv` - shops  
+`cashiers.csv` - cashiers  
 `units.csv` - units of measurement    
 `categories.csv` - categories of products    
-`clients.csv` - clients of loyalty program    
-`terminals.csv` - POS   
-`products.csv` - products
-`receipts.csv` - receipts
+`clients.csv` - clients of loyalty program     
+`terminals.csv` - POS    
+`products.csv` - products  
+`receipts.csv` - receipts  
 `prices.csv` - prices for products   
-`inventory.csv` - inventory
+`inventory.csv` - inventory  
 
 ####<b>Returns</b>   
 Uploads data to the service 
