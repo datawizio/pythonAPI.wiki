@@ -44,4 +44,4 @@ dw = datawiz.DW()
                                 show='both'
 				)
 ```
-To return data about quantity of receipts for sales that were held in the period from `1-5-2015` till`1-11-2015`, identifier and name of sales are to be used for names of columns 
+Returns data about quantity of receipts for sales that were held in the period from `1-5-2015` till`1-11-2015`, identifier and name of sales are to be used as names of columns 
