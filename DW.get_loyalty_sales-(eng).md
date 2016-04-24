@@ -29,4 +29,4 @@ dw = datawiz.DW()
 				date_to = datetime.date(2015, 9, 9),
 				)
 ```
-To return data about sales to loyalty program clients for the period from  `9-8-2015` till `9-9-2015`
+Returns data about sales to loyalty program clients for the period from  `9-8-2015` till `9-9-2015`
