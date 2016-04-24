@@ -1,4 +1,4 @@
-####Up_DW.upload_to_service - starting the process of data uploading and caching 
+####Up_DW.upload_to_service - starts the process of data uploading and caching 
 
 The function starts the process of data uploading and caching on the server. After its termination, the user will receive a message to the given e-mail address    
 
