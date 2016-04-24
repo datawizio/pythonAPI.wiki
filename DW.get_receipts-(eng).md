@@ -8,7 +8,7 @@
 <li><code>date_from: datetime, str {%Y-%m-%d}</code><p>starting date of selection.</li></p>
 <li><code>date_to: datetime, str {%Y-%m-%d}</code><p>ending date of selection.</li></p>
 </ul>
-<p>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for selection.</p>
+<p>If the interval <code>[date_from, date_to]</code> has not been set, all the time of shop existence will be used for selection.</p>
 <p>If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p>
 <p><code>type: str, {'full', 'short', 'info'}</code> Type of products output in a receipt <code>default: 'full'</code>
 <p><code>loyalty: int, list</code>id of the client or a list of ids of loyalty program clients</p>
