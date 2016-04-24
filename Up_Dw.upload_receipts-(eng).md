@@ -1,6 +1,6 @@
 ####Up_DW.upload_receipts - uploads data about receipts to the server.
 
-_Uploads data about receipts to the server._
+_Uploads information about receipts to the server._
 
 <p>Gets a list of objects of the receipt in the format</p>
 ```
