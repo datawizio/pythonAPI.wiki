@@ -1,12 +1,12 @@
 ##DW.get_sales_plan - returns information about sales plans 
 
 ####<b>Parameters</b>   
-`date: datetime, str {"%Y-%m"}`
+`date: datetime, str {"%Y-%m"}`   
 `category: int`   
  id of the category used for receiving results   
-`shops: int, list`   
+`shops: int, list`    
 id of the shop or a list of ids that will be used for selection   
-`by: str`   
+`by: str`    
 ```
                {'qty': quantity of sales,
                 'turnover': turnover,
