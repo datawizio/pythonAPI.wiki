@@ -2,9 +2,9 @@
 
 ####<b>Parameters</b>   
 `sale_id: int`   
- id of sales
+ id of sales   
 `shops: int, list`   
-id of the shop or a list of ids that will be used for selection   
+id of the shop or a list of ids that will be used for selection    
 
 
 
