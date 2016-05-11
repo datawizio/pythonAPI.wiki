@@ -1,4 +1,4 @@
-##DW.get_lost_sales - повертає інйормацію по товарних дірах
+##DW.get_lost_sales - повертає інформацію по товарних дірах
 
 ####<b>Parameters</b>   
 `category: int`   
