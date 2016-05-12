@@ -1,4 +1,4 @@
-##Up_DW.register_user - реєструє нового тестового користувача
+##Auth.register_user - реєструє нового тестового користувача
 
 <b>Parameters</b>   
 `name: str`   
@@ -18,7 +18,7 @@
 ```
 <b>Examples</b>   
 ```
-dw = datawiz.Up_DW()
+dw = datawiz_auth.Auth()
 dw.register_user('username', 'my-email@com', 'mystrongpasswd')
 ```
 
