@@ -1,4 +1,4 @@
-##Up_DW.register_user - registers a new test user
+##Auth.register_user - registers a new test user
 
 <b>Parameters</b>    
 `name: str`   
@@ -18,6 +18,6 @@ Returns wordindex in the format 'JSON'
 ```
 <b>Examples</b>   
 ```
-dw = datawiz.Up_DW()
+dw = datawiz_auth.Auth()
 dw.register_user('username', 'my-email@com', 'mystrongpasswd')
 ```
