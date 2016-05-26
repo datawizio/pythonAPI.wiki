@@ -17,7 +17,12 @@
 <p>[DW.get_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales-(rus)) Возвращает информацию по акциям
 <p>[DW.get_sale_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_sale_info-(rus)) Возвращает информацию для отдельной акции
 <p>[DW.get_sales_dynamics](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_dynamics-(rus)) 
-Вернуть данные динамики товарных акций
+Вернуть данные динамики товарных акций    
+##Manage user    
+<p>[Auth.generate_secret](https://github.com/datawizio/pythonAPI/wiki/Auth.generate_secret(rus)) 
+Генерирует для указанного пользователя подпись для доступа до API    
+<p>[Auth.register_user](https://github.com/datawizio/pythonAPI/wiki/Auth.register_user-(rus)) 
+Выполняет регистрацию нового пользователя    
 ## Utils
 <p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs-(rus)) Возвращает пары категорий и товаров, достоверность и поддержку каждой пары.
 <p>[DW.search](https://github.com/datawizio/pythonAPI/wiki/DW.search-(rus)) Поиск по названиям категорий или товаров.
