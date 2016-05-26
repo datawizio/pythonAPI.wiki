@@ -2,10 +2,12 @@
 <p><b>Parameters:</b></p>
 <p><li><code>query: str</code></p>
 <p>Search query.</p></li>
+<p><li><code>level: int</code></p>
+<p>filter by level (only when <code>by="category"</code> chosen).</p></li>
 <p><li><code>by: str, {"category", "product",
                    default: "product"}</code></p>
 
-<p>Searching by categories or by products.</p></li>
+<p>Searching by categories or by products. If search query is empty, then returns all categories (only when <code>by="category"</code> chosen)</p></li>
 <p><b>Returns:</b></p>
  Returns a list with searching results.
        
