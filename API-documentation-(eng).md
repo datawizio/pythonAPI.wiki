@@ -16,7 +16,12 @@
 <p>[DW.get_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales-(eng)) Returns information about sales.
 <p>[DW.get_sale_info](https://github.com/datawizio/pythonAPI/wiki/DW.get_sale_info-(eng)) Returns information about particular sales.
 <p>[DW.get_sales_dynamics](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_dynamics-(eng)) Returns data about dynamics of product sales.
-<p>[DW.get_loyalty_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_loyalty_sales-(eng)) Returns data about sales considering loyalty program clients.
+<p>[DW.get_loyalty_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_loyalty_sales-(eng)) Returns data about sales considering loyalty program clients.    
+##Manage user    
+<p>[Auth.generate_secret](https://github.com/datawizio/pythonAPI/wiki/Auth.generate_secret(en)) 
+Generates signature used to get access the API    
+<p>[Auth.register_user](https://github.com/datawizio/pythonAPI/wiki/Auth.register_user-(eng)) 
+Register a new client    
 ## Utils
 <p>[DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs-(eng)) Returns pairs for categories and products, credibility and support for every pair.
 <p>[DW.search](https://github.com/datawizio/pythonAPI/wiki/DW.search-(eng)) Searching by names of categories or products.
