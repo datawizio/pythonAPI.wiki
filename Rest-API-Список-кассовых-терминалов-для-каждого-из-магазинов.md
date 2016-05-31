@@ -48,9 +48,9 @@
 <tr>
 <td><code>shop_url</code></td>
 <td>URL</td>
-<td style="text-align:center">100</td>
-<td style="text-align:center">да</td>
-<td>нет</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">нет</td>
+<td>да</td>
 <td style="text-align:left">URL магазина</td>
 </tr>
 </tbody>
@@ -64,7 +64,7 @@
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
 <h4 id="2-2-1-get-terminals-">3.2.1. <code>GET /terminals/</code> - получить одну страницу коллекции.</h4>
-<p>Вид команды: <code>GET http://bi.datawiz.io/api/v1/terminals/</code> </p>
+<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/terminals/</code> </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
@@ -84,7 +84,7 @@
 <h5 id="-">Ответ с сервера:</h5>
 <p>Объект &quot;коллекция&quot; из четырех полей (<code>count</code>,<code>next</code>, <code>previous</code>,<code>results</code>). </p>
 <p>Пример пустой коллекции, полученной в результате запроса: </p>
-<p><code>GET http://bi.datawiz.io/api/v1/terminals/.json/?search=unknown-shop_id</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/terminals/.json/?search=unknown-shop_id</code> </p>
 <pre><code>{
      &quot;count&quot;: 0, 
      &quot;next&quot;: null, 
@@ -92,7 +92,7 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Пример коллекции из 2-х элементов: 
-<code>GET http://bi.datawiz.io/api/v1/terminals/?format=json&amp;page_size=2</code>: </p>
+<code>GET http://api.datawiz.io/api/v1/terminals/?format=json&amp;page_size=2</code>: </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
@@ -100,22 +100,22 @@ Allow: GET, POST, HEAD, OPTIONS
 
 {
     &quot;count&quot;: 39, 
-    &quot;next&quot;: &quot;http://bi.datawiz.io/api/v1/terminals/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/terminals/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
-            &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/terminals/1-1/&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/terminals/1-1/&quot;, 
             &quot;terminal_id&quot;: &quot;1-1&quot;, 
             &quot;name&quot;: &quot;Kassa 1&quot;, 
             &quot;shop_id&quot;: &quot;1&quot;, 
-            &quot;shop_url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/1&quot;
+            &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/1&quot;
         }, 
         {
-            &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/terminals/2-1/&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/terminals/2-1/&quot;, 
             &quot;terminal_id&quot;: &quot;2-1&quot;, 
             &quot;name&quot;: &quot;Kassa 1&quot;, 
             &quot;shop_id&quot;: &quot;2&quot;, 
-            &quot;shop_url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/2&quot;
+            &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/2&quot;
         }
     ]
 }
@@ -130,7 +130,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre><h4 id="3-2-2-post-terminals-">3.2.2. <code>POST /terminals/</code> - добавить один объект в <em>Список кассовых терминалов</em></h4>
-<p>Вид команды: <code>POST http://bi.datawiz.io/api/v1/terminals/?format=json</code> </p>
+<p>Вид команды: <code>POST http://api.datawiz.io/api/v1/terminals/?format=json</code> </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
@@ -144,12 +144,11 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <h5 id="-">Данные запроса:</h5>
 <p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает новый товар. Важны все три поля: <code>terminal_id</code>, <code>shop_id</code> и <code>name</code>. Порядок следования полей не принципиален.</p>
 <p>Пример запроса на добавление одного нового объекта в <em>Список кассовых терминалов</em>: 
-<code>POST http://bi.datawiz.io/api/v1/terminals/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/terminals/.json</code> </p>
 <pre><code>{
      &quot;terminal_id&quot;: &quot;1-4&quot;,
      &quot;shop_id&quot;: &quot;1&quot;,
      &quot;name&quot;: &quot;New terminal&quot;
-     &quot;shop_url&quot;: &quot;!!!;
 }
 </code></pre><h5 id="-">Ответ сервера:</h5>
 <p>При корректной обработке запроса сервер возвращает код статуса 201 и статус создания обьекта. </p>
@@ -157,7 +156,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED 
 Content-Type: application/json 
 Vary: Accept 
-Location: http://bi.datawiz.io/api/v1/terminals/1-4/
+Location: http://api.datawiz.io/api/v1/terminals/1-4/
 Allow: GET, POST, HEAD, OPTIONS 
 
 {
@@ -185,7 +184,7 @@ Allow: GET, POST, HEAD, OPTIONS
      ] 
 }
 </code></pre><h4 id="3-2-3-post-terminals-bulk-">3.2.3. <code>POST /terminals/</code> - пакетное (<em>bulk</em>) добавление объектов в <em>Список кассовых терминалов</em></h4>
-<p>Вид команды: <code>POST http://bi.datawiz.io/api/v1/terminals/?format=json</code> </p>
+<p>Вид команды: <code>POST http://api.datawiz.io/api/v1/terminals/?format=json</code> </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
@@ -199,25 +198,22 @@ Allow: GET, POST, HEAD, OPTIONS
 <h5 id="-">Данные запроса:</h5>
 <p>В запросе передается JSON-объект типа <em>список (list)</em>, который содержит один или более объект, описывающий новый терминал. Передача на сервер объектов не по одиночке, а списком позволяет значительно увеличить скорость передачи объектов.</p>
 <p>Пример запроса на пакетное добавление трёх новых объектов в <em>Список кассовых терминалов</em>:
-<code>POST http://bi.datawiz.io/api/v1/terminals/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/terminals/.json</code> </p>
 <pre><code>[
    {
      &quot;terminal_id&quot;: &quot;1-4&quot;,
      &quot;shop_id&quot;: &quot;1&quot;,
      &quot;name&quot;: &quot;Terminal 4&quot;,
-     &quot;shop_url&quot;: &quot;!!!&quot; 
    },
    {
      &quot;terminal_id&quot;: &quot;2-1&quot;,
      &quot;shop_id&quot;: &quot;2&quot;,
-     &quot;name&quot;: &quot;Kassa 1&quot;,
-     &quot;shop_url&quot;: &quot;!!!&quot;  
+     &quot;name&quot;: &quot;Kassa 1&quot;, 
    },
    {
      &quot;terminal_id&quot;: &quot;2-2&quot;,
      &quot;shop_id&quot;: &quot;2&quot;,
      &quot;name&quot;: &quot;Kassa 2&quot;,
-     &quot;shop_url&quot;: &quot;!!!&quot;  
    }
 ]
 </code></pre><h5 id="-">Ответ сервера:</h5>
@@ -363,8 +359,8 @@ Allow: GET, POST, HEAD, OPTIONS
 <td><code>shop_url</code></td>
 <td>URL</td>
 <td style="text-align:center">100</td>
-<td style="text-align:center">да</td>
-<td>нет</td>
+<td style="text-align:center">нет</td>
+<td>да</td>
 <td style="text-align:left">URL магазина</td>
 </tr>
 </tbody>
@@ -380,7 +376,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
 <h4 id="4-2-1-get-terminal_id-id-">4.2.1. <code>GET</code> - получить объект с <code>terminal_id={id}</code></h4>
-<p>Вид команды: <code>GET http://bi.datawiz.io/api/v1/terminals/CAT11</code> - получить объект с <code>terminal_id=&quot;CAT11&quot;</code> </p>
+<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/terminals/CAT11</code> - получить объект с <code>terminal_id=&quot;CAT11&quot;</code> </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервра в формате JSON </li>
@@ -392,18 +388,18 @@ Allow: GET, POST, HEAD, OPTIONS
 </ul>
 <h5 id="-">Ответ с сервера:</h5>
 <p>При отправке на сервер команды <code>GET /terminals/{id}</code> с пустым телом запроса сервер возвращает объект заданной структуры в формате JSON или сообщение об ошибке. </p>
-<p>Например, <code>GET http://bi.datawiz.io/api/v1/terminals/1-1/.json</code>: </p>
+<p>Например, <code>GET http://api.datawiz.io/api/v1/terminals/1-1/.json</code>: </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 
 {
-    &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/terminals/1-1/&quot;, 
+    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/terminals/1-1/&quot;, 
     &quot;terminal_id&quot;: &quot;1-1&quot;, 
     &quot;name&quot;: &quot;Kassa 1&quot;, 
     &quot;shop_id&quot;: &quot;1&quot;, 
-    &quot;shop_url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/1&quot;
+    &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/1&quot;
 }
 </code></pre><h5 id="-">Сообщение об ошибке:</h5>
 <p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанным в ключе <code>detail</code>: </p>
@@ -419,7 +415,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <p>Фактически данный запрос работает, как два последовательных запроса: 
 1 Удалить объект со старым terminal_id = {id} (<code>DELETE</code>) 
 2 Создать новый объект с новым <code>terminal_id</code> (<code>POST</code>) </p>
-<p>Вид команды: <code>PUT http://bi.datawiz.io/api/v1/terminals/1-1/.json</code> - заменить объект с terminal_id=&quot;1-1&quot; на другой </p>
+<p>Вид команды: <code>PUT http://api.datawiz.io/api/v1/terminals/1-1/.json</code> - заменить объект с terminal_id=&quot;1-1&quot; на другой </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
@@ -434,7 +430,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <p>В запросе передается JSON-объект с новым значением объекта </p>
 <p>Важны все три поля: <code>terminal_id</code>, <code>shop_id</code> и <code>name</code>. </p>
 <p>Пример запроса на замену объекта в <em>Списке кассовых терминалов</em>: </p>
-<p><code>PUT http://bi.datawiz.io/api/v1/terminals/1-1/.json</code> </p>
+<p><code>PUT http://api.datawiz.io/api/v1/terminals/1-1/.json</code> </p>
 <pre><code>{
      &quot;terminal_id&quot;: &quot;1-100&quot;, 
      &quot;name&quot;: &quot;Another Name&quot;,
@@ -451,11 +447,11 @@ Vary: Accept
 Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH 
 
 {
-    &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/terminals/1-100/&quot;, 
+    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/terminals/1-100/&quot;, 
     &quot;terminal_id&quot;: &quot;1-100&quot;, 
     &quot;name&quot;: &quot;Another Name&quot;, 
     &quot;shop_id&quot;: &quot;1&quot;, 
-    &quot;shop_url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/1&quot;
+    &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/1&quot;
 }
 </code></pre><h5 id="-constraints-">Ограничение (Constraints):</h5>
 <ul>
@@ -479,7 +475,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h4 id="4-2-3-patch-terminals-id-">4.2.3. <code>PATCH /terminals/{id}/</code> - изменить значение <em>отдельных</em> полей объекта</h4>
 <p>Команда <code>PATCH</code> используется, если нужно изменить отдельные поля объекта. Команда <code>PATCH</code> во всем похожа на команду <code>PUT</code>, только в ней можно указывать не весь объект, а только те поля, которые необходимо изменить. </p>
-<p>Вид команды: <code>PATCH http://bi.datawiz.io/api/v1/terminals/1-100/.json</code> - заменить отдельные поля объекта с <code>terminal_id=1-100</code> на другие</p>
+<p>Вид команды: <code>PATCH http://api.datawiz.io/api/v1/terminals/1-100/.json</code> - заменить отдельные поля объекта с <code>terminal_id=1-100</code> на другие</p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
@@ -494,7 +490,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <p>В запросе передается JSON-объект с новым значением <em>отдельных</em> полей объекта </p>
 <p>Важны все три поля: <code>terminal_id</code>, <code>shop_id</code> и <code>name</code>. </p>
 <p>Пример запроса на замену значения поля <code>name</code> для объекта с <code>terminal_id=1-100</code> в <em>Списке кассовых терминалов</em>: </p>
-<p><code>PATCH http://bi.datawiz.io/api/v1/terminals/1-100/.json</code> </p>
+<p><code>PATCH http://api.datawiz.io/api/v1/terminals/1-100/.json</code> </p>
 <pre><code>{
      &quot;name&quot;: &quot;Terminal #100&quot; 
 }
@@ -508,11 +504,11 @@ Vary: Accept
 Allow: GET, POST, HEAD, OPTIONS 
 
 {
-    &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/terminals/1-100/&quot;, 
+    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/terminals/1-100/&quot;, 
     &quot;terminal_id&quot;: &quot;1-100&quot;, 
     &quot;name&quot;: &quot;Terminal #100&quot;, 
     &quot;shop_id&quot;: &quot;1&quot;, 
-    &quot;shop_url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/1&quot;
+    &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/1&quot;
 }
 </code></pre><h5 id="-constraints-">Ограничение (Constraints):</h5>
 <ul>
@@ -536,7 +532,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h4 id="4-2-4-delete-terminals-id-">4.2.4. <code>DELETE /terminals/{id}/</code> - изъять из <em>Списка кассовых терминалов</em></h4>
 <p>Команда <code>DELETE</code> используется для извлечения указанного объекта из <em>Списка кассовых терминалов</em> </p>
-<p>Вид команды: <code>DELETE http://bi.datawiz.io/api/v1/terminals/1-100/</code> - изъять обьект с terminal_id=<code>1-100</code></p>
+<p>Вид команды: <code>DELETE http://api.datawiz.io/api/v1/terminals/1-100/</code> - изъять обьект с terminal_id=<code>1-100</code></p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - взаимодействовать с сервером в формате JSON </li>
