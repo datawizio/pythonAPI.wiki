@@ -1,15 +1,16 @@
 <h1 id="-rest-api">Справочник ресурсов REST API</h1>
-<p>Теперь, давайте ознакомимся с ресурсами REST API. Всего REST API представляет доступ к 7 ресурсам:</p>
+<p>Теперь, давайте ознакомимся с ресурсами REST API. Всего REST API представляет доступ к 8 ресурсам:</p>
 <ol>
 <li><code>Shops</code> - список магазинов клиента (только чтение)</li>
 <li><code>Terminals</code> - список кассовых терминалов для каждого из магазинов</li>
 <li><code>Categories</code> - иерархический список категорий товаров</li>
 <li><code>Units</code> - единицы измерения</li>
+<li><code>Products</code> - номенклатура (список товаров)</li>
 <li><code>Loyalty</code> - программа лояльности</li>
 <li><code>Cashiers</code> - список кассиров</li>
 <li><code>Receipts</code>/<code>Cartitems</code> - чеки</li>
 </ol>
-<p>Ресурсы с п.1 по п.6 являются справочниками и необходимы для правильного представление информации из п.7 Чеки.</p>
+<p>Ресурсы с п.1 по п.7 являются справочниками и необходимы для правильного представление информации из п.8 Чеки.</p>
 <p>Все ресурсы связаны друг с другом. Вот краткое описание связей:</p>
 <ol>
 <li>Пользователь сервиса (<code>Client</code>) может иметь несколько магазинов (<code>Client-&gt;Shops</code>). Но не менее одного. - Связь &quot;Один ко многим&quot;</li>
@@ -20,6 +21,8 @@
 Категории второго уровня представляют вершину иерархии категорий товаров</li>
 <li>Единицы измерения (<code>Units</code>) могут быть целыми (их можно посчитать) (<code>шт.</code>) и дробными (их можно разделить на части) (<code>кг.</code>).
 Также единицы измерения могут быть упаковками (<code>ящ. 12 шт.</code>)</li>
+<li>Номенклатура (список товаров) (<code>Products</code>) содержит наименования товаров. Каждый товар привязан (связь 1:1) к единице измерения (<code>Product-&gt;Unit</code>)
+и к категории товара (<code>Product-&gt;Category</code>) (связь 1:1). И в первом и во втором случае связи должны быть определены.</li>
 <li>Программа лояльности (<code>Loyalty</code>) - данные о клиенте-учаснике программы лояльности (ид.карточки клиента, имя, день рождения...)</li>
 <li>Список кассиров (<code>Cashiers</code>) - глобальный список (не привязанный к конкретному магазину) всех касиров (идентификатор, имя)</li>
 <li>Чеки. (<code>Receipts</code>) - список чеков. Центральный елемент всей структуры. Каждый чек идентифицируються связкой полей:
@@ -43,6 +46,7 @@ Allow: GET, HEAD, OPTIONS
 
 {
     &quot;terminals&quot;: &quot;http://api.datawiz.io/api/v1/terminals/&quot;, 
+    &quot;products&quot;: &quot;http://api.datawiz.io/api/v1/products/&quot;, 
     &quot;cashiers&quot;: &quot;http://api.datawiz.io/api/v1/cashiers/&quot;, 
     &quot;units&quot;: &quot;http://api.datawiz.io/api/v1/units/&quot;, 
     &quot;shops&quot;: &quot;http://api.datawiz.io/api/v1/shops&quot;, 
@@ -92,31 +96,31 @@ Allow: GET, HEAD, OPTIONS
 <tr>
 <td><code>address</code></td>
 <td>строка</td>
-<td style="text-align:center">!!!</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">адрес магазина</td>
+<td style="text-align:left">адреса магазина</td>
 </tr>
 <tr>
 <td><code>open_date</code></td>
 <td>строка</td>
-<td style="text-align:center">!!!</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">дата открытия магазина</td>
 </tr>
 <tr>
 <td><code>longitude</code></td>
-<td>строка</td>
-<td style="text-align:center">!!!</td>
+<td>число</td>
+<td style="text-align:center">100</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">долгота</td>
 </tr>
 <tr>
 <td><code>latitude</code></td>
-<td>строка</td>
-<td style="text-align:center">!!!</td>
+<td>число</td>
+<td style="text-align:center">100</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">широта</td>
@@ -252,31 +256,31 @@ Allow: GET, HEAD, OPTIONS
 <tr>
 <td><code>address</code></td>
 <td>строка</td>
-<td style="text-align:center">!!!</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">адрес магазина</td>
+<td style="text-align:left">адреса магазина</td>
 </tr>
 <tr>
 <td><code>open_date</code></td>
 <td>строка</td>
-<td style="text-align:center">!!!</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">дата открытия магазина</td>
 </tr>
 <tr>
 <td><code>longitude</code></td>
-<td>строка</td>
-<td style="text-align:center">!!!</td>
+<td>число</td>
+<td style="text-align:center">100</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">долгота</td>
 </tr>
 <tr>
 <td><code>latitude</code></td>
-<td>строка</td>
-<td style="text-align:center">!!!</td>
+<td>число</td>
+<td style="text-align:center">100</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">широта</td>
@@ -290,7 +294,7 @@ Allow: GET, HEAD, OPTIONS
 <li><code>OPTIONS</code> - мета-информация по структуре объекта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
-<h4 id="2-2-1-get-shop_id-id-">2.2.1. <code>GET</code> - получить объект с <code>shop_id = {id}</code></h4>
+<h4 id="2-2-1-get-product_id-id-">2.2.1. <code>GET</code> - получить объект с <code>product_id = {id}</code></h4>
 <p>Вид команды: <code>GET http://api.datawiz.io/api/v1/shops/12345</code> - получить объект с <code>shop_id = 12345</code> </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
