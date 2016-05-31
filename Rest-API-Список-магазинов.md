@@ -1,5 +1,5 @@
 <h1 id="-rest-api">Справочник ресурсов REST API</h1>
-<p>Теперь, давайте ознакомимся с ресурсами REST API. Всего REST API представляет доступ к 8 ресурсам:</p>
+<p>Теперь, давайте ознакомимся с ресурсами REST API. Всего REST API представляет доступ к 7 ресурсам:</p>
 <ol>
 <li><code>Shops</code> - список магазинов клиента (только чтение)</li>
 <li><code>Terminals</code> - список кассовых терминалов для каждого из магазинов</li>
@@ -10,7 +10,7 @@
 <li><code>Cashiers</code> - список кассиров</li>
 <li><code>Receipts</code>/<code>Cartitems</code> - чеки</li>
 </ol>
-<p>Ресурсы с п.1 по п.7 являются спрвочниками и необходимы для правильного представление информации из п.8 Чеки.</p>
+<p>Ресурсы с п.1 по п.6 являются справочниками и необходимы для правильного представление информации из п.7 Чеки.</p>
 <p>Все ресурсы связаны друг с другом. Вот краткое описание связей:</p>
 <ol>
 <li>Пользователь сервиса (<code>Client</code>) может иметь несколько магазинов (<code>Client-&gt;Shops</code>). Но не менее одного. - Связь &quot;Один ко многим&quot;</li>
@@ -21,8 +21,6 @@
 Категории второго уровня представляют вершину иерархии категорий товаров</li>
 <li>Единицы измерения (<code>Units</code>) могут быть целыми (их можно посчитать) (<code>шт.</code>) и дробными (их можно разделить на части) (<code>кг.</code>).
 Также единицы измерения могут быть упаковками (<code>ящ. 12 шт.</code>)</li>
-<li>Номенклатура (список товаров) (<code>Products</code>) содержит наименования товаров. Каждый товар привязан (связь 1:1) к единице измерения (<code>Product-&gt;Unit</code>)
-и к категории товара (<code>Product-&gt;Category</code>) (связь 1:1). И в первом и во втором случае связи должны быть определены.</li>
 <li>Программа лояльности (<code>Loyalty</code>) - данные о клиенте-учаснике программы лояльности (ид.карточки клиента, имя, день рождения...)</li>
 <li>Список кассиров (<code>Cashiers</code>) - глобальный список (не привязанный к конкретному магазину) всех касиров (идентификатор, имя)</li>
 <li>Чеки. (<code>Receipts</code>) - список чеков. Центральный елемент всей структуры. Каждый чек идентифицируються связкой полей:
@@ -37,22 +35,22 @@
 Каждая позиция (<code>Cartitem</code>) указывает на товар из &quot;Списка номенклатуры&quot; (<code>Product</code>) (связь 1:1) (связь должна быть определена), содержит цену за единицу товара, колличество и общую цену позиции.
 ЗАМЕЧАНИЕ: <code>Cartitems</code> рассматривается не как отдельный ресурс, а как часть Чека (<code>Receipt</code>).</li>
 </ul>
-<p>Перечень основных ресурсов REST API можно найти по адресу <a href="http://bi.datawiz.io/api/v1/">http://bi.datawiz.io/api/v1/</a>. Выполнив запрос к этому ресурсу получим следующий JSON-объект типа <code>словарь</code> (<code>dictionary</code>): 
-Запрос: <code>GET http://bi.datawiz.io/api/v1</code></p>
+<p>Перечень основных ресурсов REST API можно найти по адресу <a href="http://api.datawiz.io/api/v1/">http://api.datawiz.io/api/v1/</a>. Выполнив запрос к этому ресурсу получим следующий JSON-объект типа <code>словарь</code> (<code>dictionary</code>): 
+Запрос: <code>GET http://api.datawiz.io/api/v1</code></p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 
 {
-    &quot;terminals&quot;: &quot;http://bi.datawiz.io/api/v1/terminals/&quot;, 
-    &quot;products&quot;: &quot;http://bi.datawiz.io/api/v1/products/&quot;, 
-    &quot;cashiers&quot;: &quot;http://bi.datawiz.io/api/v1/cashiers/&quot;, 
-    &quot;units&quot;: &quot;http://bi.datawiz.io/api/v1/units/&quot;, 
-    &quot;shops&quot;: &quot;http://bi.datawiz.io/api/v1/shops&quot;, 
-    &quot;loyalty&quot;: &quot;http://bi.datawiz.io/api/v1/loyalty/&quot;, 
-    &quot;categories&quot;: &quot;http://bi.datawiz.io/api/v1/categories/&quot;, 
-    &quot;receipts&quot;: &quot;http://bi.datawiz.io/api/v1/receipts/&quot;
+    &quot;terminals&quot;: &quot;http://api.datawiz.io/api/v1/terminals/&quot;, 
+    &quot;products&quot;: &quot;http://api.datawiz.io/api/v1/products/&quot;, 
+    &quot;cashiers&quot;: &quot;http://api.datawiz.io/api/v1/cashiers/&quot;, 
+    &quot;units&quot;: &quot;http://api.datawiz.io/api/v1/units/&quot;, 
+    &quot;shops&quot;: &quot;http://api.datawiz.io/api/v1/shops&quot;, 
+    &quot;loyalty&quot;: &quot;http://api.datawiz.io/api/v1/loyalty/&quot;, 
+    &quot;categories&quot;: &quot;http://api.datawiz.io/api/v1/categories/&quot;, 
+    &quot;receipts&quot;: &quot;http://api.datawiz.io/api/v1/receipts/&quot;
 }
 </code></pre><h2 id="1-shops-">1. Ресурс <code>/shops/</code> (<em>Список магазинов</em>, Коллекция, Только для чтения)</h2>
 <p><em>Список магазинов</em> - это список названий магазинов сети клиента и соответствующие им идентификаторы. С помощью ресурса <code>/shops/</code> можно получить доступ &quot;только для чтения&quot; к списку магазинов. Добавлять/удалять магазины через REST API <em>нельзя</em>. При необходимости добавить/удалить магазин из сервиса обращайтесь к администратору сервиса.</p>
@@ -78,12 +76,12 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:left">url этого объекта </td>
 </tr>
 <tr>
-<td><code>shop_id</code></td>
+<td><code>terminal_id</code></td>
 <td>строка</td>
-<td style="text-align:center">50</td>
+<td style="text-align:center">!!!</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
+<td style="text-align:left">идентификатор кассового аппарата </td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -92,6 +90,22 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">наименование магазина</td>
+</tr>
+<tr>
+<td><code>shop_id</code></td>
+<td>строка</td>
+<td style="text-align:center">50</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
+</tr>
+<tr>
+<td><code>shop_url</code></td>
+<td>строка</td>
+<td style="text-align:center">!!!</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">url магазина</td>
 </tr>
 </tbody>
 </table>
@@ -103,7 +117,7 @@ Allow: GET, HEAD, OPTIONS
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
 <h4 id="1-2-1-get-shops-">1.2.1. <code>GET /shops/</code> - получить одну страницу коллекции.</h4>
-<p>Вид команды: <code>GET http://bi.datawiz.io/api/v1/shops</code></p>
+<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/shops</code></p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
@@ -121,7 +135,7 @@ Allow: GET, HEAD, OPTIONS
 <h5 id="-">Ответ с сервера:</h5>
 <p>Объект &quot;коллекция&quot; состоит из четырех полей (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Пример пустой коллекции, полученной в результате запроса: </p>
-<p><code>GET http://bi.datawiz.io/api/v1/shops/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/shops/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -129,23 +143,23 @@ Allow: GET, HEAD, OPTIONS
      &quot;results&quot;: [] 
 }
 </code></pre><p>Пример коллекции из 2-х элементов: 
-<code>GET http://bi.datawiz.io/api/v1/shops/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/shops/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
     &quot;count&quot;: 11, 
-    &quot;next&quot;: &quot;http://bi.datawiz.io/api/v1/shops/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/shops/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
-            &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/3&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/3&quot;, 
             &quot;shop_id&quot;: &quot;3&quot;, 
             &quot;name&quot;: &quot;Shop 1&quot;
         }, 
         {
-            &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/2&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/2&quot;, 
             &quot;shop_id&quot;: &quot;2&quot;, 
             &quot;name&quot;: &quot;Shop 2&quot;
         }
@@ -206,12 +220,12 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:left">url этого объекта </td>
 </tr>
 <tr>
-<td><code>shop_id</code></td>
+<td><code>terminal_id</code></td>
 <td>строка</td>
-<td style="text-align:center">50</td>
+<td style="text-align:center">!!!</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
+<td style="text-align:left">идентификатор кассового аппарата </td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -220,6 +234,22 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">наименование магазина</td>
+</tr>
+<tr>
+<td><code>shop_id</code></td>
+<td>строка</td>
+<td style="text-align:center">50</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
+</tr>
+<tr>
+<td><code>shop_url</code></td>
+<td>строка</td>
+<td style="text-align:center">!!!</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">url магазина</td>
 </tr>
 </tbody>
 </table>
@@ -231,7 +261,7 @@ Allow: GET, HEAD, OPTIONS
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
 <h4 id="2-2-1-get-product_id-id-">2.2.1. <code>GET</code> - получить объект с <code>product_id = {id}</code></h4>
-<p>Вид команды: <code>GET http://bi.datawiz.io/api/v1/shops/12345</code> - получить объект с <code>shop_id = 12345</code> </p>
+<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/shops/12345</code> - получить объект с <code>shop_id = 12345</code> </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервра в формате JSON </li>
@@ -243,14 +273,14 @@ Allow: GET, HEAD, OPTIONS
 </ul>
 <h5 id="-">Ответ с сервера:</h5>
 <p>При отправке на сервер команды <code>GET /shops/{id}</code> с пустым телом запроса сервер возвращает объект заданной структуры в формате JSON или сообщение об ошибке. </p>
-<p>Например, <code>GET http://bi.datawiz.io/api/v1/shops/1/.json</code>: </p>
+<p>Например, <code>GET http://api.datawiz.io/api/v1/shops/1/.json</code>: </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 
 {
-    &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/1&quot;, 
+    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/1&quot;, 
     &quot;shop_id&quot;: &quot;1&quot;, 
     &quot;name&quot;: &quot;Shop 1&quot;
 }
@@ -286,18 +316,17 @@ Allow: GET, HEAD, OPTIONS
     ]
 }
 </code></pre><h1 id="-rest-api">Справочник ресурсов REST API</h1>
-<p>Теперь, давайте ознакомимся с ресурсами REST API. Всего REST API представляет доступ к 8 ресурсам:</p>
+<p>Теперь, давайте ознакомимся с ресурсами REST API. Всего REST API представляет доступ к 7 ресурсам:</p>
 <ol>
 <li><code>Shops</code> - список магазинов клиента (только чтение)</li>
 <li><code>Terminals</code> - список кассовых терминалов для каждого из магазинов</li>
 <li><code>Categories</code> - иерархический список категорий товаров</li>
 <li><code>Units</code> - единицы измерения</li>
-<li><code>Products</code> - номенклатура (список товаров)</li>
 <li><code>Loyalty</code> - программа лояльности</li>
 <li><code>Cashiers</code> - список кассиров</li>
 <li><code>Receipts</code>/<code>Cartitems</code> - чеки</li>
 </ol>
-<p>Ресурсы с п.1 по п.7 являются спрвочниками и необходимы для правильного представление информации из п.8 Чеки.</p>
+<p>Ресурсы с п.1 по п.6 являются спрвочниками и необходимы для правильного представление информации из п.7 Чеки.</p>
 <p>Все ресурсы связаны друг с другом. Вот краткое описание связей:</p>
 <ol>
 <li>Пользователь сервиса (<code>Client</code>) может иметь несколько магазинов (<code>Client-&gt;Shops</code>). Но не менее одного. - Связь &quot;Один ко многим&quot;</li>
@@ -308,8 +337,6 @@ Allow: GET, HEAD, OPTIONS
 Категории второго уровня представляют вершину иерархии категорий товаров</li>
 <li>Единицы измерения (<code>Units</code>) могут быть целыми (их можно посчитать) (<code>шт.</code>) и дробными (их можно разделить на части) (<code>кг.</code>).
 Также единицы измерения могут быть упаковками (<code>ящ. 12 шт.</code>)</li>
-<li>Номенклатура (список товаров) (<code>Products</code>) содержит наименования товаров. Каждый товар привязан (связь 1:1) к единице измерения (<code>Product-&gt;Unit</code>)
-и к категории товара (<code>Product-&gt;Category</code>) (связь 1:1). И в первом и во втором случае связи должны быть определены.</li>
 <li>Программа лояльности (<code>Loyalty</code>) - данные о клиенте-учаснике программы лояльности (ид.карточки клиента, имя, день рождения...)</li>
 <li>Список кассиров (<code>Cashiers</code>) - глобальный список (не привязанный к конкретному магазину) всех касиров (идентификатор, имя)</li>
 <li>Чеки. (<code>Receipts</code>) - список чеков. Центральный елемент всей структуры. Каждый чек идентифицируються связкой полей:
@@ -324,22 +351,22 @@ Allow: GET, HEAD, OPTIONS
 Каждая позиция (<code>Cartitem</code>) указывает на товар из &quot;Списка номенклатуры&quot; (<code>Product</code>) (связь 1:1) (связь должна быть определена), содержит цену за единицу товара, колличество и общую цену позиции.
 ЗАМЕЧАНИЕ: <code>Cartitems</code> рассматривается не как отдельный ресурс, а как часть Чека (<code>Receipt</code>).</li>
 </ul>
-<p>Перечень основных ресурсов REST API можно найти по адресу <a href="http://bi.datawiz.io/api/v1/">http://bi.datawiz.io/api/v1/</a>. Выполнив запрос к этому ресурсу получим следующий JSON-объект типа <code>словарь</code> (<code>dictionary</code>): 
-Запрос: <code>GET http://bi.datawiz.io/api/v1</code></p>
+<p>Перечень основных ресурсов REST API можно найти по адресу <a href="http://api.datawiz.io/api/v1/">http://api.datawiz.io/api/v1/</a>. Выполнив запрос к этому ресурсу получим следующий JSON-объект типа <code>словарь</code> (<code>dictionary</code>): 
+Запрос: <code>GET http://api.datawiz.io/api/v1</code></p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 
 {
-    &quot;terminals&quot;: &quot;http://bi.datawiz.io/api/v1/terminals/&quot;, 
-    &quot;products&quot;: &quot;http://bi.datawiz.io/api/v1/products/&quot;, 
-    &quot;cashiers&quot;: &quot;http://bi.datawiz.io/api/v1/cashiers/&quot;, 
-    &quot;units&quot;: &quot;http://bi.datawiz.io/api/v1/units/&quot;, 
-    &quot;shops&quot;: &quot;http://bi.datawiz.io/api/v1/shops&quot;, 
-    &quot;loyalty&quot;: &quot;http://bi.datawiz.io/api/v1/loyalty/&quot;, 
-    &quot;categories&quot;: &quot;http://bi.datawiz.io/api/v1/categories/&quot;, 
-    &quot;receipts&quot;: &quot;http://bi.datawiz.io/api/v1/receipts/&quot;
+    &quot;terminals&quot;: &quot;http://api.datawiz.io/api/v1/terminals/&quot;, 
+    &quot;products&quot;: &quot;http://api.datawiz.io/api/v1/products/&quot;, 
+    &quot;cashiers&quot;: &quot;http://api.datawiz.io/api/v1/cashiers/&quot;, 
+    &quot;units&quot;: &quot;http://api.datawiz.io/api/v1/units/&quot;, 
+    &quot;shops&quot;: &quot;http://api.datawiz.io/api/v1/shops&quot;, 
+    &quot;loyalty&quot;: &quot;http://api.datawiz.io/api/v1/loyalty/&quot;, 
+    &quot;categories&quot;: &quot;http://api.datawiz.io/api/v1/categories/&quot;, 
+    &quot;receipts&quot;: &quot;http://api.datawiz.io/api/v1/receipts/&quot;
 }
 </code></pre><h2 id="1-shops-">1. Ресурс <code>/shops/</code> (<em>Список магазинов</em>, Коллекция, Только для чтения)</h2>
 <p><em>Список магазинов</em> - это список названий магазинов сети клиента и соответствующие им идентификаторы. С помощью ресурса <code>/shops/</code> можно получить доступ &quot;только для чтения&quot; к списку магазинов. Добавлять/удалять магазины через REST API <em>нельзя</em>. При необходимости добавить/удалить магазин из сервиса обращайтесь к администратору сервиса.</p>
@@ -390,7 +417,7 @@ Allow: GET, HEAD, OPTIONS
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
 <h4 id="1-2-1-get-shops-">1.2.1. <code>GET /shops/</code> - получить одну страницу коллекции.</h4>
-<p>Вид команды: <code>GET http://bi.datawiz.io/api/v1/shops</code></p>
+<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/shops</code></p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
@@ -408,7 +435,7 @@ Allow: GET, HEAD, OPTIONS
 <h5 id="-">Ответ с сервера:</h5>
 <p>Объект &quot;коллекция&quot; состоит из четырех полей (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Пример пустой коллекции, полученной в результате запроса: </p>
-<p><code>GET http://bi.datawiz.io/api/v1/shops/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/shops/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -416,23 +443,23 @@ Allow: GET, HEAD, OPTIONS
      &quot;results&quot;: [] 
 }
 </code></pre><p>Пример коллекции из 2-х элементов: 
-<code>GET http://bi.datawiz.io/api/v1/shops/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/shops/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
     &quot;count&quot;: 11, 
-    &quot;next&quot;: &quot;http://bi.datawiz.io/api/v1/shops/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/shops/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
-            &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/3&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/3&quot;, 
             &quot;shop_id&quot;: &quot;3&quot;, 
             &quot;name&quot;: &quot;Shop 1&quot;
         }, 
         {
-            &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/2&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/2&quot;, 
             &quot;shop_id&quot;: &quot;2&quot;, 
             &quot;name&quot;: &quot;Shop 2&quot;
         }
@@ -518,7 +545,7 @@ Allow: GET, HEAD, OPTIONS
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
 <h4 id="2-2-1-get-product_id-id-">2.2.1. <code>GET</code> - получить объект с <code>product_id = {id}</code></h4>
-<p>Вид команды: <code>GET http://bi.datawiz.io/api/v1/shops/12345</code> - получить объект с <code>shop_id = 12345</code> </p>
+<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/shops/12345</code> - получить объект с <code>shop_id = 12345</code> </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервра в формате JSON </li>
@@ -530,14 +557,14 @@ Allow: GET, HEAD, OPTIONS
 </ul>
 <h5 id="-">Ответ с сервера:</h5>
 <p>При отправке на сервер команды <code>GET /shops/{id}</code> с пустым телом запроса сервер возвращает объект заданной структуры в формате JSON или сообщение об ошибке. </p>
-<p>Например, <code>GET http://bi.datawiz.io/api/v1/shops/1/.json</code>: </p>
+<p>Например, <code>GET http://api.datawiz.io/api/v1/shops/1/.json</code>: </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 
 {
-    &quot;url&quot;: &quot;http://bi.datawiz.io/api/v1/shops/1&quot;, 
+    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/1&quot;, 
     &quot;shop_id&quot;: &quot;1&quot;, 
     &quot;name&quot;: &quot;Shop 1&quot;
 }
