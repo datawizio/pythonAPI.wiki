@@ -175,11 +175,17 @@ Allow: GET, HEAD, OPTIONS
             &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/3&quot;, 
             &quot;shop_id&quot;: &quot;3&quot;, 
             &quot;name&quot;: &quot;Shop 1&quot;
+            &quot;address&quot;: &quot;address Shop 1&quot; 
+            &quot;longitude&quot;: &quot;123&quot;         
+            &quot;latitude&quot;: &quot;123&quot;
         }, 
         {
             &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/2&quot;, 
             &quot;shop_id&quot;: &quot;2&quot;, 
             &quot;name&quot;: &quot;Shop 2&quot;
+            &quot;address&quot;: &quot;address Shop 1&quot; 
+            &quot;longitude&quot;: &quot;123&quot;         
+            &quot;latitude&quot;: &quot;123&quot;
         }
     ]
 }
