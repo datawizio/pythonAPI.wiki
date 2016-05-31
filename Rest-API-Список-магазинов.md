@@ -43,7 +43,6 @@ Allow: GET, HEAD, OPTIONS
 
 {
     &quot;terminals&quot;: &quot;http://api.datawiz.io/api/v1/terminals/&quot;, 
-    &quot;products&quot;: &quot;http://api.datawiz.io/api/v1/products/&quot;, 
     &quot;cashiers&quot;: &quot;http://api.datawiz.io/api/v1/cashiers/&quot;, 
     &quot;units&quot;: &quot;http://api.datawiz.io/api/v1/units/&quot;, 
     &quot;shops&quot;: &quot;http://api.datawiz.io/api/v1/shops&quot;, 
@@ -359,7 +358,6 @@ Allow: GET, HEAD, OPTIONS
 
 {
     &quot;terminals&quot;: &quot;http://api.datawiz.io/api/v1/terminals/&quot;, 
-    &quot;products&quot;: &quot;http://api.datawiz.io/api/v1/products/&quot;, 
     &quot;cashiers&quot;: &quot;http://api.datawiz.io/api/v1/cashiers/&quot;, 
     &quot;units&quot;: &quot;http://api.datawiz.io/api/v1/units/&quot;, 
     &quot;shops&quot;: &quot;http://api.datawiz.io/api/v1/shops&quot;, 
