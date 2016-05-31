@@ -351,6 +351,14 @@ Allow: GET, POST, HEAD, OPTIONS
 <td>нет</td>
 <td style="text-align:left">наименование категории товара</td>
 </tr>
+<tr>
+<td><code>parent_url</code></td>
+<td>URL</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">нет</td>
+<td>да</td>
+<td style="text-align:left">URL родительской категории</td>
+</tr>
 </tbody>
 </table>
 <h3 id="6-2-">6.2. Доступные команды:</h3>
