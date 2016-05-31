@@ -317,6 +317,11 @@ Allow: GET, HEAD, OPTIONS
     &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/shops/1&quot;, 
     &quot;shop_id&quot;: &quot;1&quot;, 
     &quot;name&quot;: &quot;Shop 1&quot;
+    &quot;address&quot;: &quot;address Shop 1&quot; 
+    &quot;longitude&quot;: &quot;123&quot;         
+    &quot;latitude&quot;: &quot;123&quot;
+
+           
 }
 </code></pre><h5 id="-">Сообщение об ошибке:</h5>
 <p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанное в ключе <code>detail</code> и/или в поле <code>http.response.content</code>: </p>
