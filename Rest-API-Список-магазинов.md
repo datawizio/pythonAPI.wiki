@@ -5,7 +5,6 @@
 <li><code>Terminals</code> - список кассовых терминалов для каждого из магазинов</li>
 <li><code>Categories</code> - иерархический список категорий товаров</li>
 <li><code>Units</code> - единицы измерения</li>
-<li><code>Products</code> - номенклатура (список товаров)</li>
 <li><code>Loyalty</code> - программа лояльности</li>
 <li><code>Cashiers</code> - список кассиров</li>
 <li><code>Receipts</code>/<code>Cartitems</code> - чеки</li>
