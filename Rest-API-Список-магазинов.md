@@ -112,7 +112,7 @@ Allow: GET, HEAD, OPTIONS
 <tr>
 <td><code>longitude</code></td>
 <td>число</td>
-<td style="text-align:center">100</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">долгота</td>
@@ -120,7 +120,7 @@ Allow: GET, HEAD, OPTIONS
 <tr>
 <td><code>latitude</code></td>
 <td>число</td>
-<td style="text-align:center">100</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">широта</td>
@@ -272,7 +272,7 @@ Allow: GET, HEAD, OPTIONS
 <tr>
 <td><code>longitude</code></td>
 <td>число</td>
-<td style="text-align:center">100</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">долгота</td>
@@ -280,7 +280,7 @@ Allow: GET, HEAD, OPTIONS
 <tr>
 <td><code>latitude</code></td>
 <td>число</td>
-<td style="text-align:center">100</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">широта</td>
@@ -294,7 +294,7 @@ Allow: GET, HEAD, OPTIONS
 <li><code>OPTIONS</code> - мета-информация по структуре объекта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
-<h4 id="2-2-1-get-product_id-id-">2.2.1. <code>GET</code> - получить объект с <code>product_id = {id}</code></h4>
+<h4 id="2-2-1-get-shop_id-id-">2.2.1. <code>GET</code> - получить объект с <code>shop_id = {id}</code></h4>
 <p>Вид команды: <code>GET http://api.datawiz.io/api/v1/shops/12345</code> - получить объект с <code>shop_id = 12345</code> </p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
