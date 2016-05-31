@@ -22,7 +22,7 @@
 <td style="text-align:left">url этого объекта </td>
 </tr>
 <tr>
-<td><code>barcode</code></td>
+<td><code>product_id</code></td>
 <td>строка</td>
 <td style="text-align:center">100</td>
 <td style="text-align:center">да</td>
@@ -30,7 +30,7 @@
 <td style="text-align:left">штрих-код</td>
 </tr>
 <tr>
-<td><code>product_id</code></td>
+<td><code>barcode</code></td>
 <td>строка</td>
 <td style="text-align:center">100</td>
 <td style="text-align:center">да</td>
