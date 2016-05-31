@@ -74,12 +74,12 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:left">url этого объекта </td>
 </tr>
 <tr>
-<td><code>terminal_id</code></td>
+<td><code>shop_id</code></td>
 <td>строка</td>
-<td style="text-align:center">!!!</td>
+<td style="text-align:center">50</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">идентификатор кассового аппарата </td>
+<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -90,20 +90,36 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:left">наименование магазина</td>
 </tr>
 <tr>
-<td><code>shop_id</code></td>
-<td>строка</td>
-<td style="text-align:center">50</td>
-<td style="text-align:center">нет</td>
-<td style="text-align:center">да</td>
-<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
-</tr>
-<tr>
-<td><code>shop_url</code></td>
+<td><code>address</code></td>
 <td>строка</td>
 <td style="text-align:center">!!!</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">url магазина</td>
+<td style="text-align:left">адрес магазина</td>
+</tr>
+<tr>
+<td><code>open_date</code></td>
+<td>строка</td>
+<td style="text-align:center">!!!</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">дата открытия магазина</td>
+</tr>
+<tr>
+<td><code>longitude</code></td>
+<td>строка</td>
+<td style="text-align:center">!!!</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">долгота</td>
+</tr>
+<tr>
+<td><code>latitude</code></td>
+<td>строка</td>
+<td style="text-align:center">!!!</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">широта</td>
 </tr>
 </tbody>
 </table>
@@ -218,12 +234,12 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:left">url этого объекта </td>
 </tr>
 <tr>
-<td><code>terminal_id</code></td>
+<td><code>shop_id</code></td>
 <td>строка</td>
-<td style="text-align:center">!!!</td>
+<td style="text-align:center">50</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">идентификатор кассового аппарата </td>
+<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -234,20 +250,36 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:left">наименование магазина</td>
 </tr>
 <tr>
-<td><code>shop_id</code></td>
-<td>строка</td>
-<td style="text-align:center">50</td>
-<td style="text-align:center">нет</td>
-<td style="text-align:center">да</td>
-<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
-</tr>
-<tr>
-<td><code>shop_url</code></td>
+<td><code>address</code></td>
 <td>строка</td>
 <td style="text-align:center">!!!</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">url магазина</td>
+<td style="text-align:left">адрес магазина</td>
+</tr>
+<tr>
+<td><code>open_date</code></td>
+<td>строка</td>
+<td style="text-align:center">!!!</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">дата открытия магазина</td>
+</tr>
+<tr>
+<td><code>longitude</code></td>
+<td>строка</td>
+<td style="text-align:center">!!!</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">долгота</td>
+</tr>
+<tr>
+<td><code>latitude</code></td>
+<td>строка</td>
+<td style="text-align:center">!!!</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">широта</td>
 </tr>
 </tbody>
 </table>
