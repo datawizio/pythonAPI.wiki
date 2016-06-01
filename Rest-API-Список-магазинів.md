@@ -75,7 +75,7 @@ Allow: GET, HEAD, OPTIONS
 <td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
-<td style="text-align:left">url цього об'єкту </td>
+<td style="text-align:left">url цього об'єкта </td>
 </tr>
 <tr>
 <td><code>shop_id</code></td>
@@ -131,7 +131,7 @@ Allow: GET, HEAD, OPTIONS
 <p>Для управління ресурсом <code>/shops/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
-<li><code>OPTIONS</code> - мета-інформація по структурі об'єкту </li>
+<li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
 <h4 id="1-2-1-get-shops-">1.2.1. <code>GET /shops/</code> - отримати одну сторінку колекції.</h4>
@@ -222,7 +222,7 @@ Allow: GET, HEAD, OPTIONS
 }
 </code></pre><h2 id="2-shops-id-id-">2. Ресурс <code>/shops/{id}</code> - певний об'єкт з <em>Списку магазинів</em> з ідентифікатором <code>{id}</code></h2>
 <p>Скориставшись ресурсом <code>/shops/{id}</code> можна завантажити з серверу об'єкт <code>Shop</code> із <em>Списку магазинів</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>shop_id</code> існуючого об'єкта. Перелік наявних об'єктів та їх ідентифікатори можна отримати скориставшись командою <code>GET /shops/</code> (детальніше див.вище розділ <em>&quot;1. Ресурс <code>/shops/</code> (Список магазинів, Колекція, Тільки для читання)&quot;</em>)</p>
-<h3 id="2-1-shop-">2.1. Структура об'єктаShop:</h3>
+<h3 id="2-1-shop-">2.1. Структура об'єкта Shop:</h3>
 <table>
 <thead>
 <tr>
@@ -297,7 +297,7 @@ Allow: GET, HEAD, OPTIONS
 <p>З ресурсом <code>/shops/{id}</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати об'єкт з <code>shop_id = {id}</code></li>
-<li><code>OPTIONS</code> - мета-інформація по структурі об'єкту</li>
+<li><code>OPTIONS</code> - мета-інформація по структурі об'єкта</li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
 <h4 id="2-2-1-get-shop_id-id-">2.2.1. <code>GET</code> - отримати об'єкт з <code>shop_id = {id}</code></h4>
