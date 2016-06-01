@@ -29,5 +29,3 @@ Starts the process of data transfer on the server.
 Starts the process of data  caching on the server.
 <p>[Up_DW.clear_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_DW.clear_receipts-(eng))
 Starts the process of receipts deleting on the server.
-<p>[Up_DW.register_user](https://github.com/datawizio/pythonAPI/wiki/Up_DW.register_user-(eng))
-Registers a new test user.
