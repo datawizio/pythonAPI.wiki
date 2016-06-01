@@ -18,7 +18,7 @@
 <p>[DW.get_sales_dynamics](https://github.com/datawizio/pythonAPI/wiki/DW.get_sales_dynamics-(eng)) Returns data about dynamics of product sales.
 <p>[DW.get_loyalty_sales](https://github.com/datawizio/pythonAPI/wiki/DW.get_loyalty_sales-(eng)) Returns data about sales considering loyalty program clients.    
 ##Manage user    
-<p>[Auth.generate_secret](https://github.com/datawizio/pythonAPI/wiki/Auth.generate_secret(en)) 
+<p>[Auth.generate_secret](https://github.com/datawizio/pythonAPI/wiki/Auth.generate_secret-(eng)) 
 Generates signature used to get access the API    
 <p>[Auth.register_user](https://github.com/datawizio/pythonAPI/wiki/Auth.register_user-(eng)) 
 Register a new client    
