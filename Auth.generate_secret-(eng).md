@@ -1,9 +1,9 @@
 ##Auth.generate_secret - generate user`s secret signature to access to API 
 ####<b>Parameters</b>   
 `email: str`   
- email/ login users name   
+ email/name of user
 `password: str`   
-users password 
+password of user
 
 
 
