@@ -312,8 +312,8 @@ Allow: GET, HEAD, OPTIONS
 <li><code>Format = json | api</code> - встановити формат даних. Аналог вищевказаних суфіксів </li>
 </ul>
 <h5 id="-">Ответ с сервера:</h5>
-<p>При отправке на сервер команды <code>GET /shops/{id}</code> с пустым телом запроса сервер возвращает объект заданной структуры в формате JSON или сообщение об ошибке. </p>
-<p>Например, <code>GET http://api.datawiz.io/api/v1/shops/1/.json</code>: </p>
+<p>При відправці на сервер команди <code>GET /shops/{id}</code> з пустим тілом запиту сервер повертає об'єкт заданої структури в форматі JSON чи повідомлення про помилку. </p>
+<p>Наприклад, <code>GET http://api.datawiz.io/api/v1/shops/1/.json</code>: </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
@@ -329,8 +329,8 @@ Allow: GET, HEAD, OPTIONS
 
            
 }
-</code></pre><h5 id="-">Сообщение об ошибке:</h5>
-<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанное в ключе <code>detail</code> и/или в поле <code>http.response.content</code>: </p>
+</code></pre><h5 id="-">Повідомлення про помилку:</h5>
+<p>У випадку виникнення помилки сервер повертає відповідь з відповідним статусом, а також повідомлення про помилку, записане в ключі <code>detail</code> і/чи в полі <code>http.response.content</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -339,8 +339,8 @@ Allow: GET, HEAD, OPTIONS
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="2-2-2-options-shops-id-">2.2.2.<code>OPTIONS/shops/{id}/</code>- мета-информация по структуре объекта</h4>
-<p>При выполнении данной команды возвращается такая JSON-структура: </p>
+</code></pre><h4 id="2-2-2-options-shops-id-">2.2.2.<code>OPTIONS/shops/{id}/</code>- мета-інформація по структурі об'єкта</h4>
+<p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/shops/1/</code> </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
