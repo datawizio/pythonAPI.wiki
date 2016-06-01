@@ -29,5 +29,3 @@
 Запускает на сервере процесс кеширования данных.
 <p>[Up_DW.clear_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.clear_receipts-(rus))
 Запускает на сервере процесс удаления чеков.
-<p>[Up_DW.register_user](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.register_user-(rus))
-Создает нового тестового пользователя.
