@@ -56,7 +56,7 @@
 </tbody>
 </table>
 <h3 id="5-2-">5.2. Доступні команди</h3>
-<p>С ресурсом <code>/categories/</code> підтримуються наступні команди: </p>
+<p>З ресурсом <code>/categories/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - добавити нову категорію товару або список категорій в <em>Довіднику категорій товарів</em> </li>
@@ -171,7 +171,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаними навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
 <p>ПРИМІТКА. Кожне повідомлення про помилку являє собою <em>колекцію</em> (<em>масив</em>) рядків символів. </p>
-<p>Приклад відповіді сервера при возникновении ошибки (поле <code>name</code> передано порожнім): </p>
+<p>Приклад відповіді сервера при виникненні помилки (поле <code>name</code> передано порожнім): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
@@ -181,7 +181,7 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="5-2-3-post-categories-bulk-">5.2.3. <code>POST /categories/</code> - пакетное (<em>bulk</em>) добавление об'єктів в <em>Довідник категорій товарів</em></h4>
+</code></pre><h4 id="5-2-3-post-categories-bulk-">5.2.3. <code>POST /categories/</code> - пакетне (<em>bulk</em>) додавання об'єктів в <em>Довідник категорій товарів</em></h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/categories/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -325,7 +325,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td>так</td>
-<td style="text-align:left">url этого об'єкта</td>
+<td style="text-align:left">url цього об'єкта</td>
 </tr>
 <tr>
 <td><code>category_id</code></td>
@@ -383,7 +383,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>format=json|api</code> - встановити формат даних. Аналог вищевказаних суфіксів </li>
 </ul>
 <h5 id="-">Відповідь з сервера:</h5>
-<p>При відправці на сервер команди <code>GET /categories/{id}</code> з порожнім тілом запиту сервер повертає об'єкт заданої структури в форматі JSON чи повідомлення про помилку. </p>
+<p>При відправлені на сервер команди <code>GET /categories/{id}</code> з порожнім тілом запиту сервер повертає об'єкт заданої структури в форматі JSON чи повідомлення про помилку. </p>
 <p>Наприклад , <code>GET http://api.datawiz.io/api/v1/categories/126/.json</code>: </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
@@ -455,7 +455,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
 <p>ПРИМІТКА. Кожне повідомлення про помилку являє собою <em>колекцію</em> (<em>масив</em>) рядків символів. </p>
-<p>Приклад відповіді сервера при виникнені помилки (поле <code>name</code> передано порожнім): </p>
+<p>Приклад відповіді сервера при виникненні помилки (поле <code>name</code> передано порожнім): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
@@ -479,16 +479,16 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
 </ul>
 <h5 id="-">Дані запиту:</h5>
-<p>В запросе передается JSON-об'єкт с новым значением <em>отдельных</em> полей об'єкта </p>
-<p>Важны все три поля: <code>category_id</code>, <code>shop_id</code> и <code>name</code>. </p>
-<p>Приклад запиту на замену значения поля <code>name</code> для об'єкта с <code>category_id=100</code> в <em>Довіднику категорій товарів</em>: </p>
+<p>В запиті передається JSON-об'єкт з новим значенням <em>окремих</em> полівоб'єкта </p>
+<p>Важливі всі три поля: <code>category_id</code>, <code>shop_id</code> і <code>name</code>. </p>
+<p>Приклад запиту на заміну значення поля <code>name</code> для об'єкта з <code>category_id=100</code> в <em>Довіднику категорій товарів</em>: </p>
 <p><code>PATCH http://api.datawiz.io/api/v1/categories/100/.json</code> </p>
 <pre><code>{
      &quot;name&quot;: &quot;category #100&quot; 
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
-<p>При коректній обробці запиту сервер повертає код статусу 200 і измененный об'єкт с заполненным полем <code>url</code>. </p>
-<p>ПРИМІТКА! Если менялось поле <code>category_id</code>, то и поле <code>url</code> також изменится! </p>
+<p>При коректній обробці запиту сервер повертає код статусу 200 і змінений об'єкт із заповненим полем <code>url</code>. </p>
+<p>ПРИМІТКА! Якщо змінювалось поле <code>category_id</code>, то і поле <code>url</code> також зміниться! </p>
 <p>Приклад відповіді сервера: </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application/json 
