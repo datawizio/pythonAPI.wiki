@@ -74,12 +74,12 @@
 <h3 id="11-2-">11.2. Доступні команди</h3>
 <p>З ресурсом <code>/loyalty/</code> підтримуються наступні команди: </p>
 <ul>
-<li><code>GET</code> - получить одну страницу коллекции </li>
+<li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - добавить запись либо множество записей в <em>Список клієнтів, які беруть участь в програмі лояльності</em> </li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
-<h4 id="2-2-1-get-loyalty-">11.2.1. <code>GET /loyalty/</code> - получить одну страницу коллекции.</h4>
+<h4 id="2-2-1-get-loyalty-">11.2.1. <code>GET /loyalty/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/loyalty/</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -89,17 +89,17 @@
 <h5 id="-">Параметри:</h5>
 <ul>
 <li><code>format=json|api</code> - аналог вищевказаних суфіксів </li>
-<li><code>page_size={nn}</code> - встановити розмір страницы равный <code>{nn}</code> объектов </li>
-<li><code>page={n}</code> - скачать страницу <code>{n}</code></li>
-<li><code>is_male={True,False}</code> - отображать только: True-<em>мужчин</em> либо False-<em>женщин</em></li>
-<li><code>search = {substring}</code> - отображать только объекты, в полях <code>client_name</code> либо <code>cardno</code> которых найдено фрагмент <em>&quot;{substring}&quot;</em> </li>
-<li><code>ordering=cardno|client_name|client_birthday|identifier</code> - сортировать по полю в алфавитном порядке (от меньшего - к большему) </li>
-<li><code>ordering=-cardno|-client_name|-client_birthday|-identifier</code> - сортировать по полю в обратном порядке </li>
+<li><code>page_size={nn}</code> - встановити розмір сторінки рівний <code>{nn}</code> об'єктів </li>
+<li><code>page={n}</code> - завантажити сторінку <code>{n}</code></li>
+<li><code>is_male={True,False}</code> - відображати тільки: True-<em>чоловіків</em> або False-<em>жінок</em></li>
+<li><code>search = {substring}</code> - відображати тільки об'єкти, в полях <code>client_name</code> або <code>cardno</code> яких знайдено фрагмент <em>&quot;{substring}&quot;</em> </li>
+<li><code>ordering=cardno|client_name|client_birthday|identifier</code> - сортувати по полю в алфавітному порядку (від меншого - до більшого) </li>
+<li><code>ordering=-cardno|-client_name|-client_birthday|-identifier</code> - сортувати по полю в зворотньому порядку </li>
 </ul>
-<p><em>ЗАМЕЧАНИЕ:</em> <code>identifier</code> - означает сортировать по полю <code>loyalty_id</code></p>
+<p><em>ПРИМІТКА:</em> <code>identifier</code> - означає сортувати по полю <code>loyalty_id</code></p>
 <h5 id="-">Відповідь з сервера:</h5>
-<p>Объект &quot;колекція&quot; із чотирьох полів (<code>count</code>,<code>next</code>, <code>previous</code>,<code>results</code>). </p>
-<p>Приклад пустой коллекции, полученной в результате запроса: </p>
+<p>Об'єкт &quot;колекція&quot; із чотирьох полів (<code>count</code>,<code>next</code>, <code>previous</code>,<code>results</code>). </p>
+<p>Приклад пустої колекції, отриманої в результаті запиту: </p>
 <p><code>GET http://api.datawiz.io/api/v1/loyalty/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0, 
@@ -140,7 +140,7 @@ Allow: GET, POST, HEAD, OPTIONS
     ]
 }
 </code></pre><h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записанною в ключе <code>detail</code>: </p>
+<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаною в ключі <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -149,7 +149,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="11-2-2-post-loyalty-">11.2.2. <code>POST /loyalty/</code> - добавить одну запись в <em>Список клієнтів, які беруть участь в програмі лояльності</em></h4>
+</code></pre><h4 id="11-2-2-post-loyalty-">11.2.2. <code>POST /loyalty/</code> - додати один запис в <em>Список клієнтів, які беруть участь в програмі лояльності</em></h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/loyalty/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -163,7 +163,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 </ul>
 <h5 id="-">Дані запиту:</h5>
 <p>В запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує новий товар. Важливі поля: <code>loyalty_id</code>, <code>client_name</code>, <code>client_birthday</code>. Порядок послідовності полів не принциповий.</p>
-<p>Приклад запиту на добавление одного нового об'єкта в <em>Список клієнтів, які беруть участь в програмі лояльності</em>: 
+<p>Приклад запиту на додавання одного нового об'єкта в <em>Список клієнтів, які беруть участь в програмі лояльності</em>: 
 <code>POST http://api.datawiz.io/api/v1/loyalty/.json</code> </p>
 <pre><code>{
     &quot;loyalty_id&quot;: &quot;3&quot;, 
@@ -174,7 +174,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
     &quot;is_male&quot;: false, 
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
-<p>При коректній обробці запиту сервер повертає код статусу 201 и статус создания обьекта. </p>
+<p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
 <p>Приклад відповіді сервера: </p>
 <pre><code>HTTP 201 CREATED 
 Content-Type: application/json 
@@ -188,14 +188,14 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h5 id="-constraints-">Умови та обмеження (Constraints):</h5>
 <ul>
-<li>Якщо об'єкт з ідентифікатором <code>loyalty_id</code> уже существует на сервере, то указанный запрос заменит объект на сервере (replace) без предупреждения.</li>
-<li>Формат даты в поле <code>client_birthday</code> должен быть:  &#39;YYYY-MM-DD&#39; </li>
-<li>Все остальные поля могут быть <code>null</code></li>
+<li>Якщо об'єкт з ідентифікатором <code>loyalty_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
+<li>Формат дати в полі <code>client_birthday</code> повинен бути:  &#39;YYYY-MM-DD&#39; </li>
+<li>Всі інші поля можуть бути <code>null</code></li>
 </ul>
 <h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всего об'єкта, то повідомлення про помилку будет записано напротив ключа <code>non_field_errors</code>. </p>
+<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
 <p>ПРИМІТКА. Кожне повідомлення про помилку являє собою <em>колекцію</em> (<em>масив</em>) рядкових символів. </p>
-<p>Приклад відповіді сервера при виникненні помилки (поле <code>client_birthday</code> заполнено некоректно): </p>
+<p>Приклад відповіді сервера при виникненні помилки (поле <code>client_birthday</code> заповнено некоректно): </p>
 <pre><code>HTTP 400 BAD REQUEST
 Content-Type: application/json
 Vary: Accept
@@ -206,7 +206,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;Date has wrong format. Use one of these formats instead: YYYY[-MM[-DD]], YYYY-MM-DD&quot;
     ]
 }
-</code></pre><h4 id="11-2-3-post-loyalty-bulk-">11.2.3. <code>POST /loyalty/</code> - пакетное (<em>bulk</em>) добавление объектов в <em>Список клієнтів, які беруть участь в програмі лояльності</em></h4>
+</code></pre><h4 id="11-2-3-post-loyalty-bulk-">11.2.3. <code>POST /loyalty/</code> - пакетне (<em>bulk</em>) додавання об'єктів у <em>Список клієнтів, які беруть участь в програмі лояльності</em></h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/loyalty/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -219,8 +219,8 @@ Allow: GET, POST, HEAD, OPTIONS
 <li>`format=api - взаємодіяти з сервером в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="-">Дані запиту:</h5>
-<p>В запиті передається JSON-об'єкт типу <em>список (list)</em>, который содержит один или более объект, описывающий новую единицу измерения. Передача на сервер объектов не по одиночке, а списком позволяет значительно увеличить скорость передачи объектов.</p>
-<p>Приклад запиту на пакетное добавление трёх новых объектов в <em>Список клієнтів, які беруть участь в програмі лояльності</em>:
+<p>В запиті передається JSON-об'єкт типу <em>список (list)</em>, який містить один чи більше об'єктів, які описують нову одиницю виміру. Передача на сервер об'єктів не по одному, а списком дозволяє значно збільшити швидкість передачі об'єктів.</p>
+<p>Приклад запиту на пакетне додавання трьох трёх новых объектов в <em>Список клієнтів, які беруть участь в програмі лояльності</em>:
 <code>POST http://api.datawiz.io/api/v1/loyalty/.json</code> </p>
 <pre><code>[
     {
