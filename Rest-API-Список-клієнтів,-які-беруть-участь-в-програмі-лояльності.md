@@ -19,23 +19,23 @@
 <td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td>так</td>
-<td style="text-align:left">url этого об'єкта </td>
+<td style="text-align:left">url цього об'єкта </td>
 </tr>
 <tr>
 <td><code>loyalty_id</code></td>
-<td>строка</td>
+<td>рядок</td>
 <td style="text-align:center">50</td>
 <td style="text-align:center">так</td>
 <td>ні</td>
-<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> учасника программы лояльности с клиентской бухгалтерской программы </td>
+<td style="text-align:left">повинен бути унікальним і відповідати <code>id</code> учасника програми лояльності з клієнтської бухгалтерської програми </td>
 </tr>
 <tr>
 <td><code>cardno</code></td>
-<td>строка</td>
+<td>рядок</td>
 <td style="text-align:center">20</td>
 <td style="text-align:center">ні</td>
 <td>ні</td>
-<td style="text-align:left">номер дисконтной карты</td>
+<td style="text-align:left">номер дисконтної карти</td>
 </tr>
 <tr>
 <td><code>discount</code></td>
@@ -43,11 +43,11 @@
 <td style="text-align:center">20.4</td>
 <td style="text-align:center">ні</td>
 <td>ні</td>
-<td style="text-align:left">скидка</td>
+<td style="text-align:left">знижка</td>
 </tr>
 <tr>
 <td><code>client_name</code></td>
-<td>строка</td>
+<td>рядок</td>
 <td style="text-align:center">200</td>
 <td style="text-align:center">так</td>
 <td>ні</td>
@@ -76,7 +76,7 @@
 <ul>
 <li><code>GET</code> - получить одну страницу коллекции </li>
 <li><code>POST</code> - добавить запись либо множество записей в <em>Список клієнтів, які беруть участь в програмі лояльності</em> </li>
-<li><code>OPTIONS</code> - мета-информация по структуре об'єкта </li>
+<li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
 <h4 id="2-2-1-get-loyalty-">11.2.1. <code>GET /loyalty/</code> - получить одну страницу коллекции.</h4>
@@ -98,8 +98,8 @@
 </ul>
 <p><em>ЗАМЕЧАНИЕ:</em> <code>identifier</code> - означает сортировать по полю <code>loyalty_id</code></p>
 <h5 id="-">Відповідь з сервера:</h5>
-<p>Объект &quot;колекція&quot; из четырех полей (<code>count</code>,<code>next</code>, <code>previous</code>,<code>results</code>). </p>
-<p>Пример пустой коллекции, полученной в результате запроса: </p>
+<p>Объект &quot;колекція&quot; із чотирьох полів (<code>count</code>,<code>next</code>, <code>previous</code>,<code>results</code>). </p>
+<p>Приклад пустой коллекции, полученной в результате запроса: </p>
 <p><code>GET http://api.datawiz.io/api/v1/loyalty/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0, 
@@ -107,7 +107,7 @@
      &quot;previous&quot;: null, 
      &quot;results&quot;: [] 
 }
-</code></pre><p>Пример коллекции из 2-х элементов: 
+</code></pre><p>Приклад колекції із 2-х елементів: 
 <code>GET http://api.datawiz.io/api/v1/loyalty/?format=json&amp;page_size=2</code>: </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
@@ -140,7 +140,7 @@ Allow: GET, POST, HEAD, OPTIONS
     ]
 }
 </code></pre><h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також сообщением об ошибке, записанною в ключе <code>detail</code>: </p>
+<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записанною в ключе <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -162,8 +162,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li>`format=api - взаємодіяти з сервером в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="-">Дані запиту:</h5>
-<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает новый товар. Важны поля: <code>loyalty_id</code>, <code>client_name</code>, <code>client_birthday</code>. Порядок следования полей не принципиален.</p>
-<p>Пример запроса на добавление одного нового об'єкта в <em>Список клієнтів, які беруть участь в програмі лояльності</em>: 
+<p>В запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує новий товар. Важливі поля: <code>loyalty_id</code>, <code>client_name</code>, <code>client_birthday</code>. Порядок послідовності полів не принциповий.</p>
+<p>Приклад запиту на добавление одного нового об'єкта в <em>Список клієнтів, які беруть участь в програмі лояльності</em>: 
 <code>POST http://api.datawiz.io/api/v1/loyalty/.json</code> </p>
 <pre><code>{
     &quot;loyalty_id&quot;: &quot;3&quot;, 
@@ -219,8 +219,8 @@ Allow: GET, POST, HEAD, OPTIONS
 <li>`format=api - взаємодіяти з сервером в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="-">Дані запиту:</h5>
-<p>В запросе передается JSON-объект типа <em>список (list)</em>, который содержит один или более объект, описывающий новую единицу измерения. Передача на сервер объектов не по одиночке, а списком позволяет значительно увеличить скорость передачи объектов.</p>
-<p>Пример запроса на пакетное добавление трёх новых объектов в <em>Список клієнтів, які беруть участь в програмі лояльності</em>:
+<p>В запиті передається JSON-об'єкт типу <em>список (list)</em>, который содержит один или более объект, описывающий новую единицу измерения. Передача на сервер объектов не по одиночке, а списком позволяет значительно увеличить скорость передачи объектов.</p>
+<p>Приклад запиту на пакетное добавление трёх новых объектов в <em>Список клієнтів, які беруть участь в програмі лояльності</em>:
 <code>POST http://api.datawiz.io/api/v1/loyalty/.json</code> </p>
 <pre><code>[
     {
@@ -285,7 +285,7 @@ Allow: GET, POST, HEAD, OPTIONS
     }
 ]
 </code></pre><p>Как видно, ошибка произошла в третьем объекте, в поле <code>name</code>. Тут же указана и причина ошибки.</p>
-<h4 id="11-2-4-options-loyalty-">11.2.4. <code>OPTIONS /loyalty/</code> - мета-информация по структуре об'єкта </h4>
+<h4 id="11-2-4-options-loyalty-">11.2.4. <code>OPTIONS /loyalty/</code> - мета-інформація по структурі об'єкта </h4>
 <p>При выполнении данной команды возвращается такая JSON-структура: </p>
 <p><code>OPTIONS /api/v1/loyalty/</code> </p>
 <pre><code>HTTP 200 OK
@@ -352,8 +352,8 @@ Allow: GET, POST, HEAD, OPTIONS
         }
     }
 }
-</code></pre><h2 id="12-loyalty-id-">12. Ресурс <code>loyalty/{id}</code> - определенный объект из <em>Списку клієнтів, які беруть участь в програмі лояльності</em></h2>
-<p>Воспользовавшись ресурсом <code>/loyalty/{id}</code> можно получить с сервера, модифицировать полностью и частично, а також удалить выбранный объект из <em>Списку клієнтів, які беруть участь в програмі лояльності</em>. Для выбора нужного об'єкта необходимо заменить <code>{id}</code> в URL ресурса на идентификатор из поля <code>loyalty_id</code> существующего об'єкта. Перечень существующих объектов и их идентификаторов можно получить воспользовавшись командой &#39;GET /loyalty/&#39; (подробнее см.раздел <em>&quot;[11. Ресурс <code>/loyalty/</code> (Список клієнтів, які беруть участь в програмі лояльності, Колекція)]&quot;</em>) </p>
+</code></pre><h2 id="12-loyalty-id-">12. Ресурс <code>loyalty/{id}</code> - визначений об'єкт із <em>Списку клієнтів, які беруть участь в програмі лояльності</em></h2>
+<p>Скориставшись ресурсом <code>/loyalty/{id}</code> можна отримати з сервера, модифікувати повністю і частково, а також видалити вибраний об'єкт із <em>Списку клієнтів, які беруть участь в програмі лояльності</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>loyalty_id</code> існуючого об'єкта. Перелік існуючих об'єктів і їх ідентифікаторів можна отримати скориставшись командою &#39;GET /loyalty/&#39; (детальніше див.розділ <em>&quot;[11. Ресурс <code>/loyalty/</code> (Список клієнтів, які беруть участь в програмі лояльності, Колекція)]&quot;</em>) </p>
 <h3 id="12-1-">12.1. Структура об'єкта:</h3>
 <table>
 <thead>
@@ -373,23 +373,23 @@ Allow: GET, POST, HEAD, OPTIONS
 <td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td>так</td>
-<td style="text-align:left">url этого об'єкта </td>
+<td style="text-align:left">url цього об'єкта </td>
 </tr>
 <tr>
 <td><code>loyalty_id</code></td>
-<td>строка</td>
+<td>рядок</td>
 <td style="text-align:center">50</td>
 <td style="text-align:center">так</td>
 <td>ні</td>
-<td style="text-align:left">должен быть уникальным и соответствовать <code>id</code> учасника программы лояльности с клиентской бухгалтерской программы </td>
+<td style="text-align:left">повинен бути унікальним і відповідати <code>id</code> учасника програми лояльності з клієнтської бухгалтерської програми </td>
 </tr>
 <tr>
 <td><code>cardno</code></td>
-<td>строка</td>
+<td>рядок</td>
 <td style="text-align:center">20</td>
 <td style="text-align:center">ні</td>
 <td>ні</td>
-<td style="text-align:left">номер дисконтной карты</td>
+<td style="text-align:left">номер дисконтної карти</td>
 </tr>
 <tr>
 <td><code>discount</code></td>
@@ -397,11 +397,11 @@ Allow: GET, POST, HEAD, OPTIONS
 <td style="text-align:center">20.4</td>
 <td style="text-align:center">ні</td>
 <td>ні</td>
-<td style="text-align:left">скидка</td>
+<td style="text-align:left">знижка</td>
 </tr>
 <tr>
 <td><code>client_name</code></td>
-<td>строка</td>
+<td>рядок</td>
 <td style="text-align:center">200</td>
 <td style="text-align:center">так</td>
 <td>ні</td>
@@ -429,11 +429,11 @@ Allow: GET, POST, HEAD, OPTIONS
 <p>З ресурсом <code>/loyalty/{id}</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати об'єкт з <code>loyalty_id={id}</code></li>
-<li><code>PUT</code> - <em>полностью</em> заменить объект на сервере новым </li>
-<li><code>PATCH</code> - изменить значение <em>отдельных</em> полей об'єкта </li>
-<li><code>DELETE</code> - изъять из <em>Списку клієнтів, які беруть участь в програмі лояльності</em> объект с <code>loyalty_id={id}</code></li>
-<li><code>OPTIONS</code> - мета-информация по структуре об'єкта </li>
-<li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
+<li><code>PUT</code> - <em>повністю</em> замінити об'єкт на сервері новим </li>
+<li><code>PATCH</code> - змінити значення <em>окремих</em> полів об'єкта </li>
+<li><code>DELETE</code> - вилучити із <em>Списку клієнтів, які беруть участь в програмі лояльності</em> об'єкт з <code>loyalty_id={id}</code></li>
+<li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
+<li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
 <h4 id="12-2-1-get-loyalty_id-id-">12.2.1. <code>GET</code> - отримати об'єкт з <code>loyalty_id={id}</code></h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/loyalty/4</code> - отримати об'єкт з <code>loyalty_id=4</code> </p>
@@ -464,7 +464,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
     &quot;is_male&quot;: false, 
 }
 </code></pre><h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом статусом, а також сообщением об ошибке, записанным в ключе <code>detail</code>: </p>
+<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом статусом, а також повідомленням про помилку, записаним в ключі <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -473,11 +473,11 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="12-2-2-put-loyalty-id-">12.2.2. <code>PUT /loyalty/{id}/</code> - <em>полностью</em> заменить объект на сервере новым</h4>
-<p>Фактически данный запрос работает, как два последовательных запроса: 
-1 Удалить объект со старым loyalty_id = {id} (<code>DELETE</code>) 
-2 Создать новый объект с новым <code>loyalty_id</code> (<code>POST</code>) </p>
-<p>Вид команди: <code>PUT http://api.datawiz.io/api/v1/loyalty/4/.json</code> - заменить объект с loyalty_id=&quot;4&quot; на другой </p>
+</code></pre><h4 id="12-2-2-put-loyalty-id-">12.2.2. <code>PUT /loyalty/{id}/</code> - <em>повністю</em> замінити об'єкт на сервері новим</h4>
+<p>Фактично даний запит працює, як два послідовних запити: 
+1 Видалити об'єкт із старим loyalty_id = {id} (<code>DELETE</code>) 
+2 Створити новий об'єкт із новим <code>loyalty_id</code> (<code>POST</code>) </p>
+<p>Вид команди: <code>PUT http://api.datawiz.io/api/v1/loyalty/4/.json</code> - замінити об'єкт з loyalty_id=&quot;4&quot; на інший</p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
@@ -489,9 +489,9 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
 </ul>
 <h5 id="-">Дані запиту:</h5>
-<p>В запросе передается JSON-объект с новым значением об'єкта </p>
-<p>Важно только поле: <code>loyalty_id</code>, остальные поля могут быть <code>null</code></p>
-<p>Пример запроса на замену об'єкта в <em>Справочнике единиц измерения</em>: </p>
+<p>В запиті передається JSON-об'єкт з новим значенням об'єкта </p>
+<p>Важливо тільки поле: <code>loyalty_id</code>, інші поля можуть бути <code>null</code></p>
+<p>Приклад запиту на заміну об'єкта в <em>Довіднику одиниць виміру</em>: </p>
 <p><code>PUT http://api.datawiz.io/api/v1/loyalty/4/.json</code></p>
 <pre><code>{
     &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/loyalty/4/&quot;, 
@@ -502,7 +502,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
     &quot;client_birthday&quot;: &quot;1986-09-01&quot;, 
     &quot;is_male&quot;: false, 
 }
-</code></pre><p>Здесь замене подлежит поле <code>discount</code>. Нужно заметить, что при замене значения ключевого поля (<code>identifier</code>, в данном случае - <code>loyalty_id</code>), данное поле изменяется везде, и все связи сохраняются.</p>
+</code></pre><p>Тут замінити слід поле <code>discount</code>. Зазначимо, що при заміні значення ключового поля (<code>identifier</code>, в даному випадку случае - <code>loyalty_id</code>), данное поле изменяется везде, и все связи сохраняются.</p>
 <h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 200 та змінений об'єкт із заповненим полем <code>url</code>. </p>
 <p>ПРИМІТКА. Якщо змінювалось поле <code>loyalty_id</code>, то и поле <code>url</code> також зміниться! </p>
@@ -558,9 +558,9 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
 </ul>
 <h5 id="-">Дані запиту:</h5>
-<p>В запросе передается JSON-объект с новым значением <em>отдельных</em> полей об'єкта </p>
-<p>Важно только поле <code>loyalty_id</code>. Остальные поля могут быть null. </p>
-<p>Пример запроса на замену значения поля <code>discount</code> для об'єкта с <code>loyalty_id=4</code>: </p>
+<p>В запиті передається JSON-об'єкт з новим значенням <em>окремих</em> полів об'єкта </p>
+<p>Важно тільки поле <code>loyalty_id</code>. Інші поля можуть бути null. </p>
+<p>Приклад запиту на заміну значення поля <code>discount</code> для об'єкта з <code>loyalty_id=4</code>: </p>
 <p><code>PATCH http://api.datawiz.io/api/v1/loyalty/4/.json</code> </p>
 <pre><code>{
     &quot;discount&quot;: &quot;5.00&quot;, 
@@ -639,7 +639,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="12-2-5-options-loyalty-id-">12.2.5.<code>OPTIONS /loyalty/{id}/</code> - мета-информация по структуре об'єкта</h4>
+</code></pre><h4 id="12-2-5-options-loyalty-id-">12.2.5.<code>OPTIONS /loyalty/{id}/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При выполнении данной команды возвращается такая JSON-структура: </p>
 <p><code>OPTIONS /api/v1/loyalty/100/</code> </p>
 <pre><code>HTTP 200 OK
