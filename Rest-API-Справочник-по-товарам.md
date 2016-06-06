@@ -291,7 +291,7 @@ Allow: GET, POST, HEAD, OPTIONS
     {}
 ]
 </code></pre><p>Как видно, ошибка произошла во втором объекте, в поле <code>category_id</code>. Тут же указана и причина ошибки.</p>
-<h4 id="10-2-4-options-products-">10.2.4. <code>OPTIONS /products/</code> - мета-информация по структуре объекта</h4>
+<h4 id="10-2-4-options-products-">9.2.4. <code>OPTIONS /products/</code> - мета-информация по структуре объекта</h4>
 <p>При выполнении данной команды возвращается такая JSON-структура: </p>
 <p><code>OPTIONS /api/v1/products/</code> </p>
 <pre><code>HTTP 200 OK
