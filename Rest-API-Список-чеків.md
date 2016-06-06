@@ -114,8 +114,8 @@
 </tr>
 </tbody>
 </table>
-<h4 id="1512-cartitems">15.1.2. Структура об'єкта <em>ПОЗИЦИЯ В ЧЕКЕ</em> (<code>CARTITEMS</code>):</h4>
-<p>В каждом чеке содержится список с 0 и более товарных позиций такой структуры:</p>
+<h4 id="1512-cartitems">15.1.2. Структура об'єкта <em>ПОЗИЦІЯ В ЧЕКУ</em> (<code>CARTITEMS</code>):</h4>
+<p>В кожному чеку міститься список з 0 і більше товарних позицій такої структури:</p>
 <table>
 <thead>
 <tr>
@@ -138,11 +138,11 @@
 </tr>
 <tr>
 <td><code>order_no</code></td>
-<td align="left">целое</td>
+<td align="left">ціле</td>
 <td></td>
 <td>так</td>
 <td align="left">ні</td>
-<td>произвольный номер товарной позиции в чеке (уникальное целое число в пределах данного чека)</td>
+<td>довільний номер товарної позиції в чеку (унікальне ціле число в межах даного чека)</td>
 </tr>
 <tr>
 <td><code>product_id</code></td>
@@ -150,7 +150,7 @@
 <td>200</td>
 <td>так</td>
 <td align="left">ні</td>
-<td>идентификатор товара с <em>Справочника по товарам</em> (см.[<code>/products/</code>])</td>
+<td>ідентифікатор товару з <em>Довідника по товарах</em> (див.[<code>/products/</code>])</td>
 </tr>
 <tr>
 <td><code>product_url</code></td>
@@ -166,7 +166,7 @@
 <td></td>
 <td>ні</td>
 <td align="left">ні</td>
-<td>цена товара без предоставления скидок</td>
+<td>ціна товару без надання знижок</td>
 </tr>
 <tr>
 <td><code>price</code></td>
@@ -174,7 +174,7 @@
 <td></td>
 <td>ні</td>
 <td align="left">ні</td>
-<td>реальная цена позиции (если это поле отсутствует, или <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вычисляется, как <code>total_price</code>/<code>qty</code>)</td>
+<td>реальна ціна позиції (якщо це поле відсутнє, чи <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вираховується, як <code>total_price</code>/<code>qty</code>)</td>
 </tr>
 <tr>
 <td><code>qty</code></td>
@@ -182,7 +182,7 @@
 <td></td>
 <td>так</td>
 <td align="left">ні</td>
-<td>количество</td>
+<td>кількість</td>
 </tr>
 <tr>
 <td><code>total_price</code></td>
@@ -190,37 +190,37 @@
 <td></td>
 <td>так</td>
 <td align="left">ні</td>
-<td>общая стоимость позиции (= цена * количество)</td>
+<td>загальна вартість позиції (= ціна * кількість)</td>
 </tr>
 </tbody>
 </table>
-<h3 id="152">15.2. доступные команды</h3>
-<p>С ресурсом <code>/receipts/</code> поддерживаются следующие команды: 
-- <code>GET</code> - получить одну страницу коллекции 
-- <code>POST</code> - добавить новый чек либо список чеков
-- <code>OPTIONS</code> - мета-информация по структуре объекта 
-- <code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </p>
-<h4 id="1521-get-receipts-">15.2.1. <code>GET /receipts/</code> - получить одну страницу коллекции.</h4>
-<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/receipts/</code> </p>
-<h5 id="">Суффиксы:</h5>
+<h3 id="152">15.2. доступні команди</h3>
+<p>З ресурсом <code>/receipts/</code> підтримуються наступні команди: 
+- <code>GET</code> - отримати одну сторінку колекції 
+- <code>POST</code> - додати новий чек або список чеків
+- <code>OPTIONS</code> - мета-інформація по структурі об'єкта 
+- <code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </p>
+<h4 id="1521-get-receipts-">15.2.1. <code>GET /receipts/</code> - отримати одну сторінку колекції.</h4>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/receipts/</code> </p>
+<h5 id="">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
-<li><code>.api</code> - Получить ответ с сервера в формате HTML (тестовая площадка) 
+<li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
+<li><code>.api</code> - Отримати відповідь з сервера в форматі HTML (тестова платформа) 
 &nbsp;&nbsp;</li>
 </ul>
-<h5 id="_1">Параметры:</h5>
+<h5 id="_1">Параметри:</h5>
 <ul>
-<li><code>Format = json | api</code> - аналог вышеуказанных суффиксов </li>
-<li><code>Page_size = nn</code> - установить размер страницы равен <code>nn</code> объектов </li>
-<li><code>Page = n</code> - скачать страницу <code>n</code> </li>
-<li><code>Min_date = YYYY-MM-DD</code> - возвращать только чеки с датой большей-ровной YYYY-MM-DD </li>
-<li><code>Max_date = YYYY-MM-DD</code> - возвращать только чеки с датой меньше YYYY-MM-DD </li>
-<li><code>Ordering = url | date | order_id</code> - сортировать по полю в сторону роста </li>
-<li><code>Ordering = -url | -date | order_id</code> - сортировать по полю в обратном порядке </li>
+<li><code>Format = json | api</code> - аналог вищевказаних суфіксів </li>
+<li><code>Page_size = nn</code> - встановити розмір сторінки рівний <code>nn</code> об'єктів </li>
+<li><code>Page = n</code> - завантажити сторінку <code>n</code> </li>
+<li><code>Min_date = YYYY-MM-DD</code> - повертати тільки чеки з датою більше-рівне YYYY-MM-DD </li>
+<li><code>Max_date = YYYY-MM-DD</code> - повертати тільки чеки з датою менше YYYY-MM-DD </li>
+<li><code>Ordering = url | date | order_id</code> - сортувати по полю в сторону зростання</li>
+<li><code>Ordering = -url | -date | order_id</code> - сортувати по полю в зворотному порядку </li>
 </ul>
-<h5 id="_2">Ответ с сервера:</h5>
-<p>Объект "колекція" из четырех полей (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
-<p>Пример пустой коллекции, полученной в результате запроса: </p>
+<h5 id="_2">Відповідь з сервера:</h5>
+<p>Об'єкт "колекція" із чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
+<p>Приклад порожньої колекції, отриманої в результаті запиту: </p>
 <p><code>GET http://api.datawiz.io/api/v1/receipts/?max_date=0000-00-00</code> </p>
 <pre><code>{
 &nbsp;&nbsp;&nbsp;&nbsp; "count": 0, 
@@ -230,7 +230,7 @@
 } 
 </code></pre>
 
-<p>Пример коллекции из 2-х элементов: 
+<p>Приклад колекції із 2-х елементів: 
 <code>GET http://api.datawiz.io/api/v1/receipts/?format=json&amp;page_size=2</code>: </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application/json 
@@ -300,8 +300,8 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h5 id="_3">Сообщение об ошибке:</h5>
-<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанную в ключе <code>detail</code>: </p>
+<h5 id="_3">Повідомлення про помилку:</h5>
+<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записану в ключі <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -312,31 +312,31 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="1522-post-receipts-">15.2.2. <code>POST /receipts/</code> - добавить новый чек</h4>
-<p>Вид команды: <code>POST http://api.datawiz.io/api/v1/receipts/?format=json</code> </p>
-<h5 id="_4">Суффиксы:</h5>
+<h4 id="1522-post-receipts-">15.2.2. <code>POST /receipts/</code> - додати новий чек</h4>
+<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/receipts/?format=json</code> </p>
+<h5 id="_4">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
-<li><code>.api</code> - Взаимодействовать с сервером в формате HTML (тестовая площадка)
+<li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
+<li><code>.api</code> - Взаємодіяти з сервером в форматі HTML (тестова платформа)
 &nbsp;&nbsp;</li>
 </ul>
-<h5 id="_5">Параметры:</h5>
+<h5 id="_5">Параметри:</h5>
 <ul>
-<li><code>Format = json</code> - взаимодействовать с сервером в формате JSON </li>
-<li><code>Format = api</code> - взаимодействовать с сервером в формате HTML (тестовая площадка) </li>
+<li><code>Format = json</code> - взаємодіяти з сервером в форматі JSON </li>
+<li><code>Format = api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа) </li>
 </ul>
-<h5 id="_6">Данные запроса:</h5>
-<p>В запросе передается JSON-объект, который описывает чек. Важны два поля: <code>date</code> i <code>order_id</code>. Поле <code>cartitems</code>, представляющее собой массив позиций не обязательно к заполнению (пустой чек). </p>
-<p>Одновременно, в чеке могут присутствовать одна или более позиций (<code>cartitems</code>), в этом случае в каждой позиции должны быть заполнены обязательные поля: идентификатор товара (<code>product_id</code>) с <em>Справочника по товарам</em> (см.ресурс /products /), количество (<code>qty</code>) и общая стоимость позиции (<code>total_price</code>). Поле "Цена товара" - опционное и исчисляется как <code>total_price</code>/<code>qty</code>. </p>
-<p>Пример корректных запросов на добавление нового чека: 
-<code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - пустой чек (поле <code>cartitems</code> отсутствует) </p>
+<h5 id="_6">Дані запиту:</h5>
+<p>В запиті передається JSON-об'єкт, який описує чек. Важливі два поля: <code>date</code> i <code>order_id</code>. Поле <code>cartitems</code>, надає масив позицій не обов'язковий до заповнення (порожній чек). </p>
+<p>Одночасно, в чеку можуть бути присутніми одна чи більше позицій (<code>cartitems</code>), в цьому випадку в кожжній позиції повинні бути заповнені обов'язкові поля: ідентифікатор товару (<code>product_id</code>) з <em>Довідника по товарах</em> (см.ресурс /products /), кількість (<code>qty</code>) та загальна вартість позиції (<code>total_price</code>). Поле "Ціна товару" - опційна та вираховується як <code>total_price</code>/<code>qty</code>. </p>
+<p>Приклад коректних запитів на додавання нового чека: 
+<code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - порожній чек (поле <code>cartitems</code> відсутнє) </p>
 <pre><code>{
 &nbsp;&nbsp;&nbsp;&nbsp; "date": "2014-06-06T00:00:00", 
 &nbsp;&nbsp;&nbsp;&nbsp; "order_id": "1000" 
 } 
 </code></pre>
 
-<p><code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - пустой чек (поле <code>cartitems</code> присутствует - пустой массив) </p>
+<p><code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - порожній чек (поле <code>cartitems</code> присутній - порожній масив) </p>
 <pre><code>{
 &nbsp;&nbsp;&nbsp;&nbsp; "date": "2014-06-06T00:00:00", 
 &nbsp;&nbsp;&nbsp;&nbsp; "order_id": "1000", 
@@ -344,7 +344,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<p><code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - чек с двумя позициями </p>
+<p><code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - чек з двома позиціями </p>
 <pre><code>{
 &nbsp;&nbsp;&nbsp;&nbsp; "date": "2014-04-04T12:30:45", 
 &nbsp;&nbsp;&nbsp;&nbsp; "order_id": "KASSA3-2222", 
@@ -365,10 +365,10 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h5 id="_7">Ответ сервера:</h5>
-<p>При корректной обработке запроса сервер возвращает код статуса 201 и вновь созданный объект с заполненным полем <code>url</code>. </p>
-<p>Пример ответа сервера: 
-Создан пустой чек: </p>
+<h5 id="_7">Відповідь сервера:</h5>
+<p>При коректній обробці запиту сервер повертає код статусу 201 та знову створений об'єкт із заповненим полем <code>url</code>. </p>
+<p>Приклад відповіді сервера: 
+Створений порожній чек: </p>
 <pre><code>HTTP 201 CREATED 
 Content-Type: application / json 
 Vary: Accept 
@@ -383,7 +383,7 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<p>Создан чек с 2 позициями: </p>
+<p>Створений чек з 2 позиціями: </p>
 <pre><code>HTTP 201 CREATED 
 Content-Type: application/json 
 Vary: Accept 
@@ -415,15 +415,15 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h5 id="constraints">Ограничение (Constraints):</h5>
+<h5 id="constraints">Обмеження (Constraints):</h5>
 <ul>
-<li>Нельзя добавить на сервер чек, если уже существует чек с таким же самым <code>date</code>+<code>order_id</code> </li>
-<li><code>total_price</code> должен равняться <code>price</code>*<code>qty</code>. Если это не так, то поле <code>price</code> фиксируется как <code>total_price</code>/<code>qty</code> </li>
+<li>Не можна додати на сервер чек, якщо вже існує чек з таким самим <code>date</code>+<code>order_id</code> </li>
+<li><code>total_price</code> повинен бути рівним <code>price</code>*<code>qty</code>. Якщо це не так, то поле <code>price</code> фіксується як <code>total_price</code>/<code>qty</code> </li>
 </ul>
-<h5 id="_8">Сообщение об ошибке:</h5>
-<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщениями об ошибке, записанными напротив имени поля, с которым эта ошибка связана. Если же ошибка касается не отдельного поля, а всего объекта, то сообщение об ошибке будет записано напротив ключа <code>non_field_errors</code>. </p>
-<p>ПРИМІТКА. Каждое сообщение об ошибке представляет собой * коллекцию * (<em> массив </em>) символьных строк. </p>
-<p>Пример ответа сервера при возникновении ошибки (поле <code>order_id</code> передано пустым): </p>
+<h5 id="_8">Повідомлення про помилку:</h5>
+<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не визначеного поля, а всього об'єкту, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
+<p>ПРИМІТКА. Кожне повідомлення про помилку являє собою * колекцію * (<em> масив </em>) рядків символів. </p>
+<p>Приклад відповіді сервера при виникненні помилки (поле <code>order_id</code> передано порожнім): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
@@ -435,8 +435,8 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h4 id="1523-options-reseipts-">15.2.3. <code>OPTIONS /reseipts/</code> - мета-информация по структуре объекта</h4>
-<p>При выполнении данной команды возвращается такая JSON-структура: </p>
+<h4 id="1523-options-reseipts-">15.2.3. <code>OPTIONS /reseipts/</code> - мета-інформація по структурі об'єкта</h4>
+<p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/receipts/</code> </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application/json 
@@ -517,8 +517,8 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h2 id="16-receiptsreceipt_id-">16. Ресурс <code>/receipts/{receipt_id}</code> - отдельный чек *</h2>
-<p>Воспользовавшись ресурсом <code>/receipts/{receipt_id}</code> можно загружать с сервера, модифицировать полностью и частично, а также изъять выбранный чек. Для выбора нужного чека необходимо сделать запрос по адресу из поля <code>url</code> избранное чека. Перечень существующих чеков и их идентификаторов можно получить, воспользовавшись командой 'GET /receipts/' (подробнее см.раздел <em>"[2. Ресурс <code>/receipts/</code>(Список чеків, Колекція)]"</em>) </p>
+<h2 id="16-receiptsreceipt_id-">16. Ресурс <code>/receipts/{receipt_id}</code> - окремий чек *</h2>
+<p>Скориставшись ресурсом <code>/receipts/{receipt_id}</code> можна отримати з сервера, модифікувати повністю чи частково, а також видалити вибраний чек. Для вибору потрібного чека необхідно зробити запит по адресу із поля <code>url</code> вибране чека. Перелік існуючих чеків і їх ідентифікаторів можна отримати, скориставшись командою 'GET /receipts/' (детальніше див.розділ <em>"[2. Ресурс <code>/receipts/</code>(Список чеків, Колекція)]"</em>) </p>
 <h3 id="161">16.1. Структура чека:</h3>
 <h4 id="1611-receipts">16.1.1. Структура об'єкта <em>ЧЕК</em> (<code>RECEIPTS</code>):</h4>
 <table>
@@ -563,7 +563,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <td>50</td>
 <td>ні</td>
 <td>так</td>
-<td>идентификатор магазина (должен соответствовать <code>id</code> магазина с клиентской бухгалтерской программы)</td>
+<td>ідентифікатор магазину (повинен відповідати <code>id</code> магазина із клієнтської  бухгалтерської програми)</td>
 </tr>
 <tr>
 <td align="left"><code>shop_url</code></td>
@@ -627,11 +627,11 @@ Allow: GET, POST, HEAD, OPTIONS
 <td></td>
 <td>ні</td>
 <td>ні</td>
-<td>массив объектов типа <em>список позиций</em> (<code>cartitems</code>)</td>
+<td>масив об'єктів типу <em>список позицій</em> (<code>cartitems</code>)</td>
 </tr>
 </tbody>
 </table>
-<h4 id="1612-cartitems">16.1.2. Структура об'єкта * ПОЗИЦИЯ В ЧЕКЕ * (<code>CARTITEMS</code>):</h4>
+<h4 id="1612-cartitems">16.1.2. Структура об'єкта * ПОЗИЦІЯ В ЧЕКУ * (<code>CARTITEMS</code>):</h4>
 <table>
 <thead>
 <tr>
@@ -654,11 +654,11 @@ Allow: GET, POST, HEAD, OPTIONS
 </tr>
 <tr>
 <td><code>order_no</code></td>
-<td align="left">целое</td>
+<td align="left">ціле</td>
 <td></td>
 <td>так</td>
 <td align="left">ні</td>
-<td>произвольный номер товарной позиции в чеке (уникальное целое число в пределах данного чека)</td>
+<td>довільний номер товарної позиції в чеку (унікальне ціле число в межах даного чека)</td>
 </tr>
 <tr>
 <td><code>product_id</code></td>
@@ -666,7 +666,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <td>200</td>
 <td>так</td>
 <td align="left">ні</td>
-<td>идентификатор товара с <em>Справочника по товарам</em> (см.[<code>/products/</code>])</td>
+<td>ідентифікатор товару з <em>Довідника по товарах</em> (см.[<code>/products/</code>])</td>
 </tr>
 <tr>
 <td><code>product_url</code></td>
@@ -682,7 +682,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <td></td>
 <td>ні</td>
 <td align="left">ні</td>
-<td>цена товара без предоставления скидок</td>
+<td>ціна товару без надання знижок</td>
 </tr>
 <tr>
 <td><code>price</code></td>
@@ -690,15 +690,15 @@ Allow: GET, POST, HEAD, OPTIONS
 <td></td>
 <td>ні</td>
 <td align="left">ні</td>
-<td>реальная цена позиции (если это поле отсутствует, или <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вычисляется, как <code>total_price</code>/<code>qty</code>)</td>
+<td>реальна ціна позиції (якщо це поле відсутнє, чи <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вираховується, як <code>total_price</code>/<code>qty</code>)</td>
 </tr>
 <tr>
 <td><code>qty</code></td>
 <td align="left">число</td>
 <td></td>
-<td>да</td>
+<td>так</td>
 <td align="left">ні</td>
-<td>количество</td>
+<td>кількість</td>
 </tr>
 <tr>
 <td><code>total_price</code></td>
@@ -706,33 +706,33 @@ Allow: GET, POST, HEAD, OPTIONS
 <td></td>
 <td>так</td>
 <td align="left">ні</td>
-<td>общая стоимость позиции (= цена * количество)</td>
+<td>загальна вартість позиції (= ціна * кількість)</td>
 </tr>
 </tbody>
 </table>
-<h3 id="162">16.2. Доступные команды:</h3>
-<p>С ресурсом <code>/receipts/{receipt_id}</code> поддерживаются следующие команды: 
-- <code>GET</code> - получить чек, определенный с помощью ідентифікатора {receipt_id} 
-- <code>PUT</code> - * полностью * заменить чек на сервере новым 
-- <code>PATCH</code> - изменить значение * отдельных * полей объекта 
-- <code>DELETE</code> - изъять чек 
-- <code>OPTIONS</code> - мета-информация по структуре объекта 
-- <code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </p>
-<h4 id="1621-get-receiptsreceipt_id-receipt_id">16.2.1. <code>GET /receipts/{receipt_id}/</code> - получить чек, определенный с помощью ідентифікатора <code>{receipt_id}</code></h4>
-<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/receipts/12345</code> - получить чек с идентификатором <code>{receipt_id} = 12345</code> </p>
-<h5 id="_9">Суффиксы:</h5>
+<h3 id="162">16.2. Доступні команди:</h3>
+<p>З ресурсом <code>/receipts/{receipt_id}</code> підтримують наступні команди: 
+- <code>GET</code> - отримати чек, визначений з допомогою ідентифікатора {receipt_id} 
+- <code>PUT</code> - * повністю * замінити чек на сервері новим 
+- <code>PATCH</code> - змінити значення * окремих * полів об'єкта 
+- <code>DELETE</code> - вилучити чек 
+- <code>OPTIONS</code> - мета-інформація по структурі об'єкта
+- <code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </p>
+<h4 id="1621-get-receiptsreceipt_id-receipt_id">16.2.1. <code>GET /receipts/{receipt_id}/</code> - отримати чек, визначений з допомогою ідентифікатора <code>{receipt_id}</code></h4>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/receipts/12345</code> - отримати чек з ідентифікатором <code>{receipt_id} = 12345</code> </p>
+<h5 id="_9">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
-<li><code>.api</code> - Получить ответ с сервера в формате HTML (тестовая площадка) 
+<li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
+<li><code>.api</code> - Отримати відповідь з сервера в форматі HTML (тестова платформа) 
 &nbsp;&nbsp;</li>
 </ul>
-<h5 id="_10">Параметры:</h5>
+<h5 id="_10">Параметри:</h5>
 <ul>
-<li><code>format=json|api</code> - установить формат данных. Аналог вышеуказанных суффиксов </li>
+<li><code>format=json|api</code> - встановити формат даних. Аналог  вищевказаних суфіксів </li>
 </ul>
-<h5 id="_11">Ответ с сервера:</h5>
-<p>При отправке на сервер команды <code>GET /receipts/{receipt_id}</code> с пустым телом запроса сервер возвращает объект заданной структуры в формате JSON или сообщение об ошибке. </p>
-<p>Например, <code>GET http://api.datawiz.io/api/v1/receipts/1710900/.json</code>: </p>
+<h5 id="_11">Відповідь з сервера:</h5>
+<p>При відправлені на сервер команди <code>GET /receipts/{receipt_id}</code> з порожнім тілом запиту сервер повертає об'єкт заданої структури в форматі JSON чи повідомлення про помилку. </p>
+<p>Наприклад, <code>GET http://api.datawiz.io/api/v1/receipts/1710900/.json</code>: </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application / json 
 Vary: Accept 
@@ -771,8 +771,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h5 id="_12">Сообщение об ошибке:</h5>
-<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанным в ключе <code>detail</code>: </p>
+<h5 id="_12">Повідомлення про помилку:</h5>
+<p>У випадку виникнення помилки серверу повертає відповідь з відповідним статусом, а також повідомленням про помилку, записану в ключі <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application / json 
 Vary: Accept 
@@ -783,24 +783,24 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="1622-put-receiptsreceipts_id-">16.2.2. <code>PUT /receipts/{receipts_id}/</code> - * полностью * заменить объект на сервере новым</h4>
-<p>Вид команды: <code>PUT http://api.datawiz.io/api/v1/receipts/12345/.json</code> - заменить объект с <code>{receipt_id}=12345</code> на другой </p>
-<h5 id="_13">Суффиксы:</h5>
+<h4 id="1622-put-receiptsreceipts_id-">16.2.2. <code>PUT /receipts/{receipts_id}/</code> - * повністю * замінити об'єкт на сервері новим</h4>
+<p>Вид команди: <code>PUT http://api.datawiz.io/api/v1/receipts/12345/.json</code> - замінити об'єкт з <code>{receipt_id}=12345</code> на інший</p>
+<h5 id="_13">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
-<li><code>.api</code> - Взаимодействовать с сервером в формате HTML (тестовая площадка)
+<li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
+<li><code>.api</code> - Взаємодіяти з сервером в форматі HTML (тестова платформа)
 &nbsp;&nbsp;</li>
 </ul>
-<h5 id="_14">Параметры:</h5>
+<h5 id="_14">Параметри:</h5>
 <ul>
-<li><code>format=json</code> - взаимодействовать с сервером в формате JSON</li>
-<li><code>format=api</code> - взаимодействовать с сервером в формате HTML (тестовая площадка)</li>
+<li><code>format=json</code> - взаємодіяти з сервером в форматі JSON</li>
+<li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
 </ul>
-<h5 id="_15">Данные запроса</h5>
-<p>В запросе передается JSON-объект с новыми значениями чека. </p>
-<p>Важны два поля: <code>date</code> и <code>order_id</code>. Поле <code>cartitems</code>, представляющее собой массив позиций, не обязательно к заполнению (пустой чек). </p>
-<p>Одновременно, в чеке могут присутствовать одна или более позиций (<code>cartitems</code>), в этом случае в каждой позиции должны быть заполнены обязательные поля: идентификатор товара (<code>product_id</code>) с * Справочника по товарам * (см. ресурс <code>/products/</code>), количество (<code>qty</code>) и общая стоимость позиции (<code>total_price</code>). Поле "Цена товара" - опционное и исчисляется как <code>total_price</code>/<code>qty</code>. </p>
-<p>Пример запроса на замену объекта в <em>Справочник по товарам</em>: </p>
+<h5 id="_15">Дані запиту</h5>
+<p>В запиті передається JSON-об'єкт з новими значеннями чека. </p>
+<p>Важливі два поля: <code>date</code> і <code>order_id</code>. Поле <code>cartitems</code>, являє собою масив позицій, не обов'язково для заповнення (порожній чек). </p>
+<p>Одночасно, в чеку можуть бути присутніми одна чи більше позицій (<code>cartitems</code>), в цьому випадку у кожній позиції повинні бути заповненими обов'язкові поля: ідентифікатор товару (<code>product_id</code>) з * Довідника по товарах * (см. ресурс <code>/products/</code>), кількість (<code>qty</code>) і загальна вартість позиції (<code>total_price</code>). Поле "Ціна товару" - опційна та вираховується як <code>total_price</code>/<code>qty</code>. </p>
+<p>Приклад запиту на заміну об'єкта в <em>Довідник по товарах</em>: </p>
 <p><code>PUT http://api.datawiz.io/api/v1/receipts/123456-TEST/.json</code> </p>
 <pre><code>{
 &nbsp;&nbsp;&nbsp;&nbsp; "date": "2013-04-04T12: 30: 00", 
@@ -825,9 +825,9 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h5 id="_16">Ответ сервера</h5>
-<p>При корректной обработке запроса сервер возвращает код статуса 200 и изменен объект с заполненными полем <code>url</code>. </p>
-<p>Пример ответа сервера: </p>
+<h5 id="_16">Відповідь сервера</h5>
+<p>При коректній обробці запиту сервер повертає код статусу 200 і змінений об'єкт із заповненим полем <code>url</code>. </p>
+<p>Приклад відповіді сервера: </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application/json 
 Vary: Accept 
@@ -866,12 +866,12 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h5 id="constraints_1">Ограничение (Constraints)</h5>
+<h5 id="constraints_1">Обмеження (Constraints)</h5>
 <ul>
 <li>Нельзя добавить на сервер чек, если уже существует чек с таким же самым <code>date</code>+<code>order_id</code> </li>
 <li><code>Total_price</code> должен равняться <code>price</code>*<code>qty</code>. Если это не так, то поле <code>price</code> фиксируется как <code>total_price</code>/<code>qty</code> </li>
 </ul>
-<h5 id="_17">Сообщение об ошибке</h5>
+<h5 id="_17">Повідомлення про помилку</h5>
 <p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщениями об ошибке, записанным напротив имени поля, с которым эта ошибка связана. Если же ошибка касается не отдельного поля, а всего объекта, то сообщение об ошибке будет записано напротив ключа <code>non_field_errors</code>. </p>
 <p>ПРИМІТКА: Каждое сообщение об ошибке представляет собой * коллекцию * (<em> массив </em>) символьных строк. </p>
 <p>Пример ответа сервера при возникновении ошибки (поле <code>order_id</code> передано пустым): </p>
@@ -889,21 +889,21 @@ Allow: GET, POST, HEAD, OPTIONS
 <h4 id="1623-patchreseiptsreseipts_id-">16.2.3. <code>PATCH/reseipts/{reseipts_id}/</code> - изменить значение * отдельных * полей объекта</h4>
 <p>Команда <code>PATCH</code> используется, если нужно изменить отдельные поля объекта. Команда <code>PATCH</code> во всем похожа на команду <code>PUT</code>, только в ней можно указывать не все объекты, а только те поля, которые необходимо изменить. </p>
 <p>Вид команды: <code>PATCH http://api.datawiz.io/api/v1/receipts/12345/.json</code> - заменить отдельные поля объекта с <code>receipt_id = 12345</code> на другие </p>
-<h5 id="_18">Суффиксы:</h5>
+<h5 id="_18">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
-<li><code>.api</code> - Взаимодействовать с сервером в формате HTML (тестовая площадка)
+<li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
+<li><code>.api</code> - Взаємодіяти з сервером в форматі HTML (тестова платформа)
 &nbsp;&nbsp;</li>
 </ul>
-<h5 id="_19">Параметры:</h5>
+<h5 id="_19">Параметри:</h5>
 <ul>
-<li><code>format=json</code> - взаимодействовать с сервером в формате JSON</li>
-<li><code>format=api</code> - взаимодействовать с сервером в формате HTML (тестовая площадка) </li>
+<li><code>format=json</code> - взаємодіяти з сервером в форматі JSON</li>
+<li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа) </li>
 </ul>
-<h5 id="_20">Данные запроса</h5>
-<p>В запросе передается JSON-объект с новым значением <em>отдельных</em> полей объекта </p>
+<h5 id="_20">Дані запиту</h5>
+<p>В запиті передається JSON-об'єкт с новым значением <em>отдельных</em> полей объекта </p>
 <p>Важны два поля: <code>date</code> i <code>order_id</code>. Поле <code>cartitems</code>, представляющее собой массив позиций, не обязательно к заполнению (пустой чек). 
-Одновременно, в чеке могут присутствовать одна или более позиций (<code>cartitems</code>), в этом случае в каждой позиции должны быть заполнены обязательные поля: идентификатор товара (<code>product_id</code>) с * Справочника по товарам *(див.ресурс /products/), количество (<code>qty</code>) и общая стоимость позиции (<code>total_price</code>). Поле "Цена товара" - опционное и исчисляется как <code>total_price</code>/<code>qty</code>. </p>
+Одновременно, в чеке могут присутствовать одна или более позиций (<code>cartitems</code>), в этом случае в каждой позиции должны быть заполнены обязательные поля: идентификатор товара (<code>product_id</code>) с * Довідника по товарах *(див.ресурс /products/), количество (<code>qty</code>) и общая стоимость позиции (<code>total_price</code>). Поле "Цена товара" - опційна та вираховується як <code>total_price</code>/<code>qty</code>. </p>
 <p>ПРИМІТКА! Поле <code>cartitems</code> воспринимается как единый нераздельный объект. Таким образом данной командой нет возможности изменить отдельную позицию, добавить одну или удалить, а только полностью удалить все существующие позиции по чеку и добавить все новые. Если возникает необходимость модифицировать позиции в чеке (добавлять, модифицировать, удалять), - воспользуйтесь ресурсом <code>/receipt/{receipt_id}/cartitems/</code> </p>
 <p>Пример запроса на замену значения поля <code>date</code> для чека с <code>{receipt_id}=123456</code>: </p>
 <p><code>PUT http: //api.datawiz.io/api/v1/receipts/123456/.json</code> </p>
@@ -912,9 +912,9 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h5 id="_21">Ответ сервера</h5>
-<p>При корректной обработке запроса сервер возвращает код статуса 200 и изменен объект с заполненным полем <code>url</code>. </p>
-<p>Пример ответа сервера: </p>
+<h5 id="_21">Відповідь сервера</h5>
+<p>При коректній обробці запиту сервер повертає код статусу 200 і змінений об'єкт із заповненим полем <code>url</code>. </p>
+<p>Приклад відповіді сервера: </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application / json 
 Vary: Accept 
@@ -928,16 +928,16 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h5 id="constraints_2">Ограничение (Constraints)</h5>
-<p>При замене нельзя указывать другой <code>receipt_id</code>, если уже существует объект с таким же <code>receipt_id</code> </p>
+<h5 id="constraints_2">Обмеження (Constraints)</h5>
+<p>При заміні не можна вказувати інший <code>receipt_id</code>, якщо вже існує об'єкт з таким самим <code>receipt_id</code> </p>
 <ul>
-<li>При замене нельзя указывать другие <code>date</code> и <code>order_id</code>, если уже существует чек с такими же самым <code>date</code>+<code>order_id</code> </li>
-<li><code>total_price</code> должен равняться <code>price</code>*<code>qty</code>. Если это не так, то поле <code>price</code> фиксируется как <code>total_price</code>/<code>qty</code> </li>
+<li>При заміні не можна вказувати інші <code>date</code> та <code>order_id</code>, якщо вже існує чек з такими самими <code>date</code>+<code>order_id</code> </li>
+<li><code>total_price</code> повинен бути рівним <code>price</code>*<code>qty</code>. Якщо це не так, то поле <code>price</code> фіксується як <code>total_price</code>/<code>qty</code> </li>
 </ul>
-<h5 id="_22">Сообщение об ошибке</h5>
-<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщениями об ошибке, записанным напротив имени поля, с которым эта ошибка связана. Если же ошибка касается не отдельного поля, а всего объекта, то сообщение об ошибке будет записано напротив ключа <code>non_field_errors</code>. </p>
-<p>ПРИМІТКА: Каждое сообщение об ошибке представляет собой <em>коллекцию</em> (<em>массив</em>) символьных строк. </p>
-<p>Пример ответа сервера при возникновении ошибки (поле <code>qty</code> передано пустым): </p>
+<h5 id="_22">Повідомлення про помилку</h5>
+<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
+<p>ПРИМІТКА: Кожне повідомлення про помилку являє собою <em>колекцію</em> (<em>масив</em>) рядків символів. </p>
+<p>Приклад відповіді сервера при виникненні помилки (поле <code>qty</code> передано порожнім): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
@@ -956,37 +956,37 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="1624-delete-reseiptsreseipts_id-">16.2.4. <code>DELETE /reseipts/{reseipts_id}/</code> - изъять чек</h4>
-<p>Команда <code>DELETE</code> используется для изъятия указанного чека </p>
-<p>Вид команды: <code>DELETE http://api.datawiz.io/api/v1/receipts/12345/</code> - изъять чек с <code>receipt_id = 12345</code> </p>
-<h5 id="_23">Суффиксы:</h5>
+<h4 id="1624-delete-reseiptsreseipts_id-">16.2.4. <code>DELETE /reseipts/{reseipts_id}/</code> - вилучити чек</h4>
+<p>Команда <code>DELETE</code> використовується для вилучення вказаного чека </p>
+<p>Вид команди: <code>DELETE http://api.datawiz.io/api/v1/receipts/12345/</code> - вилучити чек з <code>receipt_id = 12345</code> </p>
+<h5 id="_23">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
-<li><code>.api</code> - Взаимодействовать с сервером в формате HTML (тестовая площадка)
+<li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
+<li><code>.api</code> - Взаємодіяти з сервером в форматі HTML (тестова платформа)
 &nbsp;&nbsp;</li>
 </ul>
-<h5 id="_24">Параметры:</h5>
+<h5 id="_24">Параметри:</h5>
 <ul>
-<li><code>format = json</code> - взаимодействовать с сервером в формате JSON</li>
-<li><code>format = api</code> - взаимодействовать с сервером в формате HTML (тестовая площадка)</li>
+<li><code>format = json</code> - взаємодіяти з сервером в форматі JSON</li>
+<li><code>format = api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
 </ul>
-<h5 id="_25">Данные запроса</h5>
-<p>В запросе ничего передавать не нужно </p>
-<h5 id="_26">Ответ сервера</h5>
-<p>При корректной обработке запроса сервер возвращает код статуса 204 NO CONTENT </p>
-<p>Пример ответа сервера: </p>
+<h5 id="_25">Дані запиту</h5>
+<p>В запиті нічого передавати не потрібно </p>
+<h5 id="_26">Відповідь сервера</h5>
+<p>При коректній обробці запиту сервер повертає код статусу 204 NO CONTENT </p>
+<p>Приклад відповіді сервера: </p>
 <pre><code>HTTP 204 NO CONTENT 
 Content-Type: application/json 
 Vary: Accept 
 Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH 
 </code></pre>
 
-<h5 id="constraints_3">Ограничение (Constraints)</h5>
+<h5 id="constraints_3">Обмеження (Constraints)</h5>
 <ul>
 <li>Ні</li>
 </ul>
-<h5 id="_27">Сообщение об ошибке</h5>
-<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанным в ключе <code>detail</code>: </p>
+<h5 id="_27">Повідомлення про помилку</h5>
+<p>У випадку виникнення помилки серверу повертає відповідь з відповідним статусом, а також повідомленням про помилку, записану в ключі <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -997,8 +997,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="1625options-reseiptsreseipts_id-">16.2.5.<code>OPTIONS /reseipts/{reseipts_id}/</code>- мета-информация по структуре объекта</h4>
-<p>При выполнении данной команды возвращается такая JSON-структура: </p>
+<h4 id="1625options-reseiptsreseipts_id-">16.2.5.<code>OPTIONS /reseipts/{reseipts_id}/</code>- мета-інформація по структурі об'єкта</h4>
+<p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/receipts/123456-NEW-ID/</code> </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application/json 
