@@ -59,7 +59,7 @@
 <p>З ресурсом <code>/categories/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
-<li><code>POST</code> - добавити нову категорію товару або список категорій в <em>Довіднику категорій товарів</em> </li>
+<li><code>POST</code> - добавити нову категорію товару або список категорій в <em>Довідник категорій товарів</em> </li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта</li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
@@ -249,7 +249,7 @@ Allow: GET, POST, HEAD, OPTIONS
     }, 
     {}
 ]
-</code></pre><p>Як видно, помилка відбулась в першому об'єкті, в полі <code>parent_id</code>. Тут же вказана і причина помилки.</p>
+</code></pre><p>Як видно, помилка відбулась в першому об'єкті, в полі <code>parent_id</code>. Тут вказана і причина помилки.</p>
 <h4 id="5-2-4-options-categories-">5.2.4. <code>OPTIONS /categories/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/categories/</code> </p>
@@ -372,7 +372,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </li>
 </ul>
 <h4 id="6-2-1-get-category_id-id-">6.2.1. <code>GET</code> - отримати об'єкт з <code>category_id={id}</code></h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/categories/1-1</code> - отримати об'єкт с <code>category_id=&quot;1-1&quot;</code> </p>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/categories/1-1</code> - отримати об'єкт з <code>category_id=&quot;1-1&quot;</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -479,7 +479,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
 </ul>
 <h5 id="-">Дані запиту:</h5>
-<p>В запиті передається JSON-об'єкт з новим значенням <em>окремих</em> полівоб'єкта </p>
+<p>В запиті передається JSON-об'єкт з новим значенням <em>окремих</em> полів об'єкта </p>
 <p>Важливі всі три поля: <code>category_id</code>, <code>shop_id</code> і <code>name</code>. </p>
 <p>Приклад запиту на заміну значення поля <code>name</code> для об'єкта з <code>category_id=100</code> в <em>Довіднику категорій товарів</em>: </p>
 <p><code>PATCH http://api.datawiz.io/api/v1/categories/100/.json</code> </p>
@@ -504,7 +504,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h5 id="-constraints-">Обмеження (Constraints):</h5>
 <ul>
-<li>Якщо об'єкт з ідентифікатором <code>category_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без упередження.</li>
+<li>Якщо об'єкт з ідентифікатором <code>category_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
 <li>Не можна добавити на сервер об'єкт, якщо ВЖЕ не існує батьківської категорії з вказаним ідентифікатором <code>parent_id</code> </li>
 <li>Поле <code>name</code> не може бути порожнім.</li>
 </ul>
@@ -545,7 +545,7 @@ Vary: Accept
 Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 </code></pre><h5 id="-constraints-">Обмеження(Constraints):</h5>
 <ul>
-<li>Не можна видалити категорію, якщо у неї є &#39;діти&#39; і/або на неї посилаються об'єкти із <em>Довідника номенклатури</em> (<em>Довідника товарів</em>) (див.нижче) </li>
+<li>Не можна видалити категорію, якщо у неї є &#39;діти&#39; і/або на неї посилаються об'єкти із <em>Довідника номенклатури</em> (<em>Довідника товарів</em>) </li>
 </ul>
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним в ключі <code>detail</code>: </p>
