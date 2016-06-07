@@ -329,7 +329,7 @@ Allow: GET, HEAD, OPTIONS
            
 }
 </code></pre><h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь з відповідним статусом, а також повідомлення про помилку, записане в ключі <code>detail</code> і/чи в полі <code>http.response.content</code>: </p>
+<p>У випадку виникнення помилки сервер повертає відповідь з відповідним статусом, а також повідомлення про помилку, записаним в ключі <code>detail</code> і/чи в полі <code>http.response.content</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
