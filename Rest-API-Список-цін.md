@@ -184,7 +184,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="1-2-3-options-prices-">1.2.3. <code>OPTIONS /prices/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="1-2-3-options-prices-">17.2.3. <code>OPTIONS /prices/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/prices/</code> </p>
 <pre><code>HTTP 200 OK 
