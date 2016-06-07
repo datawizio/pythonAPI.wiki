@@ -27,7 +27,7 @@
 <td style="text-align:center">100</td>
 <td style="text-align:center">так</td>
 <td>ні</td>
-<td style="text-align:left">штрих-код</td>
+<td style="text-align:left">повинен бути унікальним і відповідати <code>id</code> товару з клієнтської бухгалтерської програми</td>
 </tr>
 <tr>
 <td><code>barcode</code></td>
@@ -35,7 +35,7 @@
 <td style="text-align:center">100</td>
 <td style="text-align:center">так</td>
 <td>ні</td>
-<td style="text-align:left">повинен бути унікальним і відповідати <code>id</code> товару з клієнтської бухгалтерської програми </td>
+<td style="text-align:left">штрих-код </td>
 </tr>
 <tr>
 <td><code>name</code></td>
