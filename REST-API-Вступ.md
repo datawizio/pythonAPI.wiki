@@ -229,3 +229,60 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li><a href="http://tools.ietf.org/html/rfc6749"><code>OAuth v2</code></a> - з допомогою імені та пароля</li>
 <li>Авторизації на базі підпису (<a href="https://datatracker.ietf.org/doc/draft-cavage-http-signatures/"><code>HTTP Signature Authentication</code></a>) </li>
 </ol>
+<h1 id="-rest-api">Довідник ресурсів REST API</h1>
+<p>Тепер, давайте ознайомимося із ресурсами REST API. Всього REST API надає доступ до 8 ресурсів:</p>
+<ol>
+<li><code>Shops</code> - список магазинів клієнта (тільки читання)</li>
+<li><code>Terminals</code> - список касових терміналів для кожного з магазинів</li>
+<li><code>Categories</code> - ієрархічний список категорій товарів</li>
+<li><code>Units</code> - одиниці виміру</li>
+<li><code>Products</code> - номенклатура (список товарів)</li>
+<li><code>Loyalty</code> - програма лояльності</li>
+<li><code>Cashiers</code> - список касирів</li>
+<li><code>Receipts</code>/<code>Cartitems</code> - чеки</li>
+</ol>
+<p>Ресурси з п.1 по п.7 є довідниками і необхідні для правильного подання інформації з п.8 Чеки.</p>
+<p>Всі ресурси пов'язані одне з одним. От короткий опис зв'язків:</p>
+<ol>
+<li>Користувач сервісу (<code>Client</code>) може змінити декілька магазинів (<code>Client-&gt;Shops</code>). Але не менше одного. - Зв'язок &quot;Один до багатьох&quot;</li>
+<li>Магазин (<code>Shop</code>) може мати декілька касових терміналів (<code>Shop-&gt;Terminals</code>). Але не менше одного. - Зв'язок &quot;Один до багатьох&quot;</li>
+<li>Список категорій товарів (<code>Categories</code>) - ієрархічна структура. Ієрархія створюється з допомогою поля <code>parent_id</code>,
+в яке записується ідентифікатор батьківської категорії. Кореневий елемент ієрархії один, для якого
+<code>parent_id</code> не визначений (пустий) і містить в полі &quot;Найменування категорії&quot; ім'я користувача сервісу (перший рівень ієрархії);
+Категорії другого рівня представляють вершину ієрархії категорій товарів</li>
+<li>Одиниці виміру (<code>Units</code>) можуть бути цілими (їх можна порахувати) (<code>шт.</code>) і дробовими (їх можна розділити на частини) (<code>кг.</code>).
+Також одиниці виміру можуть бути упаковками (<code>ящ. 12 шт.</code>)</li>
+<li>Номенклатура (список товарів) (<code>Products</code>) містить найменування товарів. Кожен товар зв'язаний (зв'язок 1:1) до одиниці виміру (<code>Product-&gt;Unit</code>)
+і до категорії товару (<code>Product-&gt;Category</code>) (зв'язок 1:1). І в першому, і в другому варіанті зв'язки повинні бути визначені.</li>
+<li>Програма лояльності (<code>Loyalty</code>) - дані про клієнта-учасника програми лояльності (ід.карточки клієнта, ім'я, день народження...)</li>
+<li>Список касирів (<code>Cashiers</code>) - глобальний список (не прив'язаний до конкретного магазину) всіх касирів (ідентифікатор, ім'я)</li>
+<li>Чеки. (<code>Receipts</code>) - список чеків. Центральний елемент всієї структури. Кожен чек ідентифікується сукупністю полів:
+&quot;Дата чека&quot; (<code>date</code>)  + &quot;Касовий термінал&quot; (<code>terminal</code>) + &quot;Ідентифікатор чека&quot; (<code>check_id</code>) і має такі зв'язки:</li>
+</ol>
+<ul>
+<li><code>Receipt-&gt;Shop</code> (зв'язок 1:1) - чек прив'язаний до Магазину. Зв'язок має бути визначеним</li>
+<li><code>Receipt-&gt;Terminal</code> (зв'язок 1:1) - чек прив'язаний до конкретного касового терміналу. Зв'язок має бути визначеним</li>
+<li><code>Receipt-&gt;Cashier</code> (зв'язок 1:1) - чек МОЖЕ БУТИ прив'язаний до касира. Цей зв'язок<strong> МОЖЕ</strong> бути <strong>НЕ ВИЗНАЧЕНИМ</strong></li>
+<li><code>Receipt-&gt;Loyalty</code> (зв'язок 1:1) - чек МОЖЕ БУТИ прив'язаний до програми лояльності (вказує на клієнта, який здійснив покупку). Цей зв'язок <strong> МОЖЕ</strong> бути <strong>НЕ ВИЗНАЧЕНИМ</strong></li>
+<li><code>Receipt-&gt;Cartitems</code> (зв'язок 1:N) - чек МІСТИТЬ 0 чи більше &quot;Позицій товарів&quot; (<code>Cartitems</code>).
+Кожна позиція (<code>Cartitem</code>) вказує на товар із &quot;Списку номенклатури&quot; (<code>Product</code>) (зв'язок 1:1) (зв'язок має бути визначеним), містить ціну за одиницю товару, кількість та загальну ціну позиції.
+ПРИМІТКА: <code>Cartitems</code> розглядається не як окремий ресурс, а як частина Чека (<code>Receipt</code>).</li>
+</ul>
+<p>Перелік основних ресурсів REST API можна знайти по адресу <a href="http://api.datawiz.io/api/v1/">http://api.datawiz.io/api/v1/</a>. Виконавши запит до цього ресурсу отримаємо наступний JSON-об'єкт типу <code>словник</code> (<code>dictionary</code>): 
+Запит: <code>GET http://api.datawiz.io/api/v1</code></p>
+<pre><code>HTTP 200 OK
+Content-Type: application/json
+Vary: Accept
+Allow: GET, HEAD, OPTIONS
+
+{
+    &quot;terminals&quot;: &quot;http://api.datawiz.io/api/v1/terminals/&quot;, 
+    &quot;products&quot;: &quot;http://api.datawiz.io/api/v1/products/&quot;, 
+    &quot;cashiers&quot;: &quot;http://api.datawiz.io/api/v1/cashiers/&quot;, 
+    &quot;units&quot;: &quot;http://api.datawiz.io/api/v1/units/&quot;, 
+    &quot;shops&quot;: &quot;http://api.datawiz.io/api/v1/shops&quot;, 
+    &quot;loyalty&quot;: &quot;http://api.datawiz.io/api/v1/loyalty/&quot;, 
+    &quot;categories&quot;: &quot;http://api.datawiz.io/api/v1/categories/&quot;, 
+    &quot;receipts&quot;: &quot;http://api.datawiz.io/api/v1/receipts/&quot;
+}
+</code></pre>
