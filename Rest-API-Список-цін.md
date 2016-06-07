@@ -17,9 +17,9 @@
 <td><code>shop_id</code></td>
 <td>рядок</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
-<td style="text-align:left">повинен бути унікальним і відповідати <code>id</code> магазину з клієнтської бухгалтерії програми </td>
+<td style="text-align:center">так</td>
+<td style="text-align:left">повинен відповідати <code>id</code> магазину з клієнтської бухгалтерської програми </td>
 </tr>
 <tr>
 <td><code>product_id</code></td>
@@ -27,13 +27,13 @@
 <td style="text-align:center">100</td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">повинен бути унікальним і відповідати <code>id</code> товару з клієнтської бухгалтерської програми</td>
+<td style="text-align:left">повинен відповідати <code>id</code> товару з клієнтської бухгалтерської програми</td>
 </tr>
 <tr>
 <td><code>date</code></td>
 <td>рядок</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
+<td style="text-align:center">так</td>
 <td style="text-align:center">так</td>
 <td style="text-align:left">дата</td>
 </tr>
@@ -59,6 +59,7 @@
 <p>Для управління ресурсом <code>/prices/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
+<li><code>POST</code> - завантажити інформацію по цінах</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
@@ -127,7 +128,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 }
 </code></pre>
 <h4 id="17-2-2">17.2.2 <code>POST /prices/</code> - додати одну чи декілька цін</h4>
-<p>Вид команди: POST http://api.datawiz.io/api/v1/prices/?format=json</p>
+<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/prices/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -187,21 +188,56 @@ Allow: GET, POST, HEAD, OPTIONS
 </code></pre><h4 id="1-2-3-options-prices-">17.2.3. <code>OPTIONS /prices/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/prices/</code> </p>
-<pre><code>HTTP 200 OK 
-Content-Type: application/json 
-Vary: Accept 
-Allow: GET, HEAD, OPTIONS 
+<pre><code>HTTP 200 OK
+Allow: GET, POST, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 
 {
-    &quot;prices&quot;: &quot;Date Prices List&quot;, 
-    &quot;description&quot;: &quot;&quot;, 
-    &quot;renders&quot;: [
-        &quot;application/json&quot;, 
-        &quot;number/html&quot;
-    ], 
-    &quot;parses&quot;: [
-        &quot;application/json&quot;, 
-        &quot;application/x-www-form-urlencoded&quot;, 
-        &quot;multipart/form-data&quot;
-    ]
+    "name": "Date Prices List",
+    "description": "",
+    "renders": [
+        "application/json",
+        "text/html"
+    ],
+    "parses": [
+        "application/json",
+        "application/x-www-form-urlencoded",
+        "multipart/form-data"
+    ],
+    "actions": {
+        "POST": {
+            "product_id": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Product id"
+            },
+            "shop_id": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Shop id"
+            },
+            "date": {
+                "type": "date",
+                "required": true,
+                "read_only": false,
+                "label": "Date"
+            },
+            "original_price": {
+                "type": "decimal",
+                "required": true,
+                "read_only": false,
+                "label": "Original price"
+            },
+            "price": {
+                "type": "decimal",
+                "required": true,
+                "read_only": false,
+                "label": "Price"
+            }
+        }
+    }
 }
