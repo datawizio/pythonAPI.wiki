@@ -193,7 +193,7 @@ Vary: Accept
 Allow: GET, HEAD, OPTIONS 
 
 {
-    &quot;prices&quot;: &quot;Shop List&quot;, 
+    &quot;prices&quot;: &quot;Date Prices List&quot;, 
     &quot;description&quot;: &quot;&quot;, 
     &quot;renders&quot;: [
         &quot;application/json&quot;, 
