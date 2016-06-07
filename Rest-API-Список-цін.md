@@ -1,6 +1,6 @@
-</code></pre><h2 id="1-prices-">1. Ресурс <code>/shops/</code> (<em>Список цін</em>, Колекція, Тільки для читання)</h2>
+</code></pre><h2 id="1-prices-">17. Ресурс <code>/prices/</code> (<em>Список цін</em>, Колекція, Тільки для читання)</h2>
 <p><em>Список цін</em> - це список цін товарів у магазинах мережі клієнта. З допомогою ресурсу <code>/prices/</code> можна отримати доступ до списку цін на товари. А також додавати нові ціни</p>
-<h3 id="1-1-prices-">1.1. Структура об'єкта Prices:</h3>
+<h3 id="1-1-prices-">17.1. Структура об'єкта Prices:</h3>
 <table>
 <thead>
 <tr>
@@ -55,14 +55,14 @@
 </tr>
 </tbody>
 </table>
-<h3 id="1-2-">1.2. Доступні команди</h3>
+<h3 id="17-2-">17.2. Доступні команди</h3>
 <p>Для управління ресурсом <code>/prices/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="1-2-1-get-prices-">1.2.1. <code>GET /prices/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="17-2-1-get-prices-">17.2.1. <code>GET /prices/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/prices</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -126,7 +126,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="1-2-2">1.2.2 <code>POST /prices/</code> - додати одну чи декілька цін</h4>
+<h4 id="17-2-2">17.2.2 <code>POST /prices/</code> - додати одну чи декілька цін</h4>
 <p>Вид команди: POST http://api.datawiz.io/api/v1/prices/?format=json</p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -139,14 +139,15 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує новий магазин. Важливі поля: <code>shop_id</code> і <code>name</code>. Послідовність полів не принципова.</p>
-<p>Приклад запиту на додавання одного нової ціни товару: 
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нову ціну товару. Важливі всі поля: <code>product_id</code>, <code>shop_id</code>, <code>date</code>б <code>original_price</code> і <code>price</code>. Послідовність полів не принципова.</p>
+<p>Приклад запиту на додавання однієї нової ціни товару: 
 <code>POST http://api.datawiz.io/api/v1/prices/.json</code> </p>
 <pre><code>{
     &quot;shop_id&quot;: &quot;3&quot;, 
     &quot;product_id&quot;: &quot;631&quot;
     &quot;original_price&quot;: &quot;21.9000&quot;         
     &quot;price&quot;: &quot;0.00&quot;
+    &quot;data&quot;: &quot;2016-06-07&quot;
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
@@ -163,19 +164,21 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h5 id="-constraints-">Умови та обмеження (Constraints):</h5>
 <ul>
-<li>Якщо об'єкт з ідентифікатором <code>prices</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
-<li>Поле <code>name</code> не може бути порожнім.</li>
+<li>Якщо об'єкт з ідентифікатором <code>product_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
+<li><code>total_price</code> повинен бути рівним <code>price</code>*<code>qty</code>. Якщо це не так, то поле <code>price</code> фіксується як <code>total_price</code>/<code>qty</code> </li>
+<li>Не можна добавити на сервер об'єкт, якщо не існує магазину з вказаним ідентифікатором <code>shop_id</code> </li>
+<li>Всі поля не можуть бути порожніми.</li>
 </ul>
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
 <p>ПРИМІТКА. Кожне повідомлення про помилку являє собою <em>колекцію</em> (<em>масив</em>) рядкових символів. </p>
-<p>Приклад відповіді сервера при виникненні помилки (поле <code>name</code> передано порожнім): </p>
+<p>Приклад відповіді сервера при виникненні помилки (поле <code>price</code> передано порожнім): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
 Allow: GET, POST, HEAD, OPTIONS 
 {
-     &quot;name&quot;: [
+     &quot;price&quot;: [
          &quot;This field is required.&quot; 
      ] 
 }
@@ -190,11 +193,11 @@ Vary: Accept
 Allow: GET, HEAD, OPTIONS 
 
 {
-    &quot;name&quot;: &quot;Shop List&quot;, 
+    &quot;prices&quot;: &quot;Shop List&quot;, 
     &quot;description&quot;: &quot;&quot;, 
     &quot;renders&quot;: [
         &quot;application/json&quot;, 
-        &quot;text/html&quot;
+        &quot;number/html&quot;
     ], 
     &quot;parses&quot;: [
         &quot;application/json&quot;, 
@@ -203,7 +206,7 @@ Allow: GET, HEAD, OPTIONS
     ]
 }
 </code></pre><h2 id="2-shops-id-id-">2. Ресурс <code>/prices/{id}</code> - певний об'єкт із <em>Списку цін</em> з ідентифікатором <code>{id}</code></h2>
-<p>Скориставшись ресурсом <code>/prices/{id}</code> можна завантажити з серверу об'єкт <code>Prices</code> із <em>Списку магазинів</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>shop_id</code> існуючого об'єкта. Перелік наявних об'єктів та їх ідентифікатори можна отримати скориставшись командою <code>GET /shops/</code> (детальніше див.вище розділ <em>&quot;1. Ресурс <code>/shops/</code> (Список магазинів, Колекція, Тільки для читання)&quot;</em>)</p>
+<p>Скориставшись ресурсом <code>/prices/{id}</code> можна завантажити з серверу об'єкт <code>Prices</code> із <em>Списку цін</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>shop_id</code> існуючого об'єкта. Перелік наявних об'єктів та їх ідентифікатори можна отримати скориставшись командою <code>GET /shops/</code> (детальніше див.вище розділ <em>&quot;1. Ресурс <code>/shops/</code> (Список магазинів, Колекція, Тільки для читання)&quot;</em>)</p>
 <h3 id="2-1-shop-">2.1. Структура об'єкта Shop:</h3>
 <table>
 <thead>
