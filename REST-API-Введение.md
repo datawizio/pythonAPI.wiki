@@ -286,3 +286,4 @@ Allow: GET, HEAD, OPTIONS
     &quot;categories&quot;: &quot;http://api.datawiz.io/api/v1/categories/&quot;, 
     &quot;receipts&quot;: &quot;http://api.datawiz.io/api/v1/receipts/&quot;
 }
+</code></pre>
