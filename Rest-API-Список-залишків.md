@@ -49,7 +49,7 @@
 <td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
-<td style="text-align:left">реальна ціна</td>
+<td style="text-align:left">загальна ціна</td>
 </tr>
 </tbody>
 </table>
