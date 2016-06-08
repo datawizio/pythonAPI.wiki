@@ -24,32 +24,32 @@
 <td>рядок</td>
 <td style="text-align:center">100</td>
 <td style="text-align:center">так</td>
-<td style="text-align:center">ні</td>
+<td style="text-align:center">так</td>
 <td style="text-align:left">повинен відповідати <code>id</code> товару з клієнтської бухгалтерської програми</td>
 </tr>
 <tr>
 <td><code>qty</code></td>
 <td>число</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
+<td style="text-align:center">так</td>
 <td style="text-align:center">так</td>
 <td style="text-align:left">кількість</td>
 </tr>
 <tr>
-<td><code>price</code></td>
+<td><code>original_price</code></td>
 <td>число</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">ціна</td>
+<td style="text-align:center">так</td>
+<td style="text-align:left">ціна за одиницю товару</td>
 </tr>
 <tr>
-<td><code>total_price</code></td>
+<td><code>stock_total_price</code></td>
 <td>число</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
-<td style="text-align:left">загальна ціна</td>
+<td style="text-align:left">вартість товарів на залишку, вираховується як <code>qty*original_price</code></td>
 </tr>
 </tbody>
 </table>
@@ -57,7 +57,7 @@
 <p>Для управління ресурсом <code>/inventory/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
-<li><code>POST</code> - завантажити інформацію по цінах</li>
+<li><code>POST</code> - завантажити інформацію по залишках</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
@@ -77,7 +77,7 @@
 <li><code>ordering = name | identifier</code> - сортувати по полю в алфавітному порядку (від меншого - до більшого) </li>
 <li><code>ordering = -name | -identifier</code> - сортувати по полю в зворотньому порядку </li>
 </ul>
-<h5 id="-">Відповідь з серверу:</h5>
+<h5 id="-">Відповідь сервера:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
 <p><code>GET http://api.datawiz.io/api/v1/inventory/.json/?search=unknown-string</code> </p>
@@ -103,16 +103,16 @@ Allow: GET, HEAD, OPTIONS
             &quot;shop_id&quot;: &quot;3&quot;, 
             &quot;product_id&quot;: &quot;6313&quot;
             &quot;qty&quot;: &quot;1.0000&quot;             
-            &quot;price&quot;: &quot;45.6600&quot;         
-            &quot;total_price&quot;: &quot;0.00&quot;
+            &quot;original_price&quot;: &quot;45.6600&quot;         
+            &quot;stock_total_price&quot;: &quot;0.00&quot;
         }, 
         {
             &quot;date&quot;: &quot;2016-06-07&quot;
             &quot;shop_id&quot;: &quot;3&quot;, 
             &quot;product_id&quot;: &quot;6343&quot;
             &quot;qty&quot;: &quot;2.0000&quot;             
-            &quot;price&quot;: &quot;46.6700&quot;         
-            &quot;total_price&quot;: &quot;0.00&quot;
+            &quot;original_price&quot;: &quot;46.6700&quot;         
+            &quot;stock_total_price&quot;: &quot;0.00&quot;
         }
     ]
 }
@@ -127,7 +127,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="18-2-2">18.2.2 <code>POST /inventory/</code> - додати одну чи декілька цін</h4>
+<h4 id="18-2-2">18.2.2 <code>POST /inventory/</code> - додати інформацію по залишкам для одного, чи декількох товарів</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/inventory/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -140,7 +140,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нову ціну товару. Важливі всі поля: <code>date</code>, <code>product_id</code>, <code>shop_id</code>, <code>qty</code>, <code>price</code> і <code>total_price</code>. Послідовність полів не принципова.</p>
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує залишок товару. Важливі поля: <code>date</code>, <code>product_id</code>, <code>shop_id</code>, <code>qty</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на видалення залишків товару: 
 <code>POST http://api.datawiz.io/api/v1/inventory/.json</code> </p>
 <pre><code>{
@@ -148,8 +148,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
     &quot;shop_id&quot;: &quot;3&quot;, 
     &quot;product_id&quot;: &quot;6343&quot;
     &quot;qty&quot;: &quot;2.0000&quot;             
-    &quot;price&quot;: &quot;46.6700&quot;         
-    &quot;total_price&quot;: &quot;0.00&quot;
+    &quot;original_price&quot;: &quot;46.6700&quot;         
+    &quot;stock_total_price&quot;: &quot;0.00&quot;
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
@@ -166,10 +166,10 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h5 id="-constraints-">Умови та обмеження (Constraints):</h5>
 <ul>
-<li>Якщо об'єкт з ідентифікатором <code>product_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
-<li><code>total_price</code> повинен бути рівним <code>price</code>*<code>qty</code>. Якщо це не так, то поле <code>price</code> фіксується як <code>total_price</code>/<code>qty</code> </li>
-<li>Не можна добавити на сервер об'єкт, якщо не існує магазину з вказаним ідентифікатором <code>shop_id</code> </li>
-<li>Всі поля не можуть бути порожніми.</li>
+<li>Якщо об'єкт з ідентифікатором <code>product_id, shop_id, date</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
+<li><code>stock_total_price</code> повинен бути рівним <code>original_price</code>*<code>qty</code>.
+<li>Не можна додати на сервер об'єкт, якщо не існує магазину з вказаним ідентифікатором <code>shop_id</code> </li>
+<li>Не можна додати на сервер об'єкт, якщо не існує товару з вказаним ідентифікатором <code>product_id</code> </li>
 </ul>
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
@@ -180,20 +180,19 @@ Content-Type: application/json
 Vary: Accept 
 Allow: GET, POST, HEAD, OPTIONS 
 {
-     &quot;price&quot;: [
+     &quot;qty&quot;: [
          &quot;This field is required.&quot; 
      ] 
 }
 </code></pre>
 
-</code></pre><h4 id="18-2-3-options-inventory-">18.2.3. <code>OPTIONS /prices/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="18-2-3-options-inventory-">18.2.3. <code>OPTIONS /inventory/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/inventory/</code> </p>
 <pre><code>HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
 Content-Type: application/json
 Vary: Accept
-
 
 {
     "name": "Product Inventory List",
@@ -209,11 +208,11 @@ Vary: Accept
     ],
     "actions": {
         "POST": {
-            "product_id": {
-                "type": "string",
+            "date": {
+                "type": "datetime",
                 "required": true,
                 "read_only": false,
-                "label": "Product id"
+                "label": "Date"
             },
             "shop_id": {
                 "type": "string",
@@ -221,28 +220,29 @@ Vary: Accept
                 "read_only": false,
                 "label": "Shop id"
             },
-            "date": {
-                "type": "date",
+            "product_id": {
+                "type": "string",
                 "required": true,
                 "read_only": false,
-                "label": "Date"
+                "label": "Product id"
             },
-            "total_price": {
-                "type": "decimal",
-                "required": true,
-                "read_only": false,
-                "label": "Total price"            },
             "qty": {
                 "type": "decimal",
                 "required": true,
                 "read_only": false,
-                "label": "Quantity"
+                "label": "Qty"
             },
-            "price": {
+            "original_price": {
                 "type": "decimal",
-                "required": true,
+                "required": false,
                 "read_only": false,
                 "label": "Price"
+            },
+            "stock_total_price": {
+                "type": "decimal",
+                "required": false,
+                "read_only": false,
+                "label": "Total price"
             }
         }
     }
