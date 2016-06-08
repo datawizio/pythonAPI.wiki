@@ -127,7 +127,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="18-2-2">18.2.2 <code>POST /inventory/</code> - додати інформацію по залишкам для одного, чи декількох товарів</h4>
+<h4 id="18-2-2">18.2.2 <code>POST /inventory/</code> - додати інформацію по залишках для одного, чи декількох товарів</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/product-inventory/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
