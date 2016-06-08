@@ -141,7 +141,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нову ціну товару. Важливі всі поля: <code>date</code>, <code>product_id</code>, <code>shop_id</code>, <code>qty</code>, <code>price</code> і <code>total_price</code>. Послідовність полів не принципова.</p>
-<p>Приклад запиту на додавання однієї нової ціни товару: 
+<p>Приклад запиту на видалення залишків товару: 
 <code>POST http://api.datawiz.io/api/v1/inventory/.json</code> </p>
 <pre><code>{
     &quot;date&quot;: &quot;2016-06-07&quot;
