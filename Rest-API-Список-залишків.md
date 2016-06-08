@@ -188,7 +188,7 @@ Allow: GET, POST, HEAD, OPTIONS
 
 </code></pre><h4 id="18-2-3-options-inventory-">18.2.3. <code>OPTIONS /inventory/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/inventory/</code> </p>
+<p><code>OPTIONS /api/v1/product-inventory/</code> </p>
 <pre><code>HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
 Content-Type: application/json
