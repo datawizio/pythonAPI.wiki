@@ -62,7 +62,7 @@
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
 <h4 id="18-2-1-get-invetory-">18.2.1. <code>GET /inventory/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/inventory</code></p>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/product-inventory</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з серверу в форматі JSON </li>
@@ -80,7 +80,7 @@
 <h5 id="-">Відповідь сервера:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
-<p><code>GET http://api.datawiz.io/api/v1/inventory/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/product-inventory/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -88,14 +88,14 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Приклад колекції з 2-х елементів: 
-<code>GET http://api.datawiz.io/api/v1/inventory/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/product-inventory/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
     &quot;count&quot;: 11, 
-    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/inventory/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/product-inventory/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
@@ -128,7 +128,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 }
 </code></pre>
 <h4 id="18-2-2">18.2.2 <code>POST /inventory/</code> - додати інформацію по залишкам для одного, чи декількох товарів</h4>
-<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/inventory/?format=json</code></p>
+<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/product-inventory/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -142,7 +142,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує залишок товару. Важливі поля: <code>date</code>, <code>product_id</code>, <code>shop_id</code>, <code>qty</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на видалення залишків товару: 
-<code>POST http://api.datawiz.io/api/v1/inventory/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/product-inventory/.json</code> </p>
 <pre><code>{
     &quot;date&quot;: &quot;2016-06-07&quot;
     &quot;shop_id&quot;: &quot;3&quot;, 
@@ -157,7 +157,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/inventory/124/
+Location: http://api.datawiz.io/api/v1/product-inventory/124/
 Allow: GET, POST, HEAD, OPTIONS
 
 {
