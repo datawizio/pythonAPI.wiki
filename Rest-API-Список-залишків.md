@@ -1,6 +1,6 @@
-</code></pre><h2 id="18-inventory-">18. Ресурс <code>/inventory/</code> (<em>Список залишків</em>, Колекція, Тільки для читання)</h2>
-<p><em>Список залишків</em> - це перелік залишків товарів у магазинах мережі клієнта. З допомогою ресурсу <code>/inventory/</code> можна отримати доступ до списку залишків товарів. А також видаляти залишки</p>
-<h3 id="18-1-inventory-">18.1. Структура об'єкта Inventory:</h3>
+</code></pre><h2 id="18-product-inventory-">18. Ресурс <code>/product-inventory/</code> (<em>Список залишків</em>, Колекція, Тільки для читання)</h2>
+<p><em>Список залишків</em> - це перелік залишків товарів у магазинах мережі клієнта. З допомогою ресурсу <code>/product-inventory/</code> можна отримати доступ до списку залишків товарів. А також додавати інформацію про залишки</p>
+<h3 id="18-1-product-inventory-">18.1. Структура об'єкта Inventory:</h3>
 <table>
 <thead>
 <tr>
@@ -54,14 +54,14 @@
 </tbody>
 </table>
 <h3 id="18-2-">18.2. Доступні команди</h3>
-<p>Для управління ресурсом <code>/inventory/</code> підтримуються наступні команди: </p>
+<p>Для управління ресурсом <code>/product-inventory/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - завантажити інформацію по залишках</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="18-2-1-get-invetory-">18.2.1. <code>GET /inventory/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="18-2-1-get-product-inventory-">18.2.1. <code>GET /product-inventory/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/product-inventory</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -127,7 +127,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="18-2-2">18.2.2 <code>POST /inventory/</code> - додати інформацію по залишках для одного, чи декількох товарів</h4>
+<h4 id="18-2-2">18.2.2 <code>POST /product-inventory/</code> - додати інформацію по залишках для одного, чи декількох товарів</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/product-inventory/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -141,7 +141,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує залишок товару. Важливі поля: <code>date</code>, <code>product_id</code>, <code>shop_id</code>, <code>qty</code>. Послідовність полів не принципова.</p>
-<p>Приклад запиту на видалення залишків товару: 
+<p>Приклад запиту на завантаження інформації про залишки товару: 
 <code>POST http://api.datawiz.io/api/v1/product-inventory/.json</code> </p>
 <pre><code>{
     &quot;date&quot;: &quot;2016-06-07&quot;
@@ -186,7 +186,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="18-2-3-options-inventory-">18.2.3. <code>OPTIONS /inventory/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="18-2-3-options-product-inventory-">18.2.3. <code>OPTIONS /product-inventory/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/product-inventory/</code> </p>
 <pre><code>HTTP 200 OK
