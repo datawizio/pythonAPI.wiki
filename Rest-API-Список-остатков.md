@@ -4,6 +4,15 @@
 <table>
 <thead>
 <tr>
+<th>Назва поля</th>
+<th>Тип поля</th>
+<th style="text-align:center">розмір</th>
+<th style="text-align:center">Обов'язкове</th>
+<th style="text-align:center">Тільки читання</th>
+<th style="text-align:left">Примітка</th>
+</tr>
+</thead>
+<tbody>
 <td><code>date</code></td>
 <td>рядок</td>
 <td style="text-align:center"></td>
