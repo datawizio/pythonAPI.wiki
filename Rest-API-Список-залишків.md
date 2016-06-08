@@ -28,12 +28,12 @@
 <td style="text-align:left">повинен відповідати <code>id</code> товару з клієнтської бухгалтерської програми</td>
 </tr>
 <tr>
-<td><code>original_price</code></td>
+<td><code>qty</code></td>
 <td>число</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
-<td style="text-align:left">ціна без націнки</td>
+<td style="text-align:left">кількість</td>
 </tr>
 <tr>
 <td><code>price</code></td>
@@ -44,25 +44,25 @@
 <td style="text-align:left">ціна</td>
 </tr>
 <tr>
-<td><code>original_price</code></td>
+<td><code>total_price</code></td>
 <td>число</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
-<td style="text-align:left">ціна без націнки</td>
+<td style="text-align:left">реальна ціна</td>
 </tr>
 </tbody>
 </table>
-<h3 id="17-2-">17.2. Доступні команди</h3>
-<p>Для управління ресурсом <code>/prices/</code> підтримуються наступні команди: </p>
+<h3 id="18-2-">18.2. Доступні команди</h3>
+<p>Для управління ресурсом <code>/inventory/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - завантажити інформацію по цінах</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="17-2-1-get-prices-">17.2.1. <code>GET /prices/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/prices</code></p>
+<h4 id="18-2-1-get-invetory-">18.2.1. <code>GET /inventory/</code> - отримати одну сторінку колекції.</h4>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/inventory</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з серверу в форматі JSON </li>
@@ -80,7 +80,7 @@
 <h5 id="-">Відповідь з серверу:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
-<p><code>GET http://api.datawiz.io/api/v1/prices/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/inventory/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -88,29 +88,31 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Приклад колекції з 2-х елементів: 
-<code>GET http://api.datawiz.io/api/v1/prices/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/inventory/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
     &quot;count&quot;: 11, 
-    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/prices/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/inventory/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
+            &quot;date&quot;: &quot;2016-06-07&quot;
             &quot;shop_id&quot;: &quot;3&quot;, 
             &quot;product_id&quot;: &quot;6313&quot;
-            &quot;date&quot;: &quot;2016-06-07&quot; 
-            &quot;original_price&quot;: &quot;49.6600&quot;         
-            &quot;price&quot;: &quot;0.00&quot;
+            &quot;qty&quot;: &quot;1.0000&quot;             
+            &quot;price&quot;: &quot;45.6600&quot;         
+            &quot;total_price&quot;: &quot;0.00&quot;
         }, 
         {
+            &quot;date&quot;: &quot;2016-06-07&quot;
             &quot;shop_id&quot;: &quot;3&quot;, 
-            &quot;product_id&quot;: &quot;6314&quot;
-            &quot;date&quot;: &quot;2016-06-07&quot; 
-            &quot;original_price&quot;: &quot;21.9000&quot;         
-            &quot;price&quot;: &quot;0.00&quot;
+            &quot;product_id&quot;: &quot;6343&quot;
+            &quot;qty&quot;: &quot;2.0000&quot;             
+            &quot;price&quot;: &quot;46.6700&quot;         
+            &quot;total_price&quot;: &quot;0.00&quot;
         }
     ]
 }
@@ -125,8 +127,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="17-2-2">17.2.2 <code>POST /prices/</code> - додати одну чи декілька цін</h4>
-<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/prices/?format=json</code></p>
+<h4 id="18-2-2">18.2.2 <code>POST /inventory/</code> - додати одну чи декілька цін</h4>
+<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/inventory/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -138,15 +140,16 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нову ціну товару. Важливі всі поля: <code>product_id</code>, <code>shop_id</code>, <code>date</code>, <code>original_price</code> і <code>price</code>. Послідовність полів не принципова.</p>
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нову ціну товару. Важливі всі поля: <code>date</code>, <code>product_id</code>, <code>shop_id</code>, <code>qty</code>, <code>price</code> і <code>total_price</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на додавання однієї нової ціни товару: 
-<code>POST http://api.datawiz.io/api/v1/prices/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/inventory/.json</code> </p>
 <pre><code>{
+    &quot;date&quot;: &quot;2016-06-07&quot;
     &quot;shop_id&quot;: &quot;3&quot;, 
-    &quot;product_id&quot;: &quot;631&quot;
-    &quot;original_price&quot;: &quot;21.9000&quot;         
-    &quot;price&quot;: &quot;0.00&quot;
-    &quot;data&quot;: &quot;2016-06-07&quot;
+    &quot;product_id&quot;: &quot;6343&quot;
+    &quot;qty&quot;: &quot;2.0000&quot;             
+    &quot;price&quot;: &quot;46.6700&quot;         
+    &quot;total_price&quot;: &quot;0.00&quot;
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
@@ -154,7 +157,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/prices/124/
+Location: http://api.datawiz.io/api/v1/inventory/124/
 Allow: GET, POST, HEAD, OPTIONS
 
 {
@@ -183,9 +186,9 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="17-2-3-options-prices-">17.2.3. <code>OPTIONS /prices/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="18-2-3-options-inventory-">18.2.3. <code>OPTIONS /prices/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/prices/</code> </p>
+<p><code>OPTIONS /api/v1/inventory/</code> </p>
 <pre><code>HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
 Content-Type: application/json
@@ -193,7 +196,7 @@ Vary: Accept
 
 
 {
-    "name": "Date Prices List",
+    "name": "Product Inventory List",
     "description": "",
     "renders": [
         "application/json",
@@ -224,11 +227,16 @@ Vary: Accept
                 "read_only": false,
                 "label": "Date"
             },
-            "original_price": {
+            "total_price": {
                 "type": "decimal",
                 "required": true,
                 "read_only": false,
-                "label": "Original price"
+                "label": "Total price"            },
+            "qty": {
+                "type": "decimal",
+                "required": true,
+                "read_only": false,
+                "label": "Quantity"
             },
             "price": {
                 "type": "decimal",
