@@ -108,7 +108,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="13-2-2-post-cashiers-">13.2.2. <code>POST /cashiers/</code> - добавить один объект в <em>Довідник касирів</em></h4>
+</code></pre><h4 id="13-2-2-post-cashiers-">13.2.2. <code>POST /cashiers/</code> - добавити один об'єкт в <em>Довідник касирів</em></h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/cashiers/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
