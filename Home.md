@@ -1,5 +1,5 @@
 ### PythonAPI
-<p>[PythonAPI](https://github.com/datawizio/pythonAPI/wiki/PythonAPI)
+<p>
 Клієнт призначений для роботи з REST API datawiz.io. Дозволяє провести підключення та завантажити дані (чеки, товари, ціни, залишки) на сервіс для аналізу. Також дозволяє швидко отримати доступ до важливих аналітичних даних. Основний формат представлення даних - таблиці pandas.DataFrame.
 
 <p>[PythonAPI українською](https://github.com/datawizio/pythonAPI/wiki/PythonAPI-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D1%8E)
