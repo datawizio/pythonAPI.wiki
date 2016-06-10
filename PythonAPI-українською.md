@@ -1,4 +1,4 @@
-<p>[Get data API](https://github.com/datawizio/pythonAPI/wiki/API-documentation) </br>
+<p>[Get data API](https://github.com/datawizio/pythonAPI/wiki/API-documentation) <br>
 Завантажує дані користувача. Повертає інформацію про клієнта, магазини мережі, товари, категорії, продажах, чеках, а також дані по залишках товарів, товарних дірках, акціях, тощо.
 Надає інформацію про клієнта. Повертає інформацію по магазинах мережі, категоріях, продажах, чеках, товарах на залишку по категоріях, товарних дірках, плану продаж, акціях, продажах по клієнтах програми лояльності.
 <p>[Upload data via API](https://github.com/datawizio/pythonAPI/wiki/Upload-data) </br>
