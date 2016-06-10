@@ -8,13 +8,13 @@
 
 <p>[Python API in English] (https://github.com/datawizio/pythonAPI/wiki/PythonAPI-in-English)
 
-### REST API
+### Rest API
 <p>
 Datawiz BI API v.1 побудований з використанням технології REST, яка значно спрощує процес взаємодії клієнта і сервера.
 
-<p>[REST API українською](https://github.com/datawizio/pythonAPI/wiki/REST-API-documentation)
+<p>[Rest API українською](https://github.com/datawizio/pythonAPI/wiki/REST-API-documentation)
 
-<p>[REST API на русском] (https://github.com/datawizio/pythonAPI/wiki/REST-API-documentation-(rus))
+<p>[Rest API на русском] (https://github.com/datawizio/pythonAPI/wiki/REST-API-documentation-(rus))
 
-<p>[REST API in English] ()
+<p>[Rest API in English] ()
 
