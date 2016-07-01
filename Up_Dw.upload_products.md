@@ -7,7 +7,7 @@ _Відправляє на сервер інформацію про товари
 ```
         [
             {
-                   'product_id': <category_id>,
+                   'product_id': <product_id>,
                    'barcode': <barcode>,
                    'article': <article>,
                    'name': <name>,
