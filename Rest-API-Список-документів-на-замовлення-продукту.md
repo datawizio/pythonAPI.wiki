@@ -182,14 +182,14 @@ Allow: GET, HEAD, OPTIONS
     &quot;results&quot;: [
         {
             &quot;document_id&quot;: &quot;p-document-1&quot;
-            &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase-documents/p-document-1/&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase-documents/p-document-1/&quot;, 
             &quot;document_number&quot;: &quot;111222&quot;
             &quot;shop_id&quot;: &quot;863&quot;             
-            &quot;shop_url&quot;: &quot;http://api.test.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
+            &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
             &quot;supplier_id&quot;: &quot;2&quot;
-            &quot;supplier_url&quot;: &quot;http://api.test.datawiz.io/api/v1/suppliers/supplier-1/&quot;
+            &quot;supplier_url&quot;: &quot;http://api.datawiz.io/api/v1/suppliers/supplier-1/&quot;
             &quot;product_id&quot;: &quot;3276889&quot;
-            &quot;product_url&quot;: &quot;http://api.test.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/&quot;
+            &quot;product_url&quot;: &quot;http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/&quot;
             &quot;qty&quot;: &quot;2.0000&quot;    
             &quot;document_date&quot;: &quot;2016-02-10T00:00:00&quot;         
             &quot;responsible&quot;: &quot;Petro&quot;        
@@ -199,14 +199,14 @@ Allow: GET, HEAD, OPTIONS
         }, 
         {
             &quot;document_id&quot;: &quot;p-document-2&quot;
-            &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase-documents/p-document-2/&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase-documents/p-document-2/&quot;, 
             &quot;document_number&quot;: &quot;111333&quot;
             &quot;shop_id&quot;: &quot;863&quot;             
-            &quot;shop_url&quot;: &quot;http://api.test.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
+            &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
             &quot;supplier_id&quot;: &quot;2&quot;
-            &quot;supplier_url&quot;: &quot;http://api.test.datawiz.io/api/v1/suppliers/supplier-1/&quot;
+            &quot;supplier_url&quot;: &quot;http://api.datawiz.io/api/v1/suppliers/supplier-1/&quot;
             &quot;product_id&quot;: &quot;3276889&quot;
-            &quot;product_url&quot;: &quot;http://api.test.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/&quot;
+            &quot;product_url&quot;: &quot;http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/&quot;
             &quot;qty&quot;: &quot;2.0000&quot;    
             &quot;document_date&quot;: &quot;2016-02-10T00:00:00&quot;         
             &quot;responsible&quot;: &quot;Petro&quot;        
@@ -244,14 +244,14 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <code>POST http://api.datawiz.io/api/v1/purchase-documents/.json</code> </p>
 <pre><code>{
     &quot;document_id&quot;: &quot;p-document-1&quot;
-    &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase-documents/p-document-1/&quot;, 
+    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase-documents/p-document-1/&quot;, 
     &quot;document_number&quot;: &quot;111222&quot;
     &quot;shop_id&quot;: &quot;863&quot;             
-    &quot;shop_url&quot;: &quot;http://api.test.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
+    &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
     &quot;supplier_id&quot;: &quot;2&quot;
-    &quot;supplier_url&quot;: &quot;http://api.test.datawiz.io/api/v1/suppliers/supplier-1/&quot;
+    &quot;supplier_url&quot;: &quot;http://api.datawiz.io/api/v1/suppliers/supplier-1/&quot;
     &quot;product_id&quot;: &quot;3276889&quot;
-    &quot;product_url&quot;: &quot;http://api.test.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/&quot;
+    &quot;product_url&quot;: &quot;http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/&quot;
     &quot;qty&quot;: &quot;2.0000&quot;    
     &quot;document_date&quot;: &quot;2016-02-10T00:00:00&quot;         
     &quot;responsible&quot;: &quot;Petro&quot;        
