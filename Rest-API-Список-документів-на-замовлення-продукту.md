@@ -1,6 +1,6 @@
-</code></pre><h2 id="19-purchase-documents-">19. Ресурс <code>/purchase-documents/</code> (<em>Документ на замовлення продукту</em>, Колекція, Тільки для читання)</h2>
+</code></pre><h2 id="20-purchase-documents-">20. Ресурс <code>/purchase-documents/</code> (<em>Документ на замовлення продукту</em>, Колекція, Тільки для читання)</h2>
 <p><em>Документ на замовлення продукту</em> - це документ із вказанням необхідної номенклатури, який оформлюється магазином на її замовлення. З допомогою ресурсу <code>/purchase-documents/</code> можна отримати доступ до списку документів на замовлення товарів. А також додавати в довідник нові документи на замовлення</p>
-<h3 id="19-1-purchase-documents-">19.1. Структура об'єкта Purchase documents:</h3>
+<h3 id="20-1-purchase-documents-">20.1. Структура об'єкта Purchase documents:</h3>
 <table>
 <thead>
 <tr>
@@ -135,15 +135,15 @@
 </tr>
 </tbody>
 </table>
-<h3 id="19-2-">19.2. Доступні команди</h3>
+<h3 id="20-2-">20.2. Доступні команди</h3>
 <p>Для управління ресурсом <code>/purchase-documents/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
-<li><code>POST</code> - завантажити інформацію по документах на замовлення продукту</li>
+<li><code>POST</code> - завантажити документи на замовлення продукту</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="19-2-1-get-purchase-documents-">19.2.1. <code>GET /purchase-documents/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="20-2-1-get-purchase-documents-">20.2.1. <code>GET /purchase-documents/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/purchase-documents</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -227,7 +227,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="19-2-2">19.2.2 <code>POST /purchase-documents/</code> - додати інформацію по документу на замовлення продукту</h4>
+<h4 id="20-2-2">20.2.2 <code>POST /purchase-documents/</code> - додати інформацію по документу на замовлення продукту</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/purchase-documents/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -295,7 +295,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="19-2-3-options-purchase-documents">19.2.3. <code>OPTIONS /purchase-documents/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="20-2-3-options-purchase-documents">20.2.3. <code>OPTIONS /purchase-documents/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/purchase-documents/</code> </p>
 <pre><code>HTTP 200 OK
