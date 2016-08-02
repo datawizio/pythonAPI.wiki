@@ -111,11 +111,11 @@
 </tr>
 <tr>
 <td><code>product_url</code></td>
-<td>число</td>
+<td>URL</td>
 <td style="text-align:center">50</td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
-<td style="text-align:left">іurl цього об'єкта</td>
+<td style="text-align:left">url цього об'єкта</td>
 </tr>
 <tr>
 <td><code>qty</code></td>
