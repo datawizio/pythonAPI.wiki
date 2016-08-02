@@ -150,7 +150,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує інформацію про постачальників. Важливі поля: <code>supplier_id</code>, <code>name</code>. Послідовність полів не принципова.</p>
-<p>Приклад запиту на завантаження інформації про залишки товару: 
+<p>Приклад запиту на завантаження інформації про постачальників товару: 
 <code>POST http://api.datawiz.io/api/v1/suppliers/.json</code> </p>
 <pre><code>{
     &quot;supplier_id&quot;: &quot;supplier-1&quot;,
