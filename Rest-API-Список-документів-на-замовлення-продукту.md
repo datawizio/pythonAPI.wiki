@@ -408,9 +408,9 @@ Vary: Accept
             },
             "price_total": {
                 "type": "decimal",
-                "required": true,
-                "read_only": false,
-                "label": "Price total"
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Price total&quot;
             }
         }
     }
