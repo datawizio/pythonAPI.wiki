@@ -209,7 +209,6 @@ Allow: GET, POST, HEAD, OPTIONS
 </code></pre><h5 id="-constraints-">Умови та обмеження (Constraints):</h5>
 <ul>
 <li>Якщо об'єкт з ідентифікатором <code>product_id, relocate_id, relocate_date</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
-<li><code>price_total</code> повинен бути рівним <code>price</code>*<code>qty</code>.
 <li>Не можна додати на сервер об'єкт, якщо не існує магазину з вказаним ідентифікатором <code>relocate_id</code> </li>
 <li>Не можна додати на сервер об'єкт, якщо не існує товару з вказаним ідентифікатором <code>product_id</code> </li>
 </ul>
@@ -222,7 +221,7 @@ Content-Type: application/json
 Vary: Accept 
 Allow: GET, POST, HEAD, OPTIONS 
 {
-     &quot;qty&quot;: [
+     &quot;product_id&quot;: [
          &quot;This field is required.&quot; 
      ] 
 }
