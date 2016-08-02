@@ -109,20 +109,20 @@ Allow: GET, HEAD, OPTIONS
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
-            "supplier_id": "supplier-1",
-            "name": "Vasya",
-            "supplier_code": "11111",
-            "phone": null,
-            "commodity_credit_days": 2,
-            "address": null
+            &quot;supplier_id&quot;: &quot;supplier-1&quot;,
+            &quot;name&quot;: &quot;Vasya&quot;,
+            &quot;supplier_code&quot;: &quot;11111&quot;,
+            &quot;phone&quot;: null,
+            &quot;commodity_credit_days&quot;: 2,
+            &quot;address&quot;: null
         }, 
         {
-            "supplier_id": "supplier-2",
-            "name": "Roma",
-            "supplier_code": "12345",
-            "phone": null,
-            "commodity_credit_days": 0,
-            "address": null
+            &quot;supplier_id&quot;: &quot;supplier-2&quot;,
+            &quot;name&quot;: &quot;Roma&quot;,
+            &quot;supplier_code&quot;: &quot;12345&quot;,
+            &quot;phone&quot;: null,
+            &quot;commodity_credit_days&quot;: 0,
+            &quot;address&quot;: null
         }
     ]
 }
@@ -153,12 +153,12 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <p>Приклад запиту на завантаження інформації про залишки товару: 
 <code>POST http://api.datawiz.io/api/v1/suppliers/.json</code> </p>
 <pre><code>{
-    "supplier_id": "supplier-1",
-    "name": "Vasya",
-    "supplier_code": "11111",
-    "phone": null,
-    "commodity_credit_days": 0,
-    "address": null
+    &quot;supplier_id&quot;: &quot;supplier-1&quot;,
+    &quot;name&quot;: &quot;Vasya&quot;,
+    &quot;supplier_code&quot;: &quot;11111&quot;,
+    &quot;phone&quot;: null,
+    &quot;commodity_credit_days&quot;: 0,
+    &quot;address&quot;: null
 
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
