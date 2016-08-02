@@ -58,7 +58,7 @@
 <td>строка</td>
 <td style="text-align:center">50</td>
 <td style="text-align:center">нет</td>
-<td style="text-align:center">нет/td>
+<td style="text-align:center">нет</td>
 <td style="text-align:left">Адрес поставщика</td>
 </tr>
 </tbody>
