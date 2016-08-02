@@ -83,7 +83,7 @@
 <li><code>format = json | api</code> - аналог вышеуказанных суффиксов </li>
 <li><code>page_size = nn</code> - установить размер страницы равен <code>nn</code> объектов </li>
 <li><code>page = n</code> - загрузить страницу <code>n</code> </li>
-<li><code>search = text</code> - отображать только объекты, в поле <code>name</code> которых найдено &quot;text&quot; </li>
+<li><code>search = text</code> - отображать только объекты, в поле <code>name</code>, где найдено &quot;text&quot; </li>
 <li><code>ordering = name | identifier</code> - сортировать по полю в алфавитном порядке (от меньшего - к большему) </li>
 <li><code>ordering = -name | -identifier</code> - сортировать по полю в обратном порядке </li>
 </ul>
