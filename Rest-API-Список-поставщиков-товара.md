@@ -33,8 +33,8 @@
 <td><code>supplier_code</code></td>
 <td>строка</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">ні</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">нет</td>
 <td style="text-align:left">код поставщика</td>
 </tr>
 <tr>
