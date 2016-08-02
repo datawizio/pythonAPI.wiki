@@ -25,8 +25,8 @@
 <td><code>url</code></td>
 <td>URL</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
+<td style="text-align:center">так</td>
 <td style="text-align:left">url цього об'єкта</td>
 </tr>
 <tr>
@@ -139,7 +139,7 @@
 <p>Для управління ресурсом <code>/purchase-documents/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
-<li><code>POST</code> - завантажити інформацію по залишках</li>
+<li><code>POST</code> - завантажити інформацію по документах на замовлення продукту</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
@@ -182,7 +182,7 @@ Allow: GET, HEAD, OPTIONS
     &quot;results&quot;: [
         {
             &quot;document_id&quot;: &quot;p-document-1&quot;
-            &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase_documents/p-document-1/&quot;, 
+            &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase-documents/p-document-1/&quot;, 
             &quot;document_number&quot;: &quot;111222&quot;
             &quot;shop_id&quot;: &quot;863&quot;             
             &quot;shop_url&quot;: &quot;http://api.test.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
@@ -199,7 +199,7 @@ Allow: GET, HEAD, OPTIONS
         }, 
         {
             &quot;document_id&quot;: &quot;p-document-2&quot;
-            &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase_documents/p-document-2/&quot;, 
+            &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase-documents/p-document-2/&quot;, 
             &quot;document_number&quot;: &quot;111333&quot;
             &quot;shop_id&quot;: &quot;863&quot;             
             &quot;shop_url&quot;: &quot;http://api.test.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
@@ -244,7 +244,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <code>POST http://api.datawiz.io/api/v1/purchase-documents/.json</code> </p>
 <pre><code>{
     &quot;document_id&quot;: &quot;p-document-1&quot;
-    &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase_documents/p-document-1/&quot;, 
+    &quot;url&quot;: &quot;http://api.test.datawiz.io/api/v1/purchase-documents/p-document-1/&quot;, 
     &quot;document_number&quot;: &quot;111222&quot;
     &quot;shop_id&quot;: &quot;863&quot;             
     &quot;shop_url&quot;: &quot;http://api.test.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
@@ -265,7 +265,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/purchase_documents/124/
+Location: http://api.datawiz.io/api/v1/purchase-documents/124/
 Allow: GET, POST, HEAD, OPTIONS
 
 {
