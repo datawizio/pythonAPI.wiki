@@ -134,7 +134,7 @@ Allow: GET, HEAD, OPTIONS
     &quot;results&quot;: [
         {
            "relocate_id": "1111111",
-            "url": "http://api.datawiz.io/api/v1/relocate_documents/1111111/",
+            "url": "http://api.datawiz.io/api/v1/relocate-documents/1111111/",
             "relocate_date": "2016-01-01T00:00:00",
             "sender_shop_id": "863",
             "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
@@ -145,7 +145,7 @@ Allow: GET, HEAD, OPTIONS
         }, 
         {
             "relocate_id": "222222",
-            "url": "http://api.datawiz.io/api/v1/relocate_documents/222222/",
+            "url": "http://api.datawiz.io/api/v1/relocate-documents/222222/",
             "relocate_date": "2016-01-01T00:00:00",
             "sender_shop_id": "823",
             "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
