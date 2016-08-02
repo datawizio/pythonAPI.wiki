@@ -329,85 +329,85 @@ Vary: Accept
                 "read_only": true,
                 "label": "Url"
             },
-            "document_number": {
-                "type": "string",
-                "required": false,
-                "read_only": false,
-                "label": "Document number",
-                "max_length": 50
+            &quot;document_number&quot;: {
+                &quot;type&quot;: "string",
+                &quot;required&quot;: false,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Document number&quot;,
+                &quot;max_length&quot;: 50
             },
-            "shop_id": {
-                "type": "string",
-                "required": true,
-                "read_only": false,
-                "label": "Shop id",
-                "max_length": 50
+            &quot;shop_id&quot;: {
+                &quot;type&quot;: &quot;string&quot;,
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Shop id&quot;,
+                &quot;max_length&quot;: 50
             },
-            "shop_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Shop url"
+            &quot;shop_url&quot;: {
+                &quot;type&quot;: &quot;field&quot;,
+                &quot;required&quot;: false,
+                &quot;read_only&quot;: true,
+                &quot;label&quot;: &quot;Shop url&quot;
             },
-            "supplier_id": {
-                "type": "string",
-                "required": true,
-                "read_only": false,
-                "label": "Supplier id",
-                "max_length": 50
+            &quot;supplier_id&quot;: {
+                &quot;type&quot;: &quot;string&quot;,
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Supplier id&quot;,
+                &quot;max_length&quot;: 50
             },
-            "supplier_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Supplier url"
+            &quot;supplier_url&quot;: {
+                &quot;type&quot;: "field",
+                &quot;required&quot;: false,
+                &quot;read_only&quot;: true,
+                &quot;label&quot;: &quot;Supplier url&quot;
             },
-            "product_id": {
-                "type": "string",
-                "required": true,
-                "read_only": false,
-                "label": "Product id",
-                "max_length": 50
+            &quot;product_id&quot;: {
+                &quot;type&quot;: &quot;string&quot;,
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Product id&quot;,
+                &quot;max_length&quot;: 50
             },
-            "product_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Product url"
+            &quot;product_url&quot;: {
+                &quot;type&quot;: &quot;field&quot;,
+                &quot;required&quot;: false,
+                &quot;read_only&quot;: true,
+                &quot;label&quot;: &quot;Product url&quot;
             },
-            "qty": {
-                "type": "decimal",
-                "required": true,
-                "read_only": false,
-                "label": "Qty"
+            &quot;qty&quot;: {
+                &quot;type&quot;: &quot;decimal&quot;,
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Qty&quot;
             },
-            "document_date": {
-                "type": "datetime",
-                "required": true,
-                "read_only": false,
-                "label": "Document date"
+            &quot;document_date&quot;: {
+                &quot;type&quot;: &quot;datetime&quot;,
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Document date&quot;
             },
-            "responsible": {
-                "type": "string",
-                "required": true,
-                "read_only": false,
-                "label": "Responsible",
-                "max_length": 200
+            &quot;responsible&quot;: {
+                &quot;type&quot;: &quot;string&quot;,
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Responsible&quot;,
+                &quot;max_length&quot;: 200
             },
-            "order_date": {
-                "type": "datetime",
-                "required": true,
-                "read_only": false,
-                "label": "Order date"
+            &quot;order_date&quot;: {
+                &quot;type&quot;: &quot;datetime&quot;,
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Order date&quot;
             },
-            "price": {
-                "type": "decimal",
-                "required": true,
-                "read_only": false,
-                "label": "Price"
+            &quot;price&quot;: {
+                &quot;type&quot;: &quot;decimal&quot;,
+                &quot;required&quot;: true,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Price&quot;
             },
-            "price_total": {
-                "type": "decimal",
+            &quot;price_total&quot;: {
+                &quot;type&quot;: &quot;decimal&quot;,
                 &quot;required&quot;: true,
                 &quot;read_only&quot;: false,
                 &quot;label&quot;: &quot;Price total&quot;
