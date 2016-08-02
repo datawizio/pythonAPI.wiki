@@ -184,14 +184,14 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <code>POST http://api.datawiz.io/api/v1/relocate-documents/.json</code> </p>
 <pre><code>{
     "relocate_id": "1111111",
-    "url": "http://bi.test.datawiz.io/api/v1/relocate-documents/1111111/",
+    "url": "http://api.datawiz.io/api/v1/relocate-documents/1111111/",
     "relocate_date": "2016-01-01T00:00:00",
     "sender_shop_id": "863",
-    "sender_shop_url": "http://bi.test.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
+    "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
     "receiver_shop_id": "864",
-    "receiver_shop_url": "http://bi.test.datawiz.io/api/v1/shops/16aa5faa-26e0-11e5-9d5b-000c29883704/",
+    "receiver_shop_url": "http://api.datawiz.io/api/v1/shops/16aa5faa-26e0-11e5-9d5b-000c29883704/",
     "product_id": "3276889",
-    "product_url": "http://bi.test.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/"
+    "product_url": "http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/"
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
