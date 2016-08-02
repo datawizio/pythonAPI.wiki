@@ -71,7 +71,7 @@
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="19-2-1-get-suppliers">20.2.1. <code>GET /suppliers/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="19-2-1-get-suppliers">19.2.1. <code>GET /suppliers/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/suppliers</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
