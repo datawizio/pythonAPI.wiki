@@ -240,7 +240,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ на замовлення продукту. Важливі поля: <code>document_id</code>, <code>shop_id</code>, <code>supplier_id</code>, <code>product_id</code>, <code>qty</code>, <code>document_date</code>, <code>responsible</code>, <code>order_date</code>, <code>price_total</code>,      <code>price></code> . Послідовність полів не принципова.</p>
-<p>Приклад запиту на завантаження інформації про залишки товару: 
+<p>Приклад запиту на завантаження документу на замовлення продукту: 
 <code>POST http://api.datawiz.io/api/v1/purchase-documents/.json</code> </p>
 <pre><code>{
     &quot;document_id&quot;: &quot;p-document-1&quot;
