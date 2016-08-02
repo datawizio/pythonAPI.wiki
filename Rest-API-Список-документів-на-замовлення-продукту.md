@@ -19,7 +19,7 @@
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">ідентифікатор документа, повинен відповідати <code>id</code> товару з клієнтської бухгалтерської програми</td>
+<td style="text-align:left">ідентифікатор документа, повинен відповідати <code>id</code> з клієнтської бухгалтерської програми</td>
 </tr>
 <tr>
 <td><code>url</code></td>
