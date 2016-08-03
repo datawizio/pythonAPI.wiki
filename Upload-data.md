@@ -30,7 +30,7 @@
 Завантажує на сервер документи на отримання товарів.
 <p>[Up_DW.upload_purchase_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_purchase_doc)
 Завантажує на сервер документи на замовлення товарів.
-<p>[Up_DW.upload_relocate_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_receive_doc)
+<p>[Up_DW.upload_relocate_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_relocate_doc)
 Завантажує на сервер документи переміщення товарів.
 
 ### Manage server
