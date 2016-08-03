@@ -19,7 +19,7 @@
 <td style="text-align:center"></td>
 <td style="text-align:center">да</td>
 <td style="text-align:center">нет</td>
-<td style="text-align:left">идентификатор документа, должен отвечать <code>id</code> с клиентской бухгалтерской программы</td>
+<td style="text-align:left">идентификатор документа, должен соответствовать <code>id</code> с клиентской бухгалтерской программы</td>
 </tr>
 <tr>
 <td><code>url</code></td>
@@ -43,7 +43,7 @@
 <td style="text-align:center">50</td>
 <td style="text-align:center">да</td>
 <td style="text-align:center">нет</td>
-<td style="text-align:left">должен отвечать <code>id</code> магазина с клиентской бухгалтерской программы </td>
+<td style="text-align:left">должен соответствовать <code>id</code> магазина с клиентской бухгалтерской программы </td>
 </tr>
 <tr>
 <td><code>shop_url</code></td>
@@ -59,7 +59,7 @@
 <td style="text-align:center">50</td>
 <td style="text-align:center">да</td>
 <td style="text-align:center">нет</td>
-<td style="text-align:left">должен отвечать <code>id</code> поставщика товара</td>
+<td style="text-align:left">должен соответствовать <code>id</code> поставщика товара</td>
 </tr>
 <tr>
 <td><code>supplier_url</code></td>
@@ -75,7 +75,7 @@
 <td style="text-align:center">50</td>
 <td style="text-align:center">да</td>
 <td style="text-align:center">нет</td>
-<td style="text-align:left">должен отвечать <code>id</code> товара с клиентской бухгалтерской программы</td>
+<td style="text-align:left">должен соответствовать <code>id</code> товара с клиентской бухгалтерской программы</td>
 </tr>
 <tr>
 <td><code>product_url</code></td>
