@@ -24,11 +24,6 @@
 Отправляет на сервер информацию о единицах измерения.
 <p>[Up_DW.upload_to_service](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_to_service-(rus))
 Запускает на сервере процесс переноса данных.
-### Manage server
-<p>[Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache-(rus))
-Запускает на сервере процесс кеширования данных.
-<p>[Up_DW.clear_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.clear_receipts-(rus))
-Запускает на сервере процесс удаления чеков.
 <p>[Up_DW.upload_suppliers](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_suppliers-(rus))
 Ззагружает на сервер данные поставщиков.
 <p>[Up_DW.upload_receive_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_receive_doc-(rus))
@@ -37,3 +32,9 @@
 Загружает на сервер документы на заказ товаров.
 <p>[Up_DW.upload_relocate_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_relocate_doc-(rus))
 Загружает на сервер документы на перемещение товаров.
+### Manage server
+<p>[Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache-(rus))
+Запускает на сервере процесс кеширования данных.
+<p>[Up_DW.clear_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.clear_receipts-(rus))
+Запускает на сервере процесс удаления чеков.
+
