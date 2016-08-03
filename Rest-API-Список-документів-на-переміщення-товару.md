@@ -180,7 +180,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ на отримання продукту. Важливі поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>product_id</code>. Послідовність полів не принципова.</p>
-<p>Приклад запиту на завантаження інформації про залишки товару: 
+<p>Приклад запиту на завантаження документу на переміщення товару: 
 <code>POST http://api.datawiz.io/api/v1/relocate-documents/.json</code> </p>
 <pre><code>{
     "relocate_id": "1111111",
