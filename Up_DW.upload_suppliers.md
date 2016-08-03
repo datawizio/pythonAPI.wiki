@@ -9,10 +9,10 @@ _Функція завантажує на сервер дані постачал
             {
                'supplier_id': <supplier_id>,
                'name': <name>,
-               'supplier_code':<supplier_code>,
-               'phone':<phone>,
-               'commodity_credit_days':<commodity_credit_days>,
-               'address':<address>
+               'supplier_code': <supplier_code>,
+               'phone': <phone>,
+               'commodity_credit_days': <commodity_credit_days>,
+               'address': <address>
             }
             ...
         ]
