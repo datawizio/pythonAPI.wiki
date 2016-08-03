@@ -4,12 +4,12 @@
 <table>
 <thead>
 <tr>
-<th>Назва поля</th>
-<th>Тип поля</th>
-<th style="text-align:center">розмір</th>
-<th style="text-align:center">Обов'язкове</th>
-<th style="text-align:center">Тільки читання</th>
-<th style="text-align:left">Примітка</th>
+<th>Name</th>
+<th>Type</th>
+<th style="text-align:center">Size</th>
+<th style="text-align:center">Required</th>
+<th style="text-align:center">Only for reading</th>
+<th style="text-align:left">Note</th>
 </tr>
 </thead>
 <tbody>
@@ -17,57 +17,57 @@
 <td><code>url</code></td>
 <td>URL</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">url цього об'єкта </td>
+<td style="text-align:center">no</td>
+<td style="text-align:center">yes</td>
+<td style="text-align:left">url of this object</td>
 </tr>
 <tr>
 <td><code>shop_id</code></td>
-<td>рядок</td>
+<td>string</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
+<td style="text-align:center">no</td>
+<td style="text-align:center">yes</td>
 <td style="text-align:left">повинен бути унікальним і відповідати <code>id</code> магазину з клієнтської бухгалтерії програми </td>
 </tr>
 <tr>
 <td><code>name</code></td>
-<td>рядок</td>
+<td>string</td>
 <td style="text-align:center">100</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
+<td style="text-align:center">no</td>
+<td style="text-align:center">yes</td>
 <td style="text-align:left">найменування магазину</td>
 </tr>
 <tr>
 <td><code>address</code></td>
-<td>рядок</td>
+<td>string</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">адреса магазину</td>
+<td style="text-align:center">no</td>
+<td style="text-align:center">yes</td>
+<td style="text-align:left">shops adress</td>
 </tr>
 <tr>
 <td><code>open_date</code></td>
-<td>рядок</td>
+<td>string</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">дата відкриття магазину</td>
+<td style="text-align:center">no</td>
+<td style="text-align:center">yes</td>
+<td style="text-align:left">day of shops opening</td>
 </tr>
 <tr>
 <td><code>longitude</code></td>
-<td>число</td>
+<td>decimal</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">довгота</td>
+<td style="text-align:center">no</td>
+<td style="text-align:center">yes</td>
+<td style="text-align:left">longitude</td>
 </tr>
 <tr>
 <td><code>latitude</code></td>
-<td>число</td>
+<td>decimal</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">широта</td>
+<td style="text-align:center">no</td>
+<td style="text-align:center">yes</td>
+<td style="text-align:left">latitude</td>
 </tr>
 </tbody>
 </table>
