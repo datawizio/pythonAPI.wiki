@@ -9,15 +9,15 @@ _Функція завантажує на сервер документи на �
             {
                'document_id': <document_id>,
                'shop_id': <shop_id>,
-               'supplier_id':<supplier_id>,
-               'product_id':<product_id>,
-               'qty':<qty>,
-               'document_date':<document_date>,
+               'supplier_id': <supplier_id>,
+               'product_id': <product_id>,
+               'qty': <qty>,
+               'document_date': <document_date>,
                'document_number': <document_number>,
                'responsible': <responsible>,
                'order_date": <order_date>,
                'price': <price>,
-               'price_total':<price_total>
+               'price_total': <price_total>
             }
             ...
         ]
