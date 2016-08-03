@@ -29,3 +29,11 @@
 Запускает на сервере процесс кеширования данных.
 <p>[Up_DW.clear_receipts](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.clear_receipts-(rus))
 Запускает на сервере процесс удаления чеков.
+<p>[Up_DW.upload_suppliers](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_suppliers-(rus))
+Ззагружает на сервер данные поставщиков.
+<p>[Up_DW.upload_receive_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_receive_doc-(rus))
+Загружает на сервер документы на получение товаров.
+<p>[Up_DW.upload_purchase_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_purchase_doc-(rus))
+Загружает на сервер документы на заказ товаров.
+<p>[Up_DW.upload_relocate_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_relocate_doc-(rus))
+Загружает на сервер документы на перемещение товаров.
