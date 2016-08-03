@@ -11,6 +11,7 @@ _Функція завантажує на сервер документи пер
                'relocate_date': <relocate_date>,
                'sender_shop_id': <sender_shop_id>,
                'receiver_shop_id': <receiver_shop_id>,
+               'qty': <gty>,
                'product_id'
             }
             ...
