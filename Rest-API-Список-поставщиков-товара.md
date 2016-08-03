@@ -19,7 +19,7 @@
 <td style="text-align:center">12</td>
 <td style="text-align:center">да</td>
 <td style="text-align:center">нет</td>
-<td style="text-align:left">идентификатор поставщика, должен отвечать <code>id</code> поставщика товара</td>
+<td style="text-align:left">идентификатор поставщика, должен соответствовать <code>id</code> поставщика товара</td>
 </tr>
 <tr>
 <td><code>name</code></td>
