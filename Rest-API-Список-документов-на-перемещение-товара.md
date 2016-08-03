@@ -41,8 +41,8 @@
 <td><code>sender_shop_id</code></td>
 <td>URL</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">ні</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:center">нет</td>
 <td style="text-align:left">идентификатор магазина отправителя</td>
 </tr>
 <tr>
@@ -57,7 +57,7 @@
 <td><code>receiver_shop_id</code></td>
 <td>строка</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">не</td>
+<td style="text-align:center">нет</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:left">идентификатор магазина получателя</td>
 </tr>
