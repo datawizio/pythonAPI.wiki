@@ -85,6 +85,14 @@
 <td style="text-align:center">так</td>
 <td style="text-align:left">url цього об'єкта</td>
 </tr>
+<tr>
+<td><code>qty</code></td>
+<td>число</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">так</td>
+<td style="text-align:center">так</td>
+<td style="text-align:left">кількість</td>
+</tr>
 </tbody>
 </table>
 <h3 id="22-2-">22.2. Доступні команди</h3>
