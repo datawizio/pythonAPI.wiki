@@ -85,6 +85,14 @@
 <td style="text-align:center">да</td>
 <td style="text-align:left">url этого объекта</td>
 </tr>
+<tr>
+<td><code>qty</code></td>
+<td>число</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">да</td>
+<td style="text-align:center">да</td>
+<td style="text-align:left">количество</td>
+</tr>
 </tbody>
 </table>
 <h3 id="22-2-">22.2. Доступные команды</h3>
