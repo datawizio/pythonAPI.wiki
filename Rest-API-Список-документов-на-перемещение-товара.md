@@ -187,7 +187,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <li><code>format = json | api</code> - аналог вышеуказанных суффиксов </li>
 
 <h5 id="-">Данные запроса:</h5>
-<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает документ на получение продукта. Важные поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>product_id</code>. Последовательность полей не принципиальна.</p>
+<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает документ на получение продукта. Важные поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>product_id</code>, <code>qty</code>. Последовательность полей не принципиальна.</p>
 <p>Пример запроса на загрузку документа на перемещение товара: 
 <code>POST http://api.datawiz.io/api/v1/relocate-documents/.json</code> </p>
 <pre><code>{
