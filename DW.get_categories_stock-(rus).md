@@ -1,14 +1,14 @@
-##DW.get_categories_stock - возвращает информацию по остаткам категорий товаров
+<h3>DW.get_categories_stock - возвращает информацию по остаткам категорий товаров</h3>
 
-####<b>Parameters</b>   
-`categories: int, list`   
- id категории или список с id, по которым будет делаться выборка
-`shops: int, list`   
-id магазина или список с id, по которым будет делаться выборка
-`date_from: datetime, str {%Y-%m-%d}`   
-начальная дата выборки   
-`date_to: datetime, str {%Y-%m-%d}`   
-конечная дата выборки   
+<p><b>Parameters</b></p> 
+<li><code>categories: int, list</code>
+<p>id категории или список с id, по которым будет делаться выборка</p></li>
+<li><code>shops: int, list</code>
+<p>id магазина или список с id, по которым будет делаться выборка</p></li>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code>
+<p>начальная дата выборки</p></li>   
+<li><code>date_to: datetime, str {%Y-%m-%d}</code>
+<p>конечная дата выборки</p></li>   
 
 Если задан только `date_to`, выборка будет проводиться только для `date_to`   
 Если задан только `date_from`, выборка будет проводиться начиная с `date_from`   
@@ -32,7 +32,7 @@ id магазина или список с id, по которым будет д
 
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>  
 Возвращает объект DataFrame в формате
 <table>
 <tr><td></td><td>category1</td><td>category2</td><td>...categoryN</td></tr>
@@ -46,7 +46,7 @@ id магазина или список с id, по которым будет д
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p> 
 ```
 dw = datawiz.DW()
             dw.get_categories_stock(categories = [68805, 69607], by='stock_value',
