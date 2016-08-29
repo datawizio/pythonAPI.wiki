@@ -1,4 +1,4 @@
-####Up_DW.upload_receive_doc - завантажує на сервер документи на отримання товарів.
+<h3>Up_DW.upload_receive_doc - завантажує на сервер документи на отримання товарів.</h3>
 
 _Завантажує на сервер документи на отримання товарів._
 
@@ -23,19 +23,19 @@ _Завантажує на сервер документи на отриманн
 ```
 Aбо шлях до файлу *.csv.
 
-####Parameters:
-- `columns: list,
+<p><b>Parameters:</b></p>
+<li><code>columns: list,</code>
                 default: ['document_id', 'shop_id',
                           'supplier_id', 'product_id',
                           'qty', 'document_date',
                           'document_number',
                           'responsible', 'order_id', 'price', 'price_total']` 
-Упорядкований список колонок таблиці в файлі <filename>.csv
+<p>Упорядкований список колонок таблиці в файлі <filename>.csv</p></li>
 
-- `splitter: str, default: ";"`   
-Розділювач даних в файлі <filename>.csv.
+<li><code>splitter: str, default: ";"</code>
+<p>Розділювач даних в файлі <filename>.csv.</p></li>
 
-####Examples:
+<p><b>Examples:</b></p>
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_receive_doc ('/home/user/receive_doc.csv', )
