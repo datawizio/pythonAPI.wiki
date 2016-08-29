@@ -1,16 +1,12 @@
-##DW.get_sales_dynamics - повертає інформацію динаміки товарних акцій
+<h3>DW.get_sales_dynamics - повертає інформацію динаміки товарних акцій</h3>
 
-####<b>Parameters</b>   
-`sale_id: int, list`   
- id акції, або список id   
-`shops: int, list`   
-id магазину, або список з id по яких буде робитися вибірка   
-`date_from: datetime, str {%Y-%m-%d}`   
-початкова дата вибірки   
-`date_to: datetime, str {%Y-%m-%d}`   
-кінцева дата вибірки   
-`show: str, {"id", "name", "both", default="name"}`   
-Тип назв колонок   
+<p><b>Parameters</b></p>  
+<ul>
+<li><code>sale_id: int, list</code><p>id акції, або список id</p></li>  
+<li><code>shops: int, list</code><p>id магазину, або список з id по яких буде робитися вибірка</p></li>     
+<li><code>date_from: datetime, str {%Y-%m-%d}</code><p>початкова дата вибірки</p></li>     
+<li><code>date_to: datetime, str {%Y-%m-%d}</code><p>кінцева дата вибірки</p></li>     
+<li><code>show: str, {"id", "name", "both", default="name"}</code><p> Тип назв колонок</p></li>     
 `by: str`   
 ```        
           {'turnover': оборот,
@@ -20,7 +16,7 @@ id магазину, або список з id по яких буде робит
 Поле, по якому хочемо отримати результат вибірки   
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>   
 Повертає об’єкт DataFrame в форматі
 <table>
 <tr><td></td><td>Sale1</td><td>Sale2</td><td>Sale3</td><td>...</td><td>SaleN</td></tr>
@@ -34,7 +30,7 @@ id магазину, або список з id по яких буде робит
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz.DW()
             dw.get_sales_dynamics(
