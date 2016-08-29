@@ -1,5 +1,5 @@
 <h3>name2id &#8211; Повертає ідентифікатор категорій або товарів.</h3>
-</p><b>Parameters:</b></p>
+<p><b>Parameters:</b></p>
 <p><li><code>name_list: list [&#60;int&#62;, &#60;int&#62;, &#60;int&#62;, ...],</code></li></p>
 
 <p>Список імен.</p>
