@@ -22,14 +22,14 @@
           default: "qty"   
 </code>
 <p>поле, по которому хотим получить результат выборки.</p></li>
-<li><code>show: str,</code>
+<li><code>show: str,</code>`
 ```
                     {"name": <product_name> для названий колонок,
                      "id": <product_id> для названий колонок,
                      "both": <product_id>_
                      <product_name> для названий колонок,
                      default: "id" }
-```
+````
 <p>тип имени колонок.</p></li>
 
 
