@@ -6,7 +6,8 @@
 <li><code>shops: int, list</code><p>id магазину, або список з id по яких буде робитися вибірка</p></li>     
 <li><code>date_from: datetime, str {%Y-%m-%d}</code><p>початкова дата вибірки</p></li>     
 <li><code>date_to: datetime, str {%Y-%m-%d}</code><p>кінцева дата вибірки</p></li>     
-<li><code>show: str, {"id", "name", "both", default="name"}</code><p> Тип назв колонок</p></li>     
+<li><code>show: str, {"id", "name", "both", default="name"}</code><p> Тип назв колонок</p></li>  
+</ul>   
 `by: str`   
 ```        
           {'turnover': оборот,
