@@ -1,11 +1,10 @@
-##DW.get_sales_plan - повертає інформацію по планах продаж
+<h3>DW.get_sales_plan - повертає інформацію по планах продаж.</h3>
 
-####<b>Parameters</b>   
-`date: datetime, str {"%Y-%m"}`
-`category: int`   
- id категорії, для якої хочемо отримати результат   
-`shops: int, list`   
-id магазину, або список з id по яких буде робитися вибірка   
+<p><b>Parameters</b></p>
+<ul>
+<li><code>date: datetime, str {"%Y-%m"}</code>
+<li><code>category: int,</code><p>id категорії, для якої хочемо отримати результат</p></li>
+<li><code>shops: int, list</code><p>id магазину, або список з id по яких буде робитися вибірка</p></li>
 `by: str`   
 ```
                {'qty': кількість продажів,
@@ -21,7 +20,7 @@ id магазину, або список з id по яких буде робит
 
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>
 Повертає об’єкт DataFrame в форматі
 
 для `on="shops"`   
@@ -50,7 +49,7 @@ id магазину, або список з id по яких буде робит
 
 </table>
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz.DW()
             dw.get_lost_sales(category = 68805,
