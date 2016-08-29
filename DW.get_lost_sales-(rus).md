@@ -1,19 +1,19 @@
-##DW.get_lost_sales - возвращает информацию по товарным дырам
+<h3>DW.get_lost_sales - возвращает информацию по товарным дырам</h3>
 
-####<b>Parameters</b>   
-`category: int`   
- id категории, для которой хотим получить результат
-`shops: int, list`   
-id магазина или список с id, по которым будет делаться выборка   
-`date_from: datetime, str {%Y-%m-%d}`   
-начальная дата выборки   
-`date_to: datetime, str {%Y-%m-%d}`   
-конечная дата выборки.
-
-
+<p><b>Parameters</b></p>   
+<li><code>category: int</code>
+<p>id категории, для которой хотим получить результат<p></li>
+<li><code>shops: int, list</code>
+<p>id магазина или список с id, по которым будет делаться выборка<p></li>   
+<li><code>date_from: datetime, str {%Y-%m-%d}</code>
+<p>начальная дата выборки<p></li>   
+<li><code>date_to: datetime, str {%Y-%m-%d}</code>
+<p>конечная дата выборки.<p></li>
 
 
-####<b>Returns</b>   
+
+
+<p><b>Returns</b></p>  
 Возвращает объект DataFrame в формате
 <table>
 <tr><td></td><td>Avg sales</td><td>Losing days</td><td>Losing turnover</td><td>Lost sales quantity</td><td>Product name</td></tr>
@@ -27,7 +27,7 @@ id магазина или список с id, по которым будет д
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz.DW()
             dw.get_lost_sales(category = 68805,
