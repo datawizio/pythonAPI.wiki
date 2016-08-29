@@ -1,8 +1,8 @@
-##DW.get_lost_sales - повертає інформацію по товарних дірах
+<h3>DW.get_lost_sales - повертає інформацію по товарних дірах.</h3>
 
-####<b>Parameters</b>   
-`category: int`   
- id категорії, для якої хочемо отримати результат   
+<p><b>Parameters</b></p>
+<ul>
+<li>`category: int`  <p> id категорії, для якої хочемо отримати результат   </p></li>
 `shops: int, list`   
 id магазина або список id, по яким буде робитися вибірка   
 `date_from: datetime, str {%Y-%m-%d}`   
