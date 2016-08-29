@@ -1,17 +1,12 @@
-##DW.get_loyalty_sales - повертає інформацію продажів по клієнтах програми лояльності
+<h3>DW.get_loyalty_sales - повертає інформацію продажів по клієнтах програми лояльності.</h3>
 
-####<b>Parameters</b>   
-`shops: int, list`   
-id магазину або список з id, по яких буде робитися вибірка   
-`date_from: datetime, str {%Y-%m-%d}`   
-початкова дата вибірки   
-`date_to: datetime, str {%Y-%m-%d}`   
-кінцева дата вибірки.
+<p><b>Parameters</b></p>   
+<ul>
+<li><code>shops: int, list</code><p>id магазину або список з id, по яких буде робитися вибірка</p></li>   
+<li><code>date_from: datetime, str {%Y-%m-%d}</code><p>початкова дата вибірки</p></li>    
+<li><code>date_to: datetime, str {%Y-%m-%d}</code><p>кінцева дата вибірки.</p></li> 
 
-
-
-
-####<b>Returns</b>   
+<p><b>Returns</b></p>
 Повертає об’єкт DataFrame в форматі
 <table>
 <tr><td>conversion</td><td>dt</td><td>male_percent</td><td>new_clients</td><td>profit</td><td>receipts_qty</td><td>turnover</td></tr>
@@ -20,7 +15,7 @@ id магазину або список з id, по яких буде робит
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>  
 ```
 dw = datawiz.DW()
             dw.get_loyalty_sales(
