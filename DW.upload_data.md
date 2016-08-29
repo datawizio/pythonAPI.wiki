@@ -4,16 +4,16 @@
 <li><code>path: str</code><p>Шлях, де розміщуються файли з даними користувача</p></li>
 
 Назви файлів з даними:   
-<li><code>shops.csv</code> - магазини   </li>
-<li><code>cashiers.csv</code><p> - касири   </p></li>
-<li><code>units.csv</code><p> - одиниці виміру   </p></li>
-<li><code>categories.csv</code><p> - категорії товарів   </p></li>
-<li><code>clients.csv</code><p> - клієнти програми лояльності   </p></li>
-<li><code>terminals.csv</code><p> - касові термінали   </p></li>
-<li><code>products.csv</code><p> - товари   </p></li>
-<li><code>receipts.csv</code><p> - чеки   </p></li>
-<li><code>prices.csv</code><p> - ціни на товари   </p></li>
-<li><code>inventory.csv</code><p> - залишки товарів   </p></li>
+<li><code>shops.csv</code> - магазини</li>
+<li><code>cashiers.csv</code> - касири</li>
+<li><code>units.csv</code> - одиниці виміру</li>
+<li><code>categories.csv</code> - категорії товарів</li>
+<li><code>clients.csv</code> - клієнти програми лояльності</li>
+<li><code>terminals.csv</code> - касові термінали</li>
+<li><code>products.csv</code> - товари</li>
+<li><code>receipts.csv</code> - чеки</li>
+<li><code>prices.csv</code> - ціни на товари</li>
+<li><code>inventory.csv</code> - залишки товарів</li>
 
 <p><b>Returns</b></p>
 Завантажує дані  на сервіс
