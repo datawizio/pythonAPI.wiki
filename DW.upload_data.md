@@ -4,6 +4,7 @@
 <li><code>path: str</code><p>Шлях, де розміщуються файли з даними користувача</p></li>
 
 Назви файлів з даними:   
+<ul>
 <li><code>shops.csv</code> - магазини</li>
 <li><code>cashiers.csv</code> - касири</li>
 <li><code>units.csv</code> - одиниці виміру</li>
@@ -14,6 +15,7 @@
 <li><code>receipts.csv</code> - чеки</li>
 <li><code>prices.csv</code> - ціни на товари</li>
 <li><code>inventory.csv</code> - залишки товарів</li>
+</ul>
 
 <p><b>Returns</b></p>
 Завантажує дані  на сервіс
