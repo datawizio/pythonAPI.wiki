@@ -1,4 +1,4 @@
-####Up_DW.upload_receipts - відправляє на сервер дані по чеках.
+<h3>Up_DW.upload_receipts - відправляє на сервер дані по чеках.</h3>
 
 _Відправляє на сервер інформацію по чеках._
 
@@ -28,9 +28,9 @@ _Відправляє на сервер інформацію по чеках._
 ```
 <p>або шлях до файлу *.csv.</p>
 
-####Parameters:
+<p><b>Parameters:</b></p>
 
-- `columns: list,`   
+<li><code>columns: list,</code>   
 ``` 
 default: [
                         'shop_id',
@@ -44,10 +44,10 @@ default: [
                         'qty',
                         'total_price']
 ```
-Упорядкований список колонок таблиці в файлі *.csv.
+<p>Упорядкований список колонок таблиці в файлі *.csv.</p></li>
 
-- `splitter: str, default: ";"`   
-Розділювач даних в файлі *.csv.
+<li><code>splitter: str, default: ";"</code>
+<p>Розділювач даних в файлі *.csv.</p></li>
 
-- `skip_chunks: int, default: 0`   
-Кількість блоків даних, які необхідно пропустити.
+<li><code>skip_chunks: int, default: 0</code>
+<p>Кількість блоків даних, які необхідно пропустити.</p></li>
