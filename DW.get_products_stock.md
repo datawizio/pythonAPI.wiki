@@ -2,7 +2,7 @@
 
 <p><b>Parameters</b></p>
 <ul>
-<p><li><code>categories: int, list</code><p>    id категорії або список з id, по яких буде робитися вибірка   </li></p>
+<li><code>categories: int, list</code><p>id категорії або список з id, по яких буде робитися вибірка</li></p>
 <p><li>     `products: int, list`   id товару або список з id, по яких буде робитися вибірка   </li></p>
 <p><li>     `shops: int, list`   id магазину або список з id, по яких буде робитися вибірка   </li></p>
 <p><li>`date_from: datetime, str {%Y-%m-%d}`   початкова дата вибірки   </li></p>
