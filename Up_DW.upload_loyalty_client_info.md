@@ -18,7 +18,7 @@ _Відправляє на сервер інформацію про клієнт
 або шлях до файлу *.csv
 
 <p><b>Parameters:</b></p>
-<ul>
+
 <li><code>columns: list,</code>   
 ```
  default: 
@@ -39,7 +39,7 @@ _Відправляє на сервер інформацію про клієнт
 <li><code>splitter: str, default: ";"</code><p>Розділювач даних в файлі *.csv.</p></li>
 
 <li><code>skip_chunks: int, default: 0</code><p>Кількість блоків даних, які необхідно пропустити.</p></li>
-</ul>
+
 
 <p><b>Examples:</b></p>
 ```
