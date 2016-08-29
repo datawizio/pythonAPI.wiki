@@ -1,12 +1,12 @@
-### DW.get_loyalty_customer - повертає дані по клієнтах програми лояльності.
+<h3>DW.get_loyalty_customer - повертає дані по клієнтах програми лояльності.</h3>
 
 _Повертає дані по клієнтах програми лояльності._
 
-####Parameters:
-`date_from: datetime.date, str {%Y-%m-%d}` 
-<p>Початкова дата вибірки.</p>
-`date_to: datetime.date, str {%Y-%m-%d}` 
-<p>Кінцева дата вибірки.</p>
+<p><b>Parameters:</b></p>
+<ul>
+<li><code>date_from: datetime.date, str {%Y-%m-%d}</code><p>Початкова дата вибірки.</p></li>
+<li><code>date_to: datetime.date, str {%Y-%m-%d}</code><p>Кінцева дата вибірки.</p></li>
+</ul>
 <p>Якщо проміжок <code>[date_from, date_to]</code> не заданий, вибірка буде за весь час існування магазину.
 Якщо ж заданий тільки один з параметрів, то замість іншого буде використанно перший
 або останій день відповідно існування магазину.</p>
@@ -21,7 +21,7 @@ _Повертає дані по клієнтах програми лояльно
 `type: str, {"loyalty_id", "cardno", "name"}, default: loyalty_id`   
 <p>Тип ідентифікатора клієнта (id, номер карти, або ім’я)</p>
 
-####Returns:
+<p><b>Returns:</b></p>
 Повертає об’єкт DataFrame з результатами вибірки.
 <table>
 <tr><td>loyalty_id</td><td>last_visit</td><td>spend</td><td>number_visits</td><td>shop_name1</td><td>...</td><td>shop_nameN</td></tr>
