@@ -57,7 +57,7 @@
         <td>by</td>
     </tr>
 </table>
-    <p><b>Examples:</b>
+    <p><b>Examples:</b></p>
 <pre><code>dw = datawiz.DW()
 dw.get_categories_sale(categories = [50599, 50600, "sum"],
 						by='turnover',
