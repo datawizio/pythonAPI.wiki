@@ -1,27 +1,27 @@
-##DW.get_products_stock - возвращает информацию по остаткам товаров
+<h3>W.get_products_stock - возвращает информацию по остаткам товаров</h3>
 
-####<b>Parameters</b>   
-`categories: int, list`   
-id категории или список с id, по которым будет делаться выборка   
-`products: int, list`   
-id товара или список с id, по которым будет делаться выборка   
-`shops: int, list`   
-id магазина или список с id, по которым будет делаться выборка   
-`date_from: datetime, str {%Y-%m-%d}`   
-начальная дата выборки   
-`date_to: datetime, str {%Y-%m-%d}`   
-конечная дата выборки.  
+<p><b>Parameters</b></p>  
+<li><code>categories: int, list</code> 
+<p>id категории или список с id, по которым будет делаться выборка</p></li>   
+<li><code>products: int, list</code> 
+<p>id товара или список с id, по которым будет делаться выборка</p></li>   
+<li><code>shops: int, list</code> 
+<p>id магазина или список с id, по которым будет делаться выборка</p></li>   
+<li><code>date_from: datetime, str {%Y-%m-%d}</code> 
+<p>начальная дата выборки</p></li>   
+<li><code>date_to: datetime, str {%Y-%m-%d}</code> 
+<p>конечная дата выборки.</p></li>  
 
 Если заданный только `date_to`, выборка будет проводиться только `date_to`.
 Если заданный только `date_from`, выборка буде проводиться начиная с `date_from`   
-`by: str,`
+<li><code>by: str,</code>
 ```
         {'qty': Количество товаров на остатке,
          'stock_value': себестоимость товаров на остатке},
           default: "qty"   
 ```
-поле, по которому хотим получить результат выборки.
-`show: str,`
+<p>поле, по которому хотим получить результат выборки.</p></li>
+<li><code>show: str,</code>
 ```
                     {"name": <product_name> для названий колонок,
                      "id": <product_id> для названий колонок,
@@ -29,12 +29,12 @@ id магазина или список с id, по которым будет д
                      <product_name> для названий колонок,
                      default: "id" }
 ```
-тип имени колонок.
+<p>тип имени колонок.</p></li>
 
 
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>   
 Возвращает объект DataFrame в формате
 <table>
 <tr><td></td><td>product1</td><td>product2</td><td>...productN</td></tr>
@@ -48,7 +48,7 @@ id магазина или список с id, по которым будет д
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz.DW()
             dw.get_products_stock(categories = [68805, 69607], by='stock_value',
