@@ -1,4 +1,4 @@
-####Up_DW.upload_products - відправляє на сервер дані товарів.
+<h3>Up_DW.upload_products - відправляє на сервер дані товарів.</h3>
 
 _Відправляє на сервер інформацію про товари._
 
@@ -19,8 +19,8 @@ _Відправляє на сервер інформацію про товари
 ```
 або шлях до файлу *.csv
 
-####Parameters:
-- `columns: list`   
+<p><b>Parameters:</b></p>
+<li><code>columns: list</code>
 
 ```
 default: [
@@ -37,15 +37,15 @@ default: [
                         'photo'
                         ]
 ```   
-Упорядкований список колонок таблиці в файлі *.csv.
+<p>Упорядкований список колонок таблиці в файлі *.csv.</p></li>
 
-- `splitter: str, default: ";"`   
-Розділювач даних в файлі *.csv.
+<li><code>splitter: str, default: ";"</code>
+<p>Розділювач даних в файлі *.csv.</p></li>
 
-- `skip_chunks: int, default: 0`   
-Кількість блоків даних, які необхідно пропустити.
+<li><code>skip_chunks: int, default: 0</code>
+<p>Кількість блоків даних, які необхідно пропустити.</p></li>
 
-####Examples:
+<p><b>Examples:</b></p>
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_products('/home/user/products.csv', skip_chunks=2)
