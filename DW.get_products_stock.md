@@ -1,6 +1,7 @@
-##DW.get_products_stock - повертає інформацію по залишках товарів.
+<h3>DW.get_products_stock - повертає інформацію по залишках товарів.</h3>
 
-####<b>Parameters</b>   
+<p><b>Parameters</b></p>
+<ul>
 `categories: int, list`   
  id категорії або список з id, по яких буде робитися вибірка   
     `products: int, list`   
