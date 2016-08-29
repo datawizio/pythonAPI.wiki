@@ -3,7 +3,8 @@
 <p><b>Parameters</b></p>   
 <ul>
 <li><code>sale_id: int</code><p>id акції</p></li>
-<li><code>shops: int, list</code><p>id магазину, або список з id, по яких буде робитися вибірка</p></li>   
+<li><code>shops: int, list</code><p>id магазину, або список з id, по яких буде робитися вибірка</p></li> 
+</ul>
 
 
 
