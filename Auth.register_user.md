@@ -5,7 +5,7 @@
 <li><code>name: str</code><p>Ім’я користувача</p></li>   
 <li><code>email: str</code><p>Електронна адреса</p></li>    
 <li><code>password: str</code><p>Пароль користувача</p></li>   
-
+</ul>
 <p><b>Returns</b></p>   
 Повертає словник в форматі JSON   
 ```
