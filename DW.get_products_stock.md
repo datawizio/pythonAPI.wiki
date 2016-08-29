@@ -3,10 +3,10 @@
 <p><b>Parameters</b></p>
 <ul>
 <li><code>categories: int, list</code><p>id категорії або список з id, по яких буде робитися вибірка</li></p>
-<p><li>     `products: int, list`   id товару або список з id, по яких буде робитися вибірка   </li></p>
-<p><li>     `shops: int, list`   id магазину або список з id, по яких буде робитися вибірка   </li></p>
-<p><li>`date_from: datetime, str {%Y-%m-%d}`   початкова дата вибірки   </li></p>
-<p><li>`date_to: datetime, str {%Y-%m-%d}`   кінцева дата вибірки.   </li></p>
+<li><code>products: int, list</code><p>id товару або список з id, по яких буде робитися вибірка</li></p>
+<li><code>shops: int, list</code><p>id магазину або список з id, по яких буде робитися вибірка</li></p>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code><p>початкова дата вибірки</li></p>
+<li><code>date_to: datetime, str {%Y-%m-%d}</code><p>кінцева дата вибірки.</li></p>
 
 <p>Якщо заданий тільки `date_to`, вибірка буде проводитись тільки для `date_to`.</p>
 <p>Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`</p>
