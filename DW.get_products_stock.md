@@ -2,19 +2,14 @@
 
 <p><b>Parameters</b></p>
 <ul>
-`categories: int, list`   
- id категорії або список з id, по яких буде робитися вибірка   
-    `products: int, list`   
-id товару або список з id, по яких буде робитися вибірка   
-    `shops: int, list`   
-id магазину або список з id, по яких буде робитися вибірка   
-`date_from: datetime, str {%Y-%m-%d}`   
-початкова дата вибірки   
-`date_to: datetime, str {%Y-%m-%d}`   
-кінцева дата вибірки.   
+<p><li> `categories: int, list`    id категорії або список з id, по яких буде робитися вибірка   </li></p>
+<p><li>     `products: int, list`   id товару або список з id, по яких буде робитися вибірка   </li></p>
+<p><li>     `shops: int, list`   id магазину або список з id, по яких буде робитися вибірка   </li></p>
+<p><li>`date_from: datetime, str {%Y-%m-%d}`   початкова дата вибірки   </li></p>
+<p><li>`date_to: datetime, str {%Y-%m-%d}`   кінцева дата вибірки.   </li></p>
 
-Якщо заданий тільки `date_to`, вибірка буде проводитись тільки для `date_to`.
-Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`
+<p>Якщо заданий тільки `date_to`, вибірка буде проводитись тільки для `date_to`.</p>
+<p>Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`</p>
 `by: str,`
 ```
         {'qty': Кількість товарів на залишку,
@@ -35,7 +30,7 @@ id магазину або список з id, по яких буде робит
 
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>
 Повертає об’єкт DataFrame в форматі:
 <table>
 <tr><td></td><td>product1</td><td>product2</td><td>...productN</td></tr>
@@ -49,7 +44,7 @@ id магазину або список з id, по яких буде робит
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>
 ```
 dw = datawiz.DW()
             dw.get_products_stock(categories = [68805, 69607], by='stock_value',
