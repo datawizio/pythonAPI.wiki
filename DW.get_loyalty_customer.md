@@ -10,17 +10,13 @@ _Повертає дані по клієнтах програми лояльно
 <p>Якщо проміжок <code>[date_from, date_to]</code> не заданий, вибірка буде за весь час існування магазину.
 Якщо ж заданий тільки один з параметрів, то замість іншого буде використанно перший
 або останій день відповідно існування магазину.</p>
-`shops: int, list`
-<p>Id магазину або список id.</p>
-`name: str, list`
-<p>Ім’я клієнта або список імен.</p>
-`loyalty_id: int, list`
-<p>Іd клієнта або список id.</p>
-`cardno: str, list`
-<p>Номер карти клієнта або список номерів.</p>   
-`type: str, {"loyalty_id", "cardno", "name"}, default: loyalty_id`   
-<p>Тип ідентифікатора клієнта (id, номер карти, або ім’я)</p>
-
+<ul>
+<li><code>shops: int, list<</code><p>Id магазину або список id.</p></li>
+<li><code>name: str, list</code><p>Ім’я клієнта або список імен.</p></li>
+<li><code>loyalty_id: int, list</code><p>Іd клієнта або список id.</p></li>
+<li><code>cardno: str, list</code><p>Номер карти клієнта або список номерів.</p></li>  
+<li><code>type: str, {"loyalty_id", "cardno", "name"}, default: loyalty_id</code><p>Тип ідентифікатора клієнта (id, номер карти, або ім’я)</p></li>
+</ul>
 <p><b>Returns:</b></p>
 Повертає об’єкт DataFrame з результатами вибірки.
 <table>
