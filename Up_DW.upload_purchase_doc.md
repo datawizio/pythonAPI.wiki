@@ -1,4 +1,4 @@
-####Up_DW.upload_purchase_doc - завантажує на сервер документи на замовлення товарів.
+<h3>Up_DW.upload_purchase_doc - завантажує на сервер документи на замовлення товарів.</h3>
 
 _Завантажує на сервер документи на замовлення товарів._
 
@@ -24,18 +24,18 @@ _Завантажує на сервер документи на замовлен
 ```
 Aбо шлях до файлу *.csv.
 
-####Parameters:
-- `columns: list,
+<p><b>Parameters:</b></p>
+<li><code>columns: list,</code>
                 default: ['document_id', 'shop_id',
                           'supplier_id', 'product_id',
                           'qty', 'document_date',
                           'responsible','order_date', 'price', 'price_total', 'document_number']`   
-Упорядкований список колонок таблиці в файлі <filename>.csv.
+<p>Упорядкований список колонок таблиці в файлі <filename>.csv.</p></li>
 
-- `splitter: str, default: ";"`   
- Розділювач даних в <filename>.csv
+<li><code>splitter: str, default: ";"</code>
+ <p>Розділювач даних в <filename>.csv</p></li>
 
-####Examples:
+<p><b>Examples:</b></p>
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_purchase_doc('/home/user/purchase_doc.csv')
