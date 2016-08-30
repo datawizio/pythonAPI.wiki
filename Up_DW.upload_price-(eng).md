@@ -16,8 +16,9 @@ Gets a list of objects of the price
         ]
 ```
 or a path to the file *.csv.
-<ul>
+
 <p><b>Parameters:</b></p>
+<ul>
 <li><code>columns: list, default: ['product_id', 'date', 'shop_id', 'original_price', 'price']</code>   
 <p>Sorted list of columns in the file *.csv.</p></li>
 
