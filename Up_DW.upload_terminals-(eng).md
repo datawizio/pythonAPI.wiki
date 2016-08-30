@@ -16,7 +16,7 @@ Gets a list of objects of the terminal
 ```
 or a path to the file *.csv.
 
-<p><b>Parameters:</b></p.
+<p><b>Parameters:</b></p>
 <li><code>columns: list, default: ['terminal_id', 'shop_id', 'name']</code>
 <p>Sorted list of columns in the table in the file *.csv.</p></li>
 
