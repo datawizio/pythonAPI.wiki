@@ -1,14 +1,14 @@
-##DW.get_sale_info - возвращает информацию для отдельной акции
-####<b>Parameters</b>   
-`sale_id: int`   
- id акции   
-`shops: int, list`   
-id магазина или список с id, по которым будет делаться выборка  
+<h3>DW.get_sale_info - возвращает информацию для отдельной акции</h3>
+<p><b>Parameters</b></p>
+<li><code>sale_id: int</code>
+<p>id акции</p></li>
+<li><code>shops: int, list</code>
+<p>id магазина или список с id, по которым будет делаться выборка </p></li> 
 
 
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>   
 Возвращает объект DataFrame в формате
 <table>
 <tr><td></td><td>Product Name</td><td>Product price</td><td>Product price difference</td><td>...</td><td>turnover</td><td>turnover_diff</td><td>turnover_percent_diff</td></tr>
@@ -21,7 +21,7 @@ id магазина или список с id, по которым будет д
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>
 ```
 dw = datawiz.DW()
 dw.get_sale_info(40)
