@@ -1,14 +1,14 @@
-##Auth.generate_secret - создает подпись пользвателя для доступа до API 
-####<b>Parameters</b>   
-`email: str`   
- Електоронный адрес/имя пользователя для входа в учетную запись   
-`password: str`   
-Пароль для входа в учетную запись
+<h3>Auth.generate_secret - создает подпись пользвателя для доступа до API </h3>
+<p><b>Parameters</b></p>
+<li><code>email: str</code>
+<p> Електоронный адрес/имя пользователя для входа в учетную запись </p></li>  
+<li><code>password: str</code>
+<p>Пароль для входа в учетную запись</p></li>
 
 
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p> 
 Возвращает обьект    
 ```
 {
@@ -26,7 +26,7 @@
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz_auth.Auth()
 dw.generate_secret('example@mail.com', '12345')
