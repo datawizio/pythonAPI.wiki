@@ -26,6 +26,7 @@ Splitter of data in the file *.csv.</p></li>
 
 <li><code>skip_chunks: int, default: 0</code>
 Number of data blocks that have to be omitted.</p></li>
+<p></p>
 
 <p><b>Examples:</b></p>
 ```
