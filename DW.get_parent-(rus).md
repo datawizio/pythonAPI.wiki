@@ -1,14 +1,14 @@
-### **DW.get_parent** - возвращает родительские категории определенного уровня.
+<h3>**DW.get_parent** - возвращает родительские категории определенного уровня.</h3>
 
-**Parameters:**
-* `categories: int, list`
-<p>id категории или список категорий.</p>
+<p><b>Parameters:</b></p>
+<li><code>categories: int, list</code>
+<p>id категории или список категорий.</p></li>
 
-* `level: int,default:1`
-<p>уровень родительской категории.</p>
+<li><code>level: int,default:1</code>
+<p>уровень родительской категории.</p></li>
 
 
-**Returns:**
+<p><b>Returns:</b></p>
 
 Возвращает словарь, где ключами являются id категории, а значениями - id родительской категории.
 `{
@@ -17,7 +17,7 @@
 }`
 
 
-**Examples:**
+<p><b>Examples:</b></p>
 ```
 dw = datawiz.DW() 
 dw.get_parent([34555, 34556], level=2)
