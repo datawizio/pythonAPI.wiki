@@ -1,25 +1,25 @@
-### DW.get_loyalty_customer - returns data about clients of loyalty program.
+<h3>DW.get_loyalty_customer - returns data about clients of loyalty program.</h3>
 
 _Returns data about clients of loyalty program._
 
-####Parameters:
-`date_from: datetime.date, str {%Y-%m-%d}` 
-<p>Starting date of selection.</p>
-`date_to: datetime.date, str {%Y-%m-%d}` 
-<p>Ending date of selection.</p>
+<b><p>Parameters:</b></p>
+<li><code>date_from: datetime.date, str {%Y-%m-%d}</code>
+<p>Starting date of selection.</p></li>
+<li><code>date_to: datetime.date, str {%Y-%m-%d}</code>
+<p>Ending date of selection.</p></li>
 <p>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for selection. If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p>
-`shops: int, list`
-<p>Id of the shop or a list of ids.</p>
-`name: str, list`
-<p>Name of the client or a list of names.</p>
-`loyalty_id: int, list`
-<p>Іd of the client or a list of ids.</p>
-`cardno: str, list`
-<p>Number of the client's card or a list of numbers.</p>   
-`type: str, {"loyalty_id", "cardno", "name"}, default: loyalty_id`   
-<p>Type of identifier of a client (id, card number or name)</p>
+<li><code>shops: int, list</code>
+<p>Id of the shop or a list of ids.</p></li>
+<li><code>name: str, list</code>
+<p>Name of the client or a list of names.</p></li>
+<li><code>loyalty_id: int, list</code>
+<p>Іd of the client or a list of ids.</p></li>
+<li><code>cardno: str, list</code>
+<p>Number of the client's card or a list of numbers.</p></li>   
+<li><code>type: str, {"loyalty_id", "cardno", "name"}, default: loyalty_id</code>
+<p>Type of identifier of a client (id, card number or name)</p></li>
 
-####Returns:
+<p><b>Returns:</b></p>
 Returns object 'DataFrame' with selection results.
 <table>
 <tr><td>loyalty_id</td><td>last_visit</td><td>spend</td><td>number_visits</td><td>shop_name1</td><td>...</td><td>shop_nameN</td></tr>
