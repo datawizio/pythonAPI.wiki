@@ -1,19 +1,17 @@
-##DW.get_sales - returns information about product sales 
+<h3>DW.get_sales - returns information about product sales</h3>
 
-####<b>Parameters</b>   
-`sale_id: int, list`   
- id of sales or a list of ids   
-`shops: int, list`   
-id of the shop or a list of ids that will be used for selection    
-`date_from: datetime, str {%Y-%m-%d}`   
-starting date of selection    
-`date_to: datetime, str {%Y-%m-%d}`   
-ending date of selection
-
-
+<p><b>Parameters</b></p>   
+<li><code>sale_id: int, list</code>
+<p>id of sales or a list of ids</p></li>
+<li><code>shops: int, list</code>
+<p>id of the shop or a list of ids that will be used for selection</p></li>   
+<li><code>date_from: datetime, str {%Y-%m-%d}</code>
+<p>starting date of selection</p></li>
+<li><code>date_to: datetime, str {%Y-%m-%d}</code>
+<p>ending date of selection</p></li>
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>
 Returns object 'DataFrame' in the format
 <table>
 <tr><td>date_from</td><td>date_to</td><td>profit</td><td>qty</td><td>receipts_qty</td><td>sale_id</td><td>turnover</td></tr>
@@ -26,7 +24,7 @@ Returns object 'DataFrame' in the format
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz.DW()
             dw.get_sales(
