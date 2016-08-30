@@ -1,26 +1,26 @@
-##DW.upload_data - starts the process of uploading of a client's data to the server 
+<h3.DW.upload_data - starts the process of uploading of a client's data to the server </h3>
 
-####<b>Parameters</b>   
-`path: str`   
-Path where an archive with a client's data is located    
+<p><b>Parameters</b></p>
+<li><code>path: str</code>
+<p>Path where an archive with a client's data is located</p></li>
 
 Names of data files:   
-`shops.csv` - shops  
-`cashiers.csv` - cashiers  
-`units.csv` - units of measurement    
-`categories.csv` - categories of products    
-`clients.csv` - clients of loyalty program     
-`terminals.csv` - terminals   
-`products.csv` - products  
-`receipts.csv` - receipts  
-`prices.csv` - prices for products   
-`inventory.csv` - inventory  
+<li><code>shops.csv</code> - shops  </li>
+<li><code>cashiers.csv</code> - cashiers  </li>
+<li><code>units.csv</code> - units of measurement  </li>  
+<li><code>categories.csv</code> - categories of products    </li>
+<li><code>clients.csv</code> - clients of loyalty program    </li> 
+<li><code>terminals.csv</code> - terminals   </li>
+<li><code>products.csv</code> - products  </li>
+<li><code>receipts.csv</code> - receipts  </li>
+<li><code>prices.csv</code> - prices for products   </li>
+<li><code>inventory.csv</code> - inventory  </li>
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>
 Uploads data to the service 
 
 
-####Examples
+<p><b>Examples</b></p>
 ```
 dw = datawiz.DW()
 dw.upload_data(path='/home/user/data/')
