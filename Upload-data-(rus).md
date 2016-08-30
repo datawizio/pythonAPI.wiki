@@ -1,5 +1,5 @@
 ## Uploading Dump
-<p>[Up_DW.upload_data](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.upload_data)
+<p>[Up_DW.upload_data](https://github.com/datawizio/pythonAPI/wiki/DW.upload_data-(rus))
 Загружает на сервис данные пользователя.
 ## Upload
 <p>[Up_DW.upload_cashiers](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_cashiers-(rus)) 
