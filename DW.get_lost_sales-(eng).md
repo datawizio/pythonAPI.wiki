@@ -1,19 +1,19 @@
-##DW.get_lost_sales - returns information about lost sales 
+<h3>DW.get_lost_sales - returns information about lost sales </h3>
 
-####<b>Parameters</b>   
-`category: int`   
- id of the category that will be used for getting results,   
-`shops: int, list`   
-id of the shop or a list of ids that will be used for selection   
-`date_from: datetime, str {%Y-%m-%d}`   
-starting date of selection     
-`date_to: datetime, str {%Y-%m-%d}`   
-ending date of selection.
-
-
+<p><b>Parameters</b></p>
+<li><code>category: int</code>
+<p>id of the category that will be used for getting results,   </p></li>
+<li><code>shops: int, list</code>
+<p>id of the shop or a list of ids that will be used for selection   </p></li>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code>
+<p>starting date of selection</p></li>
+<li><code>date_to: datetime, str {%Y-%m-%d}</code>
+<p>ending date of selection.</p></li>
 
 
-####<b>Returns</b>   
+
+
+<p><b>Returns</b></p>
 Returns object 'DataFrame' in the format
 <table>
 <tr><td></td><td>Avg sales</td><td>Losing days</td><td>Losing turnover</td><td>Lost sales quantity</td><td>Product name</td></tr>
@@ -27,7 +27,7 @@ Returns object 'DataFrame' in the format
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz.DW()
             dw.get_lost_sales(category = 68805,
