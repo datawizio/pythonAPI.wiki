@@ -1,4 +1,4 @@
-####Up_DW.upload_price - отправляет на сервер данные по ценам товаров.
+<h3>Up_DW.upload_price - отправляет на сервер данные по ценам товаров.</h3>
 
 _Отправляет на сервер информацию про цены товаров._
 
@@ -17,17 +17,17 @@ _Отправляет на сервер информацию про цены т�
 ```
 или путь к файлу *.csv.
 
-####Parameters:
-- `columns: list, default: ['product_id', 'date', 'shop_id', 'original_price', 'price']`   
-Упорядоченный список колонок таблицы в файле *.csv.
+<p><b>Parameters:</b></p>
+<li><code>columns: list, default: ['product_id', 'date', 'shop_id', 'original_price', 'price']</code>   
+<p>Упорядоченный список колонок таблицы в файле *.csv.</p></li>
 
-- `splitter: str, default: ";"`   
-Разделитель данных в файле *.csv.
+<li><code>splitter: str, default: ";"</code> 
+<p>Разделитель данных в файле *.csv.</p></li>
 
-- `skip_chunks: int, default: 0`   
-Количество блоков данных, которые необходимо пропустить.
+<li><code>skip_chunks: int, default: 0</code> 
+<p>Количество блоков данных, которые необходимо пропустить.</p></li>
 
-####Examples:
+<p><b>Examples:</b></p>
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_price('/home/user/price.csv', skip_chunks=2)
