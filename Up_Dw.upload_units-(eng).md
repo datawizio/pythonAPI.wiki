@@ -1,4 +1,4 @@
-####Up_DW.upload_units - uploads data about units of measurement to the server.
+<h3>Up_DW.upload_units - uploads data about units of measurement to the server.</h3.
 
 _Uploads information about units of measurement to the server._
 
@@ -15,17 +15,17 @@ Gets a list of objects of the units of measurement
 ```
 or a path to the file *.csv.
 
-####Parameters:
-- `columns: list, default: ['unit_id', 'name']`   
-Sorted list of columns in the table in the file *.csv.
+<p><b>Parameters:</b></p>
+<li><code>columns: list, default: ['unit_id', 'name']</code>
+<p>Sorted list of columns in the table in the file *.csv.</p></li>
 
-- `splitter: str, default: ";"`   
-Splitter of data in the file *.csv.
+<li><code>splitter: str, default: ";"</code>
+<p>Splitter of data in the file *.csv.</p></li>
 
-- `skip_chunks: int, default: 0`   
-Number of data blocks that have to be omitted.
+<li><code>skip_chunks: int, default: 0</code>
+<p>Number of data blocks that have to be omitted.</p></li>
 
-####Examples:
+<p><b>Examples:</b></p>
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_units('/home/user/units.csv', skip_chunks=2)
