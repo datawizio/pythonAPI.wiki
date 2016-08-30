@@ -1,11 +1,11 @@
-##DW.get_sales_plan - returns information about sales plans 
+<h3>DW.get_sales_plan - returns information about sales plans </h3>
 
-####<b>Parameters</b>   
-`date: datetime, str {"%Y-%m"}`   
-`category: int`   
- id of the category used for receiving results   
-`shops: int, list`    
-id of the shop or a list of ids that will be used for selection   
+<p><b>Parameters</b></p>
+<li><code>date: datetime, str {"%Y-%m"}</code></li>
+<li><code>category: int</code> 
+<p>id of the category used for receiving results</p></li>
+<li><code>shops: int, list</code>
+<p>id of the shop or a list of ids that will be used for selection</p></li>
 `by: str`    
 ```
                {'qty': quantity of sales,
@@ -21,7 +21,7 @@ the parameter determines the character of results grouping (by categories or by 
 
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>   
 Returns object 'DataFrame' in the format
 
 for `on="shops"`   
@@ -50,7 +50,7 @@ for `on="category"`
 
 </table>
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz.DW()
             dw.get_lost_sales(category = 68805,
