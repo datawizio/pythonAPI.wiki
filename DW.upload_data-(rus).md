@@ -1,35 +1,35 @@
-##DW.upload_data - запускает процесс загрузки на сервис данных пользователя
+<h3>DW.upload_data - запускает процесс загрузки на сервис данных пользователя</h3>
 
-####<b>Parameters</b>   
-`path: str`   
-Путь, где размещаются файлы с данными пользователя
+<p><b>Parameters</b></p>
+<li><code>path: str</code>
+<p>Путь, где размещаются файлы с данными пользователя</p></li>
 
 Названия файлов с данными:  
-`shops.csv` - магазины   
+<li><code>shops.csv</code> - магазины </li>  
 
-`cashiers.csv` - кассиры   
+<li><code>cashiers.csv</code> - кассиры </li>  
 
-`units.csv` - единицы измерения
+<li><code>units.csv</code> - единицы измерения</li>
 
-`categories.csv` - категории товаров 
+<li><code>categories.csv</code> - категории товаров</li> 
 
-`clients.csv` - клиенты программы лояльности 
+<li><code>clients.csv</code> - клиенты программы лояльности </li>
 
-`terminals.csv` - кассовые терминалы   
+<li><code>terminals.csv</code> - кассовые терминалы </li>  
 
-`products.csv` - товары   
+<li><code>products.csv</code> - товары </li>  
 
-`receipts.csv` - чеки   
+<li><code>receipts.csv</code> - чеки </li>  
 
-`prices.csv` - цены на товары   
+<li><code>prices.csv</code> - цены на товары </li>  
 
-`inventory.csv` - остатки товаров
+<li><code>inventory.csv</code> - остатки товаров</li>
 
-####<b>Returns</b>   
+<p><b>Returns</b> </p> 
 Загружает данные на сервис
 
 
-####Examples
+<p><b>Examples</b></p>
 ```
 dw = datawiz.DW()
 dw.upload_data(path='/home/user/data/')
