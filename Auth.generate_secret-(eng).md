@@ -1,13 +1,12 @@
-##Auth.generate_secret - generate user`s secret signature to access to API 
-####<b>Parameters</b>   
-`email: str`   
- email/name of user
-`password: str`   
-password of user
+<h3>Auth.generate_secret - generate user`s secret signature to access to API </h3>
+<p><b>Parameters</b></p>
+<li><code>email: str</code>
+<p>email/name of user</p></li>
+<li><code>password: str</code>
+<p>password of user</p></li>
 
 
-
-####<b>Returns</b>   
+<p><b>Returns</b></p>  
 Returns object, in format    
 ```
 {
@@ -25,7 +24,7 @@ Returns object, in format
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>  
 ```
 dw = datawiz_auth.Auth()
 dw.generate_secret('example@mail.com', '12345')
