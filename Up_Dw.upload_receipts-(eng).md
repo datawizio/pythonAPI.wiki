@@ -1,4 +1,4 @@
-####Up_DW.upload_receipts - uploads data about receipts to the server.
+<h3>Up_DW.upload_receipts - uploads data about receipts to the server.</h3>
 
 _Uploads information about receipts to the server._
 
@@ -28,9 +28,9 @@ _Uploads information about receipts to the server._
 ```
 <p>or a path to the file *.csv.</p>
 
-####Parameters:
+<p><b>Parameters:</b></p>
 
-- `columns: list,`   
+<li><code>columns: list,</code></li>
 ``` 
 default: [
                         'shop_id',
@@ -46,8 +46,8 @@ default: [
 ```
 Sorted list of columns in the table in the file *.csv.
 
-- `splitter: str, default: ";"`   
-Splitter of data in the file *.csv.
+<li><code>`splitter: str, default: ";"</code>
+<p>Splitter of data in the file *.csv.</p></li>
 
-- `skip_chunks: int, default: 0`   
-Number of data blocks that have to be omitted.
+<li><code>skip_chunks: int, default: 0</code>
+<p>Number of data blocks that have to be omitted.</p></li>
