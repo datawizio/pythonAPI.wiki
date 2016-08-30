@@ -1,19 +1,19 @@
-##DW.get_sales - возвращает информацию по товарным акциям
+<h3>DW.get_sales - возвращает информацию по товарным акциям</h3>
 
-####<b>Parameters</b>   
-`sale_id: int, list`   
- id акции или список id   
-`shops: int, list`   
-id магазина или список с id, по которым будет делаться выборка 
-`date_from: datetime, str {%Y-%m-%d}`   
-начальная дата виборки   
-`date_to: datetime, str {%Y-%m-%d}`   
-конечная дата виборки
-
-
+<p><b>Parameters</b></p>
+<li><code>sale_id: int, list</code>
+<p>id акции или список id</p></li>
+<li><code>shops: int, list</code>
+<p>id магазина или список с id, по которым будет делаться выборка</p></li>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code>
+<p>начальная дата виборки</p></li>   
+<li><code>date_to: datetime, str {%Y-%m-%d}</code>
+<p>конечная дата виборки</p></li>
 
 
-####<b>Returns</b>   
+
+
+<p><b>Returns</b></p>
 Возвращает объект DataFrame в формат
 <table>
 <tr><td>date_from</td><td>date_to</td><td>profit</td><td>qty</td><td>receipts_qty</td><td>sale_id</td><td>turnover</td></tr>
@@ -26,7 +26,7 @@ id магазина или список с id, по которым будет д
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>
 ```
 dw = datawiz.DW()
             dw.get_sales(
