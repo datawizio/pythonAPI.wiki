@@ -16,7 +16,7 @@ Gets a list of objects of the price
         ]
 ```
 or a path to the file *.csv.
-
+<ul>
 <p><b>Parameters:</b></p>
 <li><code>columns: list, default: ['product_id', 'date', 'shop_id', 'original_price', 'price']</code>   
 <p>Sorted list of columns in the file *.csv.</p></li>
@@ -26,7 +26,7 @@ Splitter of data in the file *.csv.</p></li>
 
 <li><code>skip_chunks: int, default: 0</code>
 Number of data blocks that have to be omitted.</p></li>
-<p></p>
+</ul>
 
 <p><b>Examples:</b></p>
 ```
