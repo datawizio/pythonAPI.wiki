@@ -1,12 +1,12 @@
-#### Up_DW.cache
+<h3>Up_DW.cache</h3>
 Function for caching process starting. After its termination a client will receive a message to the given e-mail address 
 
-<b>Parameters</b>   
-`date_from: datetime.date`   
-<p>Starting date of data caching interval</p>   
-`date_to: datetime.date`   
-<p>Ending date of data caching interval</p>   
-`date_list: list`   
-<p>List of dates that have to be used for data caching </p>   
-`shops: list`
-<p>List of shops that have to be used for data caching </p>
+<p><b>Parameters</b></p>
+<li><code>date_from: datetime.date</code>   
+<p>Starting date of data caching interval</p></li>   
+<li><code>date_to: datetime.date</code>
+<p>Ending date of data caching interval</p></li>    
+<li><code>date_list: list</code>
+<p>List of dates that have to be used for data caching </p></li>    
+<li><code>shops: list</code>
+<p>List of shops that have to be used for data caching </p></li> 
