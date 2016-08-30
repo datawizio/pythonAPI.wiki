@@ -1,4 +1,4 @@
-####Up_DW.upload_cashiers - отправляет на сервер данные кассиров.
+<h3>Up_DW.upload_cashiers - отправляет на сервер данные кассиров.</h3>
 
 _Отправляет на сервер информацию про кассиров._
 
@@ -15,17 +15,17 @@ _Отправляет на сервер информацию про кассир
 ```
 или путь к файлу *.csv.
 
-####Parameters:
-- `columns: list, default: ['cashier_id', 'name']`   
-Упорядоченный список колонок таблицы в файле *.csv.
+<p><b>Parameters:</b></p>
+<li><code>columns: list, default: ['cashier_id', 'name']</code>
+<p>Упорядоченный список колонок таблицы в файле *.csv.</p></li>
 
-- `splitter: str, default: ";"`   
-Разделитель данных в файле *.csv.
+<li><code>splitter: str, default: ";"</code>
+<p>Разделитель данных в файле *.csv.</p></li>
 
-- `skip_chunks: int, default: 0`   
-Количество блоков данных, которые необходимо пропустить.
+<li><code>skip_chunks: int, default: 0</code>
+<p>Количество блоков данных, которые необходимо пропустить.</p></li>
 
-####Examples:
+<p><b>Examples:</b></p>
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_cashiers('/home/user/cashiers.csv', skip_chunks=2)
