@@ -21,7 +21,7 @@ or a path to the file *.csv.
 <p>Sorted list of columns in the table in the file *.csv.</p></li>
 
 <li><code>splitter: str, default: ";"</code>
-<p>Splitter of data in the file *.csv.</p><li>
+<p>Splitter of data in the file *.csv.</p></li>
 
 <li><code>skip_chunks: int, default: 0</code>
 <p>Number of data blocks that have to be omitted.</p></li>
