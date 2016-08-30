@@ -1,14 +1,13 @@
-### **DW.get_parent** - returns parent categories of a certain level.
+<h3>DW.get_parent - returns parent categories of a certain level.</h3>
 
-**Parameters:**
-* `categories: int, list`
-<p>id of the category or a list of categories.</p>
+<p><b>Parameters:</b></p>
+<li><code>categories: int, list</code>
+<p>id of the category or a list of categories.</p></li>
+<li><code>level: int,default:1</code>
+<p>level of the parent category.</p></li>
 
-* `level: int,default:1`
-<p>level of the parent category.</p>
 
-
-**Returns:**
+<p><b>Returns:</b></p>
 
 Returns wordindex, where id of category is the key, and id of parent category is the value.   
 `{
@@ -17,7 +16,7 @@ Returns wordindex, where id of category is the key, and id of parent category is
 }`
 
 
-**Examples:**
+<p><b>Examples:</b></p>
 ```
 dw = datawiz.DW() 
 dw.get_parent([34555, 34556], level=2)
