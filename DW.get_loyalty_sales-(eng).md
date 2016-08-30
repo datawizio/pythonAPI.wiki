@@ -1,17 +1,15 @@
-##DW.get_loyalty_sales - returns information about sales to loyalty program clients 
+<h3>DW.get_loyalty_sales - returns information about sales to loyalty program clients</h3>
 
-####<b>Parameters</b>   
-`shops: int, list`   
-id of the shop or a list of ids that will be used for selection   
-`date_from: datetime, str {%Y-%m-%d}`   
-starting date of selection    
-`date_to: datetime, str {%Y-%m-%d}`   
-ending date of selection.
-
-
+<p><b>Parameters</b></p>
+<li><code>shops: int, list</code></code>
+<p>id of the shop or a list of ids that will be used for selection</p></li>
+<li><code>date_from: datetime, str {%Y-%m-%d}</code>
+<p>starting date of selection</p>
+<li><code>date_to: datetime, str {%Y-%m-%d}</code>
+<p>ending date of selection.</p></li>
 
 
-####<b>Returns</b>   
+<p><b>Returns</b></p>  
 Returns object 'DataFrame' in the format 
 <table>
 <tr><td>conversion</td><td>dt</td><td>male_percent</td><td>new_clients</td><td>profit</td><td>receipts_qty</td><td>turnover</td></tr>
@@ -20,7 +18,7 @@ Returns object 'DataFrame' in the format
 </table>
 
 
-####<b>Examples</b>   
+<p><b>Examples</b></p>   
 ```
 dw = datawiz.DW()
             dw.get_loyalty_sales(
