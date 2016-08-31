@@ -1,4 +1,4 @@
-</code></pre><h2 id="20-purchase-documents">20. Ресурс <code>/purchase-documents/</code> (<em>Документ на замовлення продукту</em>, Колекція, Тільки для читання)</h2>
+</code></pre><h2 id="20-purchase-documents">20. Ресурс <code>/purchase_documents/</code> (<em>Документ на замовлення продукту</em>, Колекція, Тільки для читання)</h2>
 <p><em>Документ на замовлення продукту</em> - це документ, який складається магазином під час замовлення товарів у постачальника чи виробника. Він включає назву товару, артикул, штрих-код, одиниці виміру, ціну та кількість  товару. З допомогою ресурсу <code>/purchase-documents/</code> можна отримати доступ до списку документів на замовлення товарів. А також додавати в довідник нові документи на замовлення</p>
 <h3 id="20-1-purchase-documents-">20.1. Структура об'єкта Purchase documents:</h3>
 <table>
@@ -136,7 +136,7 @@
 </tbody>
 </table>
 <h3 id="20-2-">20.2. Доступні команди</h3>
-<p>Для управління ресурсом <code>/purchase-documents/</code> підтримуються наступні команди: </p>
+<p>Для управління ресурсом <code>/purchase_documents/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - завантажити документи на замовлення продукту</li>
@@ -144,7 +144,7 @@
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
 <h4 id="20-2-1-get-purchase-documents-">20.2.1. <code>GET /purchase-documents/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/purchase-documents</code></p>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/purchase_documents</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з серверу в форматі JSON </li>
