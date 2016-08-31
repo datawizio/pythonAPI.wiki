@@ -16,7 +16,7 @@
 <tr>
 <td><code>supplier_id</code></td>
 <td>рядок</td>
-<td style="text-align:center">12</td>
+<td style="text-align:center">100</td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
 <td style="text-align:left">ідентифікатор постачальника, повинен відповідати <code>id</code> постачальника товару</td>
