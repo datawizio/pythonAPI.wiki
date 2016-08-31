@@ -16,7 +16,7 @@
 <tr>
 <td><code>supplier_id</code></td>
 <td>строка</td>
-<td style="text-align:center">12</td>
+<td style="text-align:center">100</td>
 <td style="text-align:center">да</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:left">идентификатор поставщика, должен соответствовать <code>id</code> поставщика товара</td>
