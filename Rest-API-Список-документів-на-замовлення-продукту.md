@@ -1,6 +1,6 @@
-</code></pre><h2 id="20-purchase-documents">20. Ресурс <code>/purchase_documents/</code> (<em>Документ на замовлення продукту</em>, Колекція, Тільки для читання)</h2>
-<p><em>Документ на замовлення продукту</em> - це документ, який складається магазином під час замовлення товарів у постачальника чи виробника. Він включає назву товару, артикул, штрих-код, одиниці виміру, ціну та кількість  товару. З допомогою ресурсу <code>/purchase-documents/</code> можна отримати доступ до списку документів на замовлення товарів. А також додавати в довідник нові документи на замовлення</p>
-<h3 id="20-1-purchase-documents-">20.1. Структура об'єкта Purchase documents:</h3>
+</code></pre><h2 id="20-purchase_documents">20. Ресурс <code>/purchase_documents/</code> (<em>Документ на замовлення продукту</em>, Колекція, Тільки для читання)</h2>
+<p><em>Документ на замовлення продукту</em> - це документ, який складається магазином під час замовлення товарів у постачальника чи виробника. Він включає назву товару, артикул, штрих-код, одиниці виміру, ціну та кількість  товару. З допомогою ресурсу <code>/purchase_documents/</code> можна отримати доступ до списку документів на замовлення товарів. А також додавати в довідник нові документи на замовлення</p>
+<h3 id="20-1-purchase_documents-">20.1. Структура об'єкта Purchase documents:</h3>
 <table>
 <thead>
 <tr>
@@ -143,7 +143,7 @@
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="20-2-1-get-purchase-documents-">20.2.1. <code>GET /purchase-documents/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="20-2-1-get-purchase_documents-">20.2.1. <code>GET /purchase_documents/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/purchase_documents</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -162,7 +162,7 @@
 <h5 id="-">Відповідь сервера:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
-<p><code>GET http://api.datawiz.io/api/v1/purchase-documents/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/purchase_documents/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -170,19 +170,19 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Приклад колекції з 2-х елементів: 
-<code>GET http://api.datawiz.io/api/v1/purchase-documents/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/purchase_documents/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
     &quot;count&quot;: 11, 
-    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/purchase-documents/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/purchase_documents/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
             &quot;document_id&quot;: &quot;p-document-1&quot;
-            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase-documents/p-document-1/&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase_documents/p-document-1/&quot;, 
             &quot;document_number&quot;: &quot;111222&quot;
             &quot;shop_id&quot;: &quot;863&quot;             
             &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
@@ -199,7 +199,7 @@ Allow: GET, HEAD, OPTIONS
         }, 
         {
             &quot;document_id&quot;: &quot;p-document-2&quot;
-            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase-documents/p-document-2/&quot;, 
+            &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase_documents/p-document-2/&quot;, 
             &quot;document_number&quot;: &quot;111333&quot;
             &quot;shop_id&quot;: &quot;863&quot;             
             &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
@@ -227,8 +227,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="20-2-2">20.2.2 <code>POST /purchase-documents/</code> - додати інформацію по документу на замовлення продукту</h4>
-<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/purchase-documents/?format=json</code></p>
+<h4 id="20-2-2">20.2.2 <code>POST /purchase_documents/</code> - додати інформацію по документу на замовлення продукту</h4>
+<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/purchase_documents/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -241,10 +241,10 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ на замовлення продукту. Важливі поля: <code>document_id</code>, <code>shop_id</code>, <code>supplier_id</code>, <code>product_id</code>, <code>qty</code>, <code>document_date</code>, <code>responsible</code>, <code>order_date</code>, <code>price_total</code>,      <code>price></code> . Послідовність полів не принципова.</p>
 <p>Приклад запиту на завантаження документу на замовлення продукту: 
-<code>POST http://api.datawiz.io/api/v1/purchase-documents/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/purchase_documents/.json</code> </p>
 <pre><code>{
     &quot;document_id&quot;: &quot;p-document-1&quot;
-    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase-documents/p-document-1/&quot;, 
+    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/purchase_documents/p-document-1/&quot;, 
     &quot;document_number&quot;: &quot;111222&quot;
     &quot;shop_id&quot;: &quot;863&quot;             
     &quot;shop_url&quot;: &quot;http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/&quot;         
@@ -265,7 +265,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/purchase-documents/124/
+Location: http://api.datawiz.io/api/v1/purchase_documents/124/
 Allow: GET, POST, HEAD, OPTIONS
 
 {
@@ -295,9 +295,9 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="20-2-3-options-purchase-documents">20.2.3. <code>OPTIONS /purchase-documents/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="20-2-3-options-purchase_documents">20.2.3. <code>OPTIONS /purchase_documents/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/purchase-documents/</code> </p>
+<p><code>OPTIONS /api/v1/purchase_documents/</code> </p>
 <pre><code>HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
 Content-Type: application/json
