@@ -30,12 +30,28 @@
 <td style="text-align:left">url цього об'єкта</td>
 </tr>
 <tr>
+<td><code>total_price</code></td>
+<td>число</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">так</td>
+<td style="text-align:center">ні</td>
+<td style="text-align:left">загальна вартість</td>
+</tr>
+<tr>
 <td><code>relocate_date</code></td>
 <td>дата, час</td>
 <td style="text-align:center">50</td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
 <td style="text-align:left">дата та час документу на переміщення товару</td>
+</tr>
+<tr>
+<td><code>responsible</code></td>
+<td>рядок</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">так</td>
+<td style="text-align:center">ні</td>
+<td style="text-align:left">відповідальний</td>
 </tr>
 <tr>
 <td><code>sender_shop_id</code></td>
@@ -70,36 +86,17 @@
 <td style="text-align:left">url цього об'єкта</td>
 </tr>
 <tr>
-<td><code>product_id</code></td>
+<td><code>products</code></td>
 <td>рядок</td>
-<td style="text-align:center">50</td>
-<td style="text-align:center">так</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:left">ідентифікатор товару</td>
-</tr>
-<tr>
-<td><code>product_url</code></td>
-<td>URL</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">url цього об'єкта</td>
-</tr>
-<tr>
-<td><code>qty</code></td>
-<td>число</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">кількість</td>
+<td style="text-align:center">ні</td>
+<td style="text-align:left">товари</td>
 </tr>
 </tbody>
 </table>
-
-
-
-<h4 id="1512-cartitems">15.1.2. Структура об'єкта <em>ПОЗИЦІЯ В ЧЕКУ</em> (<code>CARTITEMS</code>):</h4>
-<p>В кожному чеку міститься список з 0 і більше товарних позицій такої структури:</p>
+<h4 id="2212-products">22.1.2. Структура об'єкта <em>ТОВАРИ</em> (<code>PRODUCTS</code>):</h4>
+<p>Кожен товар містить в собі певні характеристики, які можна виразити в такій структурі:</p>
 <table>
 <thead>
 <tr>
@@ -112,22 +109,6 @@
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><code>url</code></td>
-<td align="left">URL</td>
-<td></td>
-<td>ні</td>
-<td align="left">так</td>
-<td>url цього об'єкта</td>
-</tr>
-<tr>
-<td><code>order_no</code></td>
-<td align="left">ціле</td>
-<td></td>
-<td>так</td>
-<td align="left">ні</td>
-<td>довільний номер товарної позиції в чеку (унікальне ціле число в межах даного чека)</td>
-</tr>
 <tr>
 <td><code>product_id</code></td>
 <td align="left">рядок</td>
@@ -145,12 +126,12 @@
 <td>url ідентифікатора товару</td>
 </tr>
 <tr>
-<td><code>base_price</code></td>
-<td align="left">число</td>
-<td></td>
-<td>ні</td>
-<td align="left">ні</td>
-<td>ціна товару без надання знижок</td>
+<td><code>qty</code></td>
+<td>число</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">так</td>
+<td style="text-align:center">так</td>
+<td style="text-align:left">кількість</td>
 </tr>
 <tr>
 <td><code>price</code></td>
@@ -159,14 +140,6 @@
 <td>ні</td>
 <td align="left">ні</td>
 <td>реальна ціна позиції (якщо це поле відсутнє, чи <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вираховується, як <code>total_price</code>/<code>qty</code>)</td>
-</tr>
-<tr>
-<td><code>qty</code></td>
-<td align="left">число</td>
-<td></td>
-<td>так</td>
-<td align="left">ні</td>
-<td>кількість</td>
 </tr>
 <tr>
 <td><code>total_price</code></td>
@@ -178,13 +151,6 @@
 </tr>
 </tbody>
 </table>
-
-
-
-
-
-
-
 <h3 id="22-2-">22.2. Доступні команди</h3>
 <p>Для управління ресурсом <code>/relocate-documents/</code> підтримуються наступні команди: </p>
 <ul>
@@ -231,26 +197,58 @@ Allow: GET, HEAD, OPTIONS
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
-           "relocate_id": "1111111",
-            "url": "http://api.datawiz.io/api/v1/relocate-documents/1111111/",
+            "relocate_id": "11112",
+            "url": "http://bi_local_db.test.datawiz.io/api/v1/relocate_documents/11112/",
+            "total_price": "20.0000",
             "relocate_date": "2016-01-01T00:00:00",
-            "sender_shop_id": "863",
-            "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
-            "receiver_shop_id": "864",
-            "receiver_shop_url": "http://api.datawiz.io/api/v1/shops/16aa5faa-26e0-11e5-9d5b-000c29883704/",
-            "product_id": "3276889",
-            "product_url": "http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/"
+            "responsible": "",
+            "sender_shop_id": null,
+            "sender_shop_url": null,
+            "receiver_shop_id": null,
+            "receiver_shop_url": null,
+            "products": [
+                {
+                    "product_id": null,
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "qty": "2.0000",
+                    "price": "10.0000",
+                    "total_price": "20.0000"
+                }
+{
+                    "product_id": null,
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "qty": "2.0000",
+                    "price": "14.0000",
+                    "total_price": "28.0000"
+                }
+            ]
         }, 
         {
-            "relocate_id": "222222",
-            "url": "http://api.datawiz.io/api/v1/relocate-documents/222222/",
-            "relocate_date": "2016-01-01T00:00:00",
-            "sender_shop_id": "823",
-            "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
-            "receiver_shop_id": "864",
-            "receiver_shop_url": "http://api.datawiz.io/api/v1/shops/16aa5faa-26e0-11e5-9d5b-000c29883704/",
-            "product_id": "3276889",
-            "product_url": "http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/"
+            "relocate_id": "11114",
+            "url": "http://bi_local_db.test.datawiz.io/api/v1/relocate_documents/11114/",
+            "total_price": "20.0000",
+            "relocate_date": "2016-02-01T00:00:00",
+            "responsible": "",
+            "sender_shop_id": null,
+            "sender_shop_url": null,
+            "receiver_shop_id": null,
+            "receiver_shop_url": null,
+            "products": [
+                {
+                    "product_id": null,
+                    "product_url": "http://bi_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "qty": "3.0000",
+                    "price": "10.0000",
+                    "total_price": "30.0000"
+                }
+{
+                    "product_id": null,
+                    "product_url": "http://bi_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "qty": "3.0000",
+                    "price": "1.0000",
+                    "total_price": "3.0000"
+                }
+            ]
         }
     ]
 }
@@ -277,20 +275,29 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <li><code>format = json | api</code> - аналог вищевказаних суфіксів </li>
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ на отримання продукту. Важливі поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>product_id</code>, <code>qty</code>. Послідовність полів не принципова.</p>
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ на отримання продукту. Важливі поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>total_price</code>, <code>responsible</code>, <code>products</code>, <code>product_id</code>, <code>qty</code>, <code>price</code>,. Послідовність полів не принципова.</p>
 <p>Приклад запиту на завантаження документу на переміщення товару: 
 <code>POST http://api.datawiz.io/api/v1/relocate-documents/.json</code> </p>
 <pre><code>{
-    "relocate_id": "1111111",
-    "url": "http://api.datawiz.io/api/v1/relocate-documents/1111111/",
-    "relocate_date": "2016-01-01T00:00:00",
-    "sender_shop_id": "863",
-    "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
-    "receiver_shop_id": "864",
-    "receiver_shop_url": "http://api.datawiz.io/api/v1/shops/16aa5faa-26e0-11e5-9d5b-000c29883704/",
-    "product_id": "3276889",
-    "product_url": "http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/"
-}
+            "relocate_id": "11113",
+            "url": "http://bi_local_db.test.datawiz.io/api/v1/relocate_documents/11113/",
+            "total_price": "20.0000",
+            "relocate_date": "2016-02-01T00:00:00",
+            "responsible": "",
+            "sender_shop_id": null,
+            "sender_shop_url": null,
+            "receiver_shop_id": null,
+            "receiver_shop_url": null,
+            "products": [
+                {
+                    "product_id": null,
+                    "product_url": "http://bi_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "qty": "3.0000",
+                    "price": "10.0000",
+                    "total_price": "20.0000"
+                }
+            ]
+        }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
 <p>Приклад відповіді сервера: </p>
@@ -359,11 +366,24 @@ Vary: Accept
                 "read_only": true,
                 "label": "Url"
             },
+            "total_price": {
+                "type": "decimal",
+                "required": true,
+                "read_only": false,
+                "label": "Total price"
+            },
             "relocate_date": {
                 "type": "datetime",
                 "required": true,
                 "read_only": false,
                 "label": "Relocate date"
+            },
+            "responsible": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Responsible",
+                "max_length": 200
             },
             "sender_shop_id": {
                 "type": "string",
@@ -391,18 +411,48 @@ Vary: Accept
                 "read_only": true,
                 "label": "Receiver shop url"
             },
-            "product_id": {
-                "type": "string",
+            "products": {
+                "type": "field",
                 "required": true,
                 "read_only": false,
-                "label": "Product id",
-                "max_length": 50
-            },
-            "product_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Product url"
+                "label": "Products",
+                "child": {
+                    "type": "nested object",
+                    "required": true,
+                    "read_only": false,
+                    "children": {
+                        "product_id": {
+                            "type": "string",
+                            "required": true,
+                            "read_only": false,
+                            "label": "Product id"
+                        },
+                        "product_url": {
+                            "type": "field",
+                            "required": false,
+                            "read_only": true,
+                            "label": "Product url"
+                        },
+                        "qty": {
+                            "type": "decimal",
+                            "required": true,
+                            "read_only": false,
+                            "label": "Qty"
+                        },
+                        "price": {
+                            "type": "decimal",
+                            "required": true,
+                            "read_only": false,
+                            "label": "Price"
+                        },
+                        "total_price": {
+                            "type": "decimal",
+                            "required": true,
+                            "read_only": false,
+                            "label": "Total price"
+                        }
+                    }
+                }
             }
         }
     }
