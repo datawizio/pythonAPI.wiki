@@ -139,7 +139,7 @@
 <td></td>
 <td>ні</td>
 <td align="left">ні</td>
-<td>реальна ціна позиції (якщо це поле відсутнє, чи <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вираховується, як <code>total_price</code>/<code>qty</code>)</td>
+<td>реальна ціна позиції (якщо це поле відсутнє, чи <code>price</code>*<code>qty</code> &lt;&gt; <code>price_total</code>, то вираховується, як <code>price_total</code>/<code>qty</code>)</td>
 </tr>
 <tr>
 <td><code>price_total</code></td>
@@ -275,7 +275,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <li><code>format = json | api</code> - аналог вищевказаних суфіксів </li>
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ на отримання продукту. Важливі поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>total_price</code>, <code>responsible</code>, <code>products</code>, <code>product_id</code>, <code>qty</code>, <code>price</code>,. Послідовність полів не принципова.</p>
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ на отримання продукту. Важливі поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>price_total</code>, <code>responsible</code>, <code>products</code>, <code>product_id</code>, <code>qty</code>, <code>price</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на завантаження документу на переміщення товару: 
 <code>POST http://api.datawiz.io/api/v1/relocate-documents/.json</code> </p>
 <pre><code>{
@@ -293,7 +293,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
                     "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
                     "qty": "3.0000",
                     "price": "10.0000",
-                    "total_price": "30.0000"
+                    "price_total": "30.0000"
                 }
             ]
         }
