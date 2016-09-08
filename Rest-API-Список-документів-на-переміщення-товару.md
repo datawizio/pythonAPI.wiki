@@ -30,7 +30,7 @@
 <td style="text-align:left">url цього об'єкта</td>
 </tr>
 <tr>
-<td><code>total_price</code></td>
+<td><code>price_total</code></td>
 <td>число</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
@@ -87,11 +87,11 @@
 </tr>
 <tr>
 <td><code>products</code></td>
-<td>рядок</td>
+<td>список</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">товари</td>
+<td style="text-align:left">масив товарів</td>
 </tr>
 </tbody>
 </table>
@@ -142,7 +142,7 @@
 <td>реальна ціна позиції (якщо це поле відсутнє, чи <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вираховується, як <code>total_price</code>/<code>qty</code>)</td>
 </tr>
 <tr>
-<td><code>total_price</code></td>
+<td><code>price_total</code></td>
 <td align="left">число</td>
 <td></td>
 <td>так</td>
@@ -199,7 +199,7 @@ Allow: GET, HEAD, OPTIONS
         {
             "relocate_id": "11112",
             "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11112/",
-            "total_price": "20.0000",
+            "price_total": "48.0000",
             "relocate_date": "2016-01-01T00:00:00",
             "responsible": "",
             "sender_shop_id": null,
@@ -208,25 +208,25 @@ Allow: GET, HEAD, OPTIONS
             "receiver_shop_url": null,
             "products": [
                 {
-                    "product_id": null,
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
                     "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "2.0000",
                     "price": "10.0000",
-                    "total_price": "20.0000"
+                    "price_total": "20.0000"
                 }
 {
-                    "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e531",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e531/",
                     "qty": "2.0000",
                     "price": "14.0000",
-                    "total_price": "28.0000"
+                    "price_total": "28.0000"
                 }
             ]
         }, 
         {
             "relocate_id": "11114",
             "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11114/",
-            "total_price": "20.0000",
+            "price_total": "33.0000",
             "relocate_date": "2016-02-01T00:00:00",
             "responsible": "",
             "sender_shop_id": null,
@@ -235,18 +235,18 @@ Allow: GET, HEAD, OPTIONS
             "receiver_shop_url": null,
             "products": [
                 {
-                    "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e531",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e531/",
                     "qty": "3.0000",
                     "price": "10.0000",
-                    "total_price": "30.0000"
+                    "price_total": "30.0000"
                 }
 {
-                    "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e532",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e532/",
                     "qty": "3.0000",
                     "price": "1.0000",
-                    "total_price": "3.0000"
+                    "price_total": "3.0000"
                 }
             ]
         }
@@ -281,7 +281,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>{
             "relocate_id": "11113",
             "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11113/",
-            "total_price": "20.0000",
+            "price_total": "30.0000",
             "relocate_date": "2016-02-01T00:00:00",
             "responsible": "",
             "sender_shop_id": null,
@@ -290,11 +290,10 @@ Allow: GET, HEAD, OPTIONS, PATCH
             "receiver_shop_url": null,
             "products": [
                 {
-                    "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
                     "qty": "3.0000",
                     "price": "10.0000",
-                    "total_price": "20.0000"
+                    "total_price": "30.0000"
                 }
             ]
         }
@@ -313,8 +312,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h5 id="-constraints-">Умови та обмеження (Constraints):</h5>
 <ul>
-<li>Якщо об'єкт з ідентифікатором <code>product_id, relocate_id, relocate_date</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
-<li>Не можна додати на сервер об'єкт, якщо не існує документу з вказаним ідентифікатором <code>relocate_id</code> </li>
+<li>Якщо об'єкт з ідентифікатором <code>relocate_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
 <li>Не можна додати на сервер об'єкт, якщо не існує товару з вказаним ідентифікатором <code>product_id</code> </li>
 </ul>
 <h5 id="-">Повідомлення про помилку:</h5>
@@ -366,7 +364,7 @@ Vary: Accept
                 "read_only": true,
                 "label": "Url"
             },
-            "total_price": {
+            "price_total": {
                 "type": "decimal",
                 "required": true,
                 "read_only": false,
@@ -445,7 +443,7 @@ Vary: Accept
                             "read_only": false,
                             "label": "Price"
                         },
-                        "total_price": {
+                        "price_total": {
                             "type": "decimal",
                             "required": true,
                             "read_only": false,
