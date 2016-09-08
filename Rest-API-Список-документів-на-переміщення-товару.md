@@ -198,7 +198,7 @@ Allow: GET, HEAD, OPTIONS
     &quot;results&quot;: [
         {
             "relocate_id": "11112",
-            "url": "http://bi_local_db.test.datawiz.io/api/v1/relocate_documents/11112/",
+            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11112/",
             "total_price": "20.0000",
             "relocate_date": "2016-01-01T00:00:00",
             "responsible": "",
@@ -225,7 +225,7 @@ Allow: GET, HEAD, OPTIONS
         }, 
         {
             "relocate_id": "11114",
-            "url": "http://bi_local_db.test.datawiz.io/api/v1/relocate_documents/11114/",
+            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11114/",
             "total_price": "20.0000",
             "relocate_date": "2016-02-01T00:00:00",
             "responsible": "",
@@ -236,14 +236,14 @@ Allow: GET, HEAD, OPTIONS
             "products": [
                 {
                     "product_id": null,
-                    "product_url": "http://bi_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "3.0000",
                     "price": "10.0000",
                     "total_price": "30.0000"
                 }
 {
                     "product_id": null,
-                    "product_url": "http://bi_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "3.0000",
                     "price": "1.0000",
                     "total_price": "3.0000"
@@ -280,7 +280,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <code>POST http://api.datawiz.io/api/v1/relocate-documents/.json</code> </p>
 <pre><code>{
             "relocate_id": "11113",
-            "url": "http://bi_local_db.test.datawiz.io/api/v1/relocate_documents/11113/",
+            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11113/",
             "total_price": "20.0000",
             "relocate_date": "2016-02-01T00:00:00",
             "responsible": "",
@@ -291,7 +291,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
             "products": [
                 {
                     "product_id": null,
-                    "product_url": "http://bi_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "3.0000",
                     "price": "10.0000",
                     "total_price": "20.0000"
