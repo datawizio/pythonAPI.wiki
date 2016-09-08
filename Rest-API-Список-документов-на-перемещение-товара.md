@@ -30,12 +30,28 @@
 <td style="text-align:left">url этого объекта</td>
 </tr>
 <tr>
+<td><code>price_total</code></td>
+<td>число</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">да</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:left">общая стоимость</td>
+</tr>
+<tr>
 <td><code>relocate_date</code></td>
 <td>дата, время</td>
 <td style="text-align:center">50</td>
 <td style="text-align:center">да</td>
 <td style="text-align:center">нет</td>
 <td style="text-align:left">дата и время документа на перемещение товара</td>
+</tr>
+<tr>
+<td><code>responsible</code></td>
+<td>строка</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">да</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:left">ответственный</td>
 </tr>
 <tr>
 <td><code>sender_shop_id</code></td>
@@ -70,20 +86,44 @@
 <td style="text-align:left">url этого объекта</td>
 </tr>
 <tr>
-<td><code>product_id</code></td>
-<td>строка</td>
-<td style="text-align:center">50</td>
+<td><code>products</code></td>
+<td>список</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">да</td>
 <td style="text-align:center">нет</td>
-<td style="text-align:left">идентификатор товара</td>
+<td style="text-align:left">массив товаров</td>
+</tr>
+</tbody>
+</table>
+<h4 id="2212-products">22.1.2. Структура объекта<em>ТОВАРЫ</em> (<code>PRODUCTS</code>):</h4>
+<p>Каждый товар содержит в себе некие характеристики, которые можно представить в следующей структуре:</p>
+<table>
+<thead>
+<tr>
+<th>Название поля</th>
+<th align="left">Тип поля</th>
+<th>размер</th>
+<th>Обязательно</th>
+<th align="left">Только чтение</th>
+<th>Примечание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>product_id</code></td>
+<td align="left">строка</td>
+<td>200</td>
+<td>да</td>
+<td align="left">нет</td>
+<td>идентификатор товара с <em>Справочника по товарам</em> (смотр.[<code>/products/</code>])</td>
 </tr>
 <tr>
 <td><code>product_url</code></td>
-<td>URL</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">нет</td>
-<td style="text-align:center">да</td>
-<td style="text-align:left">url этого объекта</td>
+<td align="left">URL</td>
+<td></td>
+<td>нет</td>
+<td align="left">да</td>
+<td>url идентификатора товара</td>
 </tr>
 <tr>
 <td><code>qty</code></td>
@@ -92,6 +132,22 @@
 <td style="text-align:center">да</td>
 <td style="text-align:center">да</td>
 <td style="text-align:left">количество</td>
+</tr>
+<tr>
+<td><code>price</code></td>
+<td align="left">число</td>
+<td></td>
+<td>нет</td>
+<td align="left">нет</td>
+<td>реальная стоимость позиции (если это поле отсутствует, или <code>price</code>*<code>qty</code> &lt;&gt; <code>price_total</code>, то вычисляется, как <code>price_total</code>/<code>qty</code>)</td>
+</tr>
+<tr>
+<td><code>price_total</code></td>
+<td align="left">число</td>
+<td></td>
+<td>да</td>
+<td align="left">нет</td>
+<td>общая стоимость позиции (= цена * количество)</td>
 </tr>
 </tbody>
 </table>
@@ -122,14 +178,6 @@
 <h5 id="-">Ответ сервера:</h5>
 <p>Объект &quot;коллекция&quot; состоит из четырех полей (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Пример пустой коллекции, полученной в результате запроса:</p>
-<p><code>GET http://api.datawiz.io/api/v1/relocate-documents/.json/?search=unknown-string</code> </p>
-<pre><code>{
-     &quot;count&quot;: 0,
-     &quot;next&quot;: null,
-     &quot;previous&quot;: null,
-     &quot;results&quot;: [] 
-}
-</code></pre><p>Пример коллекции из 2-х элементов: 
 <code>GET http://api.datawiz.io/api/v1/relocate-documents/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
@@ -141,26 +189,58 @@ Allow: GET, HEAD, OPTIONS
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
-           "relocate_id": "1111111",
-            "url": "http://api.datawiz.io/api/v1/relocate-documents/1111111/",
+            "relocate_id": "11112",
+            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11112/",
+            "price_total": "48.0000",
             "relocate_date": "2016-01-01T00:00:00",
-            "sender_shop_id": "863",
-            "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
-            "receiver_shop_id": "864",
-            "receiver_shop_url": "http://api.datawiz.io/api/v1/shops/16aa5faa-26e0-11e5-9d5b-000c29883704/",
-            "product_id": "3276889",
-            "product_url": "http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/"
+            "responsible": "",
+            "sender_shop_id": null,
+            "sender_shop_url": null,
+            "receiver_shop_id": null,
+            "receiver_shop_url": null,
+            "products": [
+                {
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "qty": "2.0000",
+                    "price": "10.0000",
+                    "price_total": "20.0000"
+                }
+{
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e531",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e531/",
+                    "qty": "2.0000",
+                    "price": "14.0000",
+                    "price_total": "28.0000"
+                }
+            ]
         }, 
         {
-            "relocate_id": "222222",
-            "url": "http://api.datawiz.io/api/v1/relocate-documents/222222/",
-            "relocate_date": "2016-01-01T00:00:00",
-            "sender_shop_id": "823",
-            "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
-            "receiver_shop_id": "864",
-            "receiver_shop_url": "http://api.datawiz.io/api/v1/shops/16aa5faa-26e0-11e5-9d5b-000c29883704/",
-            "product_id": "3276889",
-            "product_url": "http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/"
+            "relocate_id": "11114",
+            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11114/",
+            "price_total": "33.0000",
+            "relocate_date": "2016-02-01T00:00:00",
+            "responsible": "",
+            "sender_shop_id": null,
+            "sender_shop_url": null,
+            "receiver_shop_id": null,
+            "receiver_shop_url": null,
+            "products": [
+                {
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e531",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e531/",
+                    "qty": "3.0000",
+                    "price": "10.0000",
+                    "price_total": "30.0000"
+                }
+{
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e532",
+                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e532/",
+                    "qty": "3.0000",
+                    "price": "1.0000",
+                    "price_total": "3.0000"
+                }
+            ]
         }
     ]
 }
@@ -187,20 +267,28 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <li><code>format = json | api</code> - аналог вышеуказанных суффиксов </li>
 
 <h5 id="-">Данные запроса:</h5>
-<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает документ на получение продукта. Важные поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>product_id</code>, <code>qty</code>. Последовательность полей не принципиальна.</p>
+<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает документ на получение продукта. Важные поля: <code>relocate_id</code>, <code>relocate_date</code>, <code>price_total</code>, <code>responsible</code>, <code>products</code>, <code>product_id</code>, <code>qty</code>, <code>price</code>. Последовательность полей не принципиальна.</p>
 <p>Пример запроса на загрузку документа на перемещение товара: 
 <code>POST http://api.datawiz.io/api/v1/relocate-documents/.json</code> </p>
 <pre><code>{
-    "relocate_id": "1111111",
-    "url": "http://api.datawiz.io/api/v1/relocate-documents/1111111/",
-    "relocate_date": "2016-01-01T00:00:00",
-    "sender_shop_id": "863",
-    "sender_shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
-    "receiver_shop_id": "864",
-    "receiver_shop_url": "http://api.datawiz.io/api/v1/shops/16aa5faa-26e0-11e5-9d5b-000c29883704/",
-    "product_id": "3276889",
-    "product_url": "http://api.datawiz.io/api/v1/products/0d02db66-a273-11e5-825c-000c29883704/"
-}
+            "relocate_id": "11113",
+            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11113/",
+            "price_total": "30.0000",
+            "relocate_date": "2016-02-01T00:00:00",
+            "responsible": "",
+            "sender_shop_id": null,
+            "sender_shop_url": null,
+            "receiver_shop_id": null,
+            "receiver_shop_url": null,
+            "products": [
+                {
+                    "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
+                    "qty": "3.0000",
+                    "price": "10.0000",
+                    "price_total": "30.0000"
+                }
+            ]
+        }
 </code></pre><h5 id="-">Ответ сервера:</h5>
 <p>При корректной обработке запроса сервер возвращает код статуса 201 и статус создания объекта. </p>
 <p>Пример ответа сервера: </p>
@@ -216,8 +304,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h5 id="-constraints-">Условия и ограничения (Constraints):</h5>
 <ul>
-<li>Если объект с идентификатором <code>product_id, relocate_id, relocate_date</code> уже существует на сервере, то указанный запрос заменит объект на сервере (replace) без предупреждения.</li>
-<li>Нельзя добавить на сервер объект, если не существует документа с указанным идентификатором <code>relocate_id</code> </li>
+<li>Если объект с идентификатором <code>relocate_id</code> уже существует на сервере, то указанный запрос заменит объект на сервере (replace) без предупреждения.</li>
 <li>Нельзя добавить на сервер объект, если не существует товара с указанным идентификатором  <code>product_id</code> </li>
 </ul>
 <h5 id="-">Сообщение об ошибке:</h5>
@@ -269,11 +356,24 @@ Vary: Accept
                 "read_only": true,
                 "label": "Url"
             },
+            "price_total": {
+                "type": "decimal",
+                "required": true,
+                "read_only": false,
+                "label": "Total price"
+            },
             "relocate_date": {
                 "type": "datetime",
                 "required": true,
                 "read_only": false,
                 "label": "Relocate date"
+            },
+            "responsible": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Responsible",
+                "max_length": 200
             },
             "sender_shop_id": {
                 "type": "string",
@@ -301,18 +401,48 @@ Vary: Accept
                 "read_only": true,
                 "label": "Receiver shop url"
             },
-            "product_id": {
-                "type": "string",
+            "products": {
+                "type": "field",
                 "required": true,
                 "read_only": false,
-                "label": "Product id",
-                "max_length": 50
-            },
-            "product_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Product url"
+                "label": "Products",
+                "child": {
+                    "type": "nested object",
+                    "required": true,
+                    "read_only": false,
+                    "children": {
+                        "product_id": {
+                            "type": "string",
+                            "required": true,
+                            "read_only": false,
+                            "label": "Product id"
+                        },
+                        "product_url": {
+                            "type": "field",
+                            "required": false,
+                            "read_only": true,
+                            "label": "Product url"
+                        },
+                        "qty": {
+                            "type": "decimal",
+                            "required": true,
+                            "read_only": false,
+                            "label": "Qty"
+                        },
+                        "price": {
+                            "type": "decimal",
+                            "required": true,
+                            "read_only": false,
+                            "label": "Price"
+                        },
+                        "price_total": {
+                            "type": "decimal",
+                            "required": true,
+                            "read_only": false,
+                            "label": "Total price"
+                        }
+                    }
+                }
             }
         }
     }
