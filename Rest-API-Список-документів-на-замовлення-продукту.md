@@ -143,6 +143,95 @@
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
+
+
+
+
+<h4 id="1512-cartitems">15.1.2. Структура об'єкта <em>ПОЗИЦІЯ В ЧЕКУ</em> (<code>CARTITEMS</code>):</h4>
+<p>В кожному чеку міститься список з 0 і більше товарних позицій такої структури:</p>
+<table>
+<thead>
+<tr>
+<th>Назва поля</th>
+<th align="left">Тип поля</th>
+<th>розмір</th>
+<th>Обов'язково</th>
+<th align="left">Тільки читання</th>
+<th>Примітка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>url</code></td>
+<td align="left">URL</td>
+<td></td>
+<td>ні</td>
+<td align="left">так</td>
+<td>url цього об'єкта</td>
+</tr>
+<tr>
+<td><code>order_no</code></td>
+<td align="left">ціле</td>
+<td></td>
+<td>так</td>
+<td align="left">ні</td>
+<td>довільний номер товарної позиції в чеку (унікальне ціле число в межах даного чека)</td>
+</tr>
+<tr>
+<td><code>product_id</code></td>
+<td align="left">рядок</td>
+<td>200</td>
+<td>так</td>
+<td align="left">ні</td>
+<td>ідентифікатор товару з <em>Довідника по товарах</em> (див.[<code>/products/</code>])</td>
+</tr>
+<tr>
+<td><code>product_url</code></td>
+<td align="left">URL</td>
+<td></td>
+<td>ні</td>
+<td align="left">так</td>
+<td>url ідентифікатора товару</td>
+</tr>
+<tr>
+<td><code>base_price</code></td>
+<td align="left">число</td>
+<td></td>
+<td>ні</td>
+<td align="left">ні</td>
+<td>ціна товару без надання знижок</td>
+</tr>
+<tr>
+<td><code>price</code></td>
+<td align="left">число</td>
+<td></td>
+<td>ні</td>
+<td align="left">ні</td>
+<td>реальна ціна позиції (якщо це поле відсутнє, чи <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вираховується, як <code>total_price</code>/<code>qty</code>)</td>
+</tr>
+<tr>
+<td><code>qty</code></td>
+<td align="left">число</td>
+<td></td>
+<td>так</td>
+<td align="left">ні</td>
+<td>кількість</td>
+</tr>
+<tr>
+<td><code>total_price</code></td>
+<td align="left">число</td>
+<td></td>
+<td>так</td>
+<td align="left">ні</td>
+<td>загальна вартість позиції (= ціна * кількість)</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
 <h4 id="20-2-1-get-purchase-documents-">20.2.1. <code>GET /purchase-documents/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/purchase-documents</code></p>
 <h5 id="-">Суфікси:</h5>
