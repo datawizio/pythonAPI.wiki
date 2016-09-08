@@ -103,11 +103,11 @@
 </tr>
 <tr>
 <td><code>products</code></td>
-<td>число</td>
+<td>список</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">товари</td>
+<td style="text-align:left">масив товарів</td>
 </tr>
 <tr>
 <td><code>items_qty</code></td>
@@ -123,7 +123,7 @@
 <td></td>
 <td>так</td>
 <td align="left">ні</td>
-<td>загальна вартість позиції (= ціна * кількість)</td>
+<td>загальна вартість товарів в документі</td>
 </tr>
 </tbody>
 </table>
@@ -240,17 +240,18 @@ Allow: GET, HEAD, OPTIONS
             "order_url": "http://api.datawiz.io/api/v1/purchase-documents/p-document-1/",
             "document_date": "2016-01-01T00:00:00",
             "responsible": "Petya",
+            "items_qty": "3.0000",
+            "price_total": "20.0000",
             "products": [
                 {
-                  "product_id": a26f866b-1465-11e5-80cb-a01d4897e530,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                  "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "3.0000",
                     "price": "10.0000",
                     "price_total": "20.0000"
                 } 
-                         ],
-            "items_qty": "3.0000",
-            "price_total": "20.0000"
+                         ]
+            
        },        
        {
            "document_id": "r-document-1",
@@ -264,17 +265,17 @@ Allow: GET, HEAD, OPTIONS
             "order_url": "http://api.datawiz.io/api/v1/purchase-documents/p-document-1/",
             "document_date": "2016-01-01T00:00:00",
             "responsible": "Petya",
+            "items_qty": "3.0000",
+            "price_total": "20.0000",
             "products": [
                 {
-                  "product_id": a26f866b-1465-11e5-80cb-a01d4897e530,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                  "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "3.0000",
                     "price": "10.0000",
                     "price_total": "20.0000"
                 } 
-                         ],
-            "items_qty": "3.0000",
-            "price_total": "20.0000"
+                         ]
        }, 
     ]
 }
@@ -312,6 +313,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
     "order_id": "1414274",
     "document_date": "2016-01-01T00:00:00",
     "responsible": "Petya",
+    "items_qty": "3.0000",
+    "price_total": "20.0000"
     "products": [
                 {
                   "product_id": "3276889",
@@ -319,9 +322,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
                   "price": "20.0000",
                   "price_total": "200.0000"
                 }
-                ],
-            "items_qty": "3.0000",
-            "price_total": "20.0000"
+                ]
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
