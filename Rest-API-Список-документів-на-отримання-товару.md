@@ -117,40 +117,15 @@
 <td style="text-align:center">ні</td>
 <td style="text-align:left">кількість товарів</td>
 </tr>
-</tbody>
-</table>
-<tr>
-<td><code>product_url</code></td>
-<td>URL</td>
-<td style="text-align:center">50</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">url цього об'єкта</td>
-</tr>
-<tr>
-<td><code>qty</code></td>
-<td>число</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">так</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:left">кількість</td>
-</tr>
-<tr>
-<td><code>price</code></td>
-<td>число</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">так</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:left">ціна за одиницю товару</td>
-</tr>
 <tr>
 <td><code>price_total</code></td>
-<td>число</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">так</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:left">сумарна ціна, вираховується як <code>qty*price</code></td>
+<td align="left">число</td>
+<td></td>
+<td>так</td>
+<td align="left">ні</td>
+<td>загальна вартість позиції (= ціна * кількість)</td>
 </tr>
+</tbody>
 <h4 id="2112-products">21.1.2. Структура об'єкта <em>ТОВАРИ</em> (<code>PRODUCTS</code>):</h4>
 <p>Кожен товар містить в собі певні характеристики, які можна виразити в такій структурі:</p>
 <table>
