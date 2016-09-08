@@ -230,14 +230,14 @@ Allow: GET, HEAD, OPTIONS
     &quot;results&quot;: [
         {
            "document_id": "r-document-1",
-            "url": "http://api.datawiz.io/api/v1/receive_documents/r-document-1/",
+            "url": "http://api.datawiz.io/api/v1/receive-documents/r-document-1/",
             "supplier_id": "2",
             "supplier_url": "http://api.datawiz.io/api/v1/suppliers/supplier-1/",
             "document_number": "11221",
             "shop_id": "863",
             "shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
             "order_id": "1414274",
-            "order_url": "http://api.datawiz.io/api/v1/purchase_documents/p-document-1/",
+            "order_url": "http://api.datawiz.io/api/v1/purchase-documents/p-document-1/",
             "document_date": "2016-01-01T00:00:00",
             "responsible": "Petya",
             "products": [
@@ -254,14 +254,14 @@ Allow: GET, HEAD, OPTIONS
        },        
        {
            "document_id": "r-document-1",
-            "url": "http://api.datawiz.io/api/v1/receive_documents/r-document-1/",
+            "url": "http://api.datawiz.io/api/v1/receive-documents/r-document-1/",
             "supplier_id": "2",
             "supplier_url": "http://api.datawiz.io/api/v1/suppliers/supplier-1/",
             "document_number": "11221",
             "shop_id": "863",
             "shop_url": "http://api.datawiz.io/api/v1/shops/9856d0f5-0929-11e5-80d8-7054d2c57800/",
             "order_id": "1414274",
-            "order_url": "http://api.datawiz.io/api/v1/purchase_documents/p-document-1/",
+            "order_url": "http://api.datawiz.io/api/v1/purchase-documents/p-document-1/",
             "document_date": "2016-01-01T00:00:00",
             "responsible": "Petya",
             "products": [
