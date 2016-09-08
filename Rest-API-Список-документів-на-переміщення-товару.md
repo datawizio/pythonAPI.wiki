@@ -198,7 +198,7 @@ Allow: GET, HEAD, OPTIONS
     &quot;results&quot;: [
         {
             "relocate_id": "11112",
-            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11112/",
+            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate-documents/11112/",
             "price_total": "48.0000",
             "relocate_date": "2016-01-01T00:00:00",
             "responsible": "",
@@ -225,7 +225,7 @@ Allow: GET, HEAD, OPTIONS
         }, 
         {
             "relocate_id": "11114",
-            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11114/",
+            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate-documents/11114/",
             "price_total": "33.0000",
             "relocate_date": "2016-02-01T00:00:00",
             "responsible": "",
