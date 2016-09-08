@@ -280,14 +280,11 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <code>POST http://api.datawiz.io/api/v1/relocate-documents/.json</code> </p>
 <pre><code>{
             "relocate_id": "11113",
-            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate_documents/11113/",
             "price_total": "30.0000",
             "relocate_date": "2016-02-01T00:00:00",
             "responsible": "",
             "sender_shop_id": null,
-            "sender_shop_url": null,
             "receiver_shop_id": null,
-            "receiver_shop_url": null,
             "products": [
                 {
                     "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
