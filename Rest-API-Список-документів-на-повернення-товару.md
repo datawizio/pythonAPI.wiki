@@ -216,11 +216,11 @@ Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
-            "url": "http://api_local_db.test.datawiz.io/api/v1/refund-documents/cb2084aa-4644-11e5-80d8-a01d4897e530/",
+            "url": "http://api.datawiz.io/api/v1/refund-documents/cb2084aa-4644-11e5-80d8-a01d4897e530/",
             "date": "2015-01-01T00:00:00",
             "order_id": "cb2084aa-4644-11e5-80d8-a01d4897e530",
             "shop_id": "675",
-            "shop_url": "http://api_local_db.test.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
+            "shop_url": "http://api.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
             "cashier_id": null,
             "cashier_url": null,
             "loyalty_id": null,
@@ -230,7 +230,7 @@ Allow: GET, HEAD, OPTIONS
             "products": [
                 {
                     "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "2.0000",
                     "price": "10.0000",
                     "price_total": "20.0000",
@@ -239,11 +239,11 @@ Allow: GET, HEAD, OPTIONS
             ]
         },
         {
-            "url": "http://api_local_db.test.datawiz.io/api/v1/refund-documents/e2df0ccd-5489-11e6-a618-e03f4978a152/",
+            "url": "http://api.datawiz.io/api/v1/refund-documents/e2df0ccd-5489-11e6-a618-e03f4978a152/",
             "date": "2015-01-01T00:00:00",
             "order_id": "e2df0ccd-5489-11e6-a618-e03f4978a152",
             "shop_id": "675",
-            "shop_url": "http://api_local_db.test.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
+            "shop_url": "http://api.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
             "cashier_id": null,
             "cashier_url": null,
             "loyalty_id": null,
@@ -253,7 +253,7 @@ Allow: GET, HEAD, OPTIONS
             "products": [
                 {
                     "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "2.0000",
                     "price": "10.0000",
                     "price_total": "20.0000",
@@ -290,11 +290,11 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <p>Приклад запиту на завантаження документу на переміщення товару: 
 <code>POST http://api.datawiz.io/api/v1/refund-documents/.json</code> </p>
 <pre><code>{
-            "url": "http://api_local_db.test.datawiz.io/api/v1/refund-documents/cb2084aa-4644-11e5-80d8-a01d4897e530/",
+            "url": "http://api.datawiz.io/api/v1/refund-documents/cb2084aa-4644-11e5-80d8-a01d4897e530/",
             "date": "2015-01-01T00:00:00",
             "order_id": "cb2084aa-4644-11e5-80d8-a01d4897e530",
             "shop_id": "675",
-            "shop_url": "http://api_local_db.test.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
+            "shop_url": "http://api.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
             "cashier_id": null,
             "cashier_url": null,
             "loyalty_id": null,
@@ -304,7 +304,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
             "products": [
                 {
                     "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "2.0000",
                     "price": "10.0000",
                     "price_total": "20.0000",
