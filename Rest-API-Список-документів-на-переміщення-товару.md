@@ -198,7 +198,7 @@ Allow: GET, HEAD, OPTIONS
     &quot;results&quot;: [
         {
             "relocate_id": "11112",
-            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate-documents/11112/",
+            "url": "http://api.datawiz.io/api/v1/relocate-documents/11112/",
             "price_total": "48.0000",
             "relocate_date": "2016-01-01T00:00:00",
             "responsible": "",
@@ -209,14 +209,14 @@ Allow: GET, HEAD, OPTIONS
             "products": [
                 {
                     "product_id": "a26f866b-1465-11e5-80cb-a01d4897e530",
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "2.0000",
                     "price": "10.0000",
                     "price_total": "20.0000"
                 }
 {
                     "product_id": "a26f866b-1465-11e5-80cb-a01d4897e531",
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e531/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e531/",
                     "qty": "2.0000",
                     "price": "14.0000",
                     "price_total": "28.0000"
@@ -225,7 +225,7 @@ Allow: GET, HEAD, OPTIONS
         }, 
         {
             "relocate_id": "11114",
-            "url": "http://api_local_db.test.datawiz.io/api/v1/relocate-documents/11114/",
+            "url": "http://api.datawiz.io/api/v1/relocate-documents/11114/",
             "price_total": "33.0000",
             "relocate_date": "2016-02-01T00:00:00",
             "responsible": "",
@@ -236,14 +236,14 @@ Allow: GET, HEAD, OPTIONS
             "products": [
                 {
                     "product_id": "a26f866b-1465-11e5-80cb-a01d4897e531",
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e531/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e531/",
                     "qty": "3.0000",
                     "price": "10.0000",
                     "price_total": "30.0000"
                 }
 {
                     "product_id": "a26f866b-1465-11e5-80cb-a01d4897e532",
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e532/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e532/",
                     "qty": "3.0000",
                     "price": "1.0000",
                     "price_total": "3.0000"
