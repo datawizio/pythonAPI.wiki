@@ -226,12 +226,12 @@ Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
             "document_id": "11114",
-            "url": "http://api_local_db.test.datawiz.io/api/v1/purchase-documents/11114/",
+            "url": "http://api.datawiz.io/api/v1/purchase-documents/11114/",
             "document_number": "",
             "shop_id": "675",
-            "shop_url": "http://api_local_db.test.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
+            "shop_url": "http://api.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
             "supplier_id": "2",
-            "supplier_url": "http://api_local_db.test.datawiz.io/api/v1/suppliers/supplier-1/",
+            "supplier_url": "http://api.datawiz.io/api/v1/suppliers/supplier-1/",
             "items_qty": "2.0000",
             "receive_date": "2016-07-01T00:00:00",
             "responsible": "",
@@ -241,7 +241,7 @@ Allow: GET, HEAD, OPTIONS
             "products": [
                 {
                     "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "2.0000",
                     "price": "10.0000",
                     "price_total": "20.0000"
@@ -250,12 +250,12 @@ Allow: GET, HEAD, OPTIONS
         },
         {
             "document_id": "11112",
-            "url": "http://api_local_db.test.datawiz.io/api/v1/purchase-documents/11112/",
+            "url": "http://api.datawiz.io/api/v1/purchase-documents/11112/",
             "document_number": "",
             "shop_id": "675",
-            "shop_url": "http://api_local_db.test.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
+            "shop_url": "http://api.datawiz.io/api/v1/shops/46e08f10-cbe3-11e4-80b9-a01d4897e530/",
             "supplier_id": "2",
-            "supplier_url": "http://api_local_db.test.datawiz.io/api/v1/suppliers/supplier-1/",
+            "supplier_url": "http://api.datawiz.io/api/v1/suppliers/supplier-1/",
             "items_qty": "2.0000",
             "receive_date": "2016-07-01T00:00:00",
             "responsible": "",
@@ -265,7 +265,7 @@ Allow: GET, HEAD, OPTIONS
             "products": [
                 {
                     "product_id": null,
-                    "product_url": "http://api_local_db.test.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
+                    "product_url": "http://api.datawiz.io/api/v1/products/a26f866b-1465-11e5-80cb-a01d4897e530/",
                     "qty": "2.0000",
                     "price": "10.0000",
                     "price_total": "20.0000"
