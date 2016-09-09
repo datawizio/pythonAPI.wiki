@@ -105,25 +105,25 @@
 <td><code>products</code></td>
 <td>список</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">так</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:left">масив товарів</td>
+<td style="text-align:center">да</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:left">массив товаров</td>
 </tr>
 <tr>
 <td><code>items_qty</code></td>
 <td>число</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">так</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:left">кількість товарів</td>
+<td style="text-align:center">да</td>
+<td style="text-align:center">нет</td>
+<td style="text-align:left">количество товаров</td>
 </tr>
 <tr>
 <td><code>price_total</code></td>
 <td align="left">число</td>
 <td></td>
-<td>так</td>
-<td align="left">ні</td>
-<td>загальна вартість товарів в документі</td>
+<td>да</td>
+<td align="left">нет</td>
+<td>общая стоимость товаров в документе</td>
 </tr>
 </tbody>
 </table>
