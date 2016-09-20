@@ -1,5 +1,5 @@
-</code></pre><h2 id="17-prices-">17. Ресурс <code>/prices/</code> (<em>Список цін</em>, Колекція, Тільки для читання)</h2>
-<p><em>Список цін</em> - це список цін товарів у магазинах мережі клієнта. З допомогою ресурсу <code>/prices/</code> можна отримати доступ до списку цін на товари. А також додавати нові ціни</p>
+</code></pre><h2 id="17-prices-">17. Ресурс <code>/date-prices/</code> (<em>Список цін</em>, Колекція, Тільки для читання)</h2>
+<p><em>Список цін</em> - це список цін товарів у магазинах мережі клієнта. З допомогою ресурсу <code>/date-prices/</code> можна отримати доступ до списку цін на товари. А також додавати нові ціни</p>
 <h3 id="17-1-prices-">17.1. Структура об'єкта Prices:</h3>
 <table>
 <thead>
@@ -56,14 +56,14 @@
 </tbody>
 </table>
 <h3 id="17-2-">17.2. Доступні команди</h3>
-<p>Для управління ресурсом <code>/prices/</code> підтримуються наступні команди: </p>
+<p>Для управління ресурсом <code>/date-prices/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - завантажити інформацію по цінах</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="17-2-1-get-prices-">17.2.1. <code>GET /prices/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="17-2-1-get-prices-">17.2.1. <code>GET /date-prices/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/date-prices</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -185,9 +185,9 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="17-2-3-options-prices-">17.2.3. <code>OPTIONS /prices/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="17-2-3-options-prices-">17.2.3. <code>OPTIONS /date-prices/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/prices/</code> </p>
+<p><code>OPTIONS /api/v1/date-prices/</code> </p>
 <pre><code>HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
 Content-Type: application/json
