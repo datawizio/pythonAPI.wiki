@@ -46,7 +46,7 @@
 <td style="text-align:left">ціна без націнки</td>
 </tr>
 <tr>
-<td><code>total_price</code></td>
+<td><code>price</code></td>
 <td>число</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
@@ -105,14 +105,14 @@ Allow: GET, HEAD, OPTIONS
             &quot;product_id&quot;: &quot;6313&quot;
             &quot;date&quot;: &quot;2016-06-07&quot; 
             &quot;original_price&quot;: &quot;49.6600&quot;         
-            &quot;total_price&quot;: &quot;0.00&quot;
+            &quot;price&quot;: &quot;0.00&quot;
         }, 
         {
             &quot;shop_id&quot;: &quot;3&quot;, 
             &quot;product_id&quot;: &quot;6314&quot;
             &quot;date&quot;: &quot;2016-06-07&quot; 
             &quot;original_price&quot;: &quot;21.9000&quot;         
-            &quot;total_price&quot;: &quot;0.00&quot;
+            &quot;price&quot;: &quot;0.00&quot;
         }
     ]
 }
@@ -140,14 +140,14 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нову ціну товару. Важливі всі поля: <code>product_id</code>, <code>shop_id</code>, <code>date</code>, <code>original_price</code> і <code>total_price</code>. Послідовність полів не принципова.</p>
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нову ціну товару. Важливі всі поля: <code>product_id</code>, <code>shop_id</code>, <code>date</code>, <code>original_price</code> і <code>price</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на додавання однієї нової ціни товару: 
 <code>POST http://api.datawiz.io/api/v1/date-prices/.json</code> </p>
 <pre><code>{
     &quot;shop_id&quot;: &quot;3&quot;, 
     &quot;product_id&quot;: &quot;631&quot;
     &quot;original_price&quot;: &quot;21.9000&quot;         
-    &quot;total_price&quot;: &quot;0.00&quot;
+    &quot;price&quot;: &quot;0.00&quot;
     &quot;data&quot;: &quot;2016-06-07&quot;
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
