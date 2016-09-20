@@ -64,7 +64,7 @@
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
 <h4 id="17-2-1-get-prices-">17.2.1. <code>GET /prices/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/prices</code></p>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/date-prices</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з серверу в форматі JSON </li>
@@ -82,7 +82,7 @@
 <h5 id="-">Відповідь з серверу:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
-<p><code>GET http://api.datawiz.io/api/v1/prices/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/date-prices/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -90,14 +90,14 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Приклад колекції з 2-х елементів: 
-<code>GET http://api.datawiz.io/api/v1/prices/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/date-prices/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
     &quot;count&quot;: 11, 
-    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/prices/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/date-prices/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
@@ -127,8 +127,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="17-2-2">17.2.2 <code>POST /prices/</code> - додати одну чи декілька цін</h4>
-<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/prices/?format=json</code></p>
+<h4 id="17-2-2">17.2.2 <code>POST /date-prices/</code> - додати одну чи декілька цін</h4>
+<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/date-prices/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -142,7 +142,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нову ціну товару. Важливі всі поля: <code>product_id</code>, <code>shop_id</code>, <code>date</code>, <code>original_price</code> і <code>price</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на додавання однієї нової ціни товару: 
-<code>POST http://api.datawiz.io/api/v1/prices/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/date-prices/.json</code> </p>
 <pre><code>{
     &quot;shop_id&quot;: &quot;3&quot;, 
     &quot;product_id&quot;: &quot;631&quot;
@@ -156,7 +156,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/prices/124/
+Location: http://api.datawiz.io/api/v1/date-prices/124/
 Allow: GET, POST, HEAD, OPTIONS
 
 {
