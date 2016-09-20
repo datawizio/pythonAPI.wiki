@@ -1,5 +1,5 @@
-</code></pre><h2 id="17-prices-">17. Ресурс <code>/prices/</code> (<em>Список цен</em>, Коллекция, Только для чтения)</h2>
-<p><em>Список цен</em> - это список цен товаров магазинов сети клиента. С помощью ресурса <code>/prices/</code> можно получить доступ к списку цен на товари магазинов. А также добавлять новые цены</p>
+</code></pre><h2 id="17-prices-">17. Ресурс <code>/date-prices/</code> (<em>Список цен</em>, Коллекция, Только для чтения)</h2>
+<p><em>Список цен</em> - это список цен товаров магазинов сети клиента. С помощью ресурса <code>/date-prices/</code> можно получить доступ к списку цен на товари магазинов. А также добавлять новые цены</p>
 <h3 id="17-1-prices-">17.1. Структура объекта Prices:</h3>
 <table>
 <thead>
@@ -56,15 +56,15 @@
 </tbody>
 </table>
 <h3 id="17-2-">17.2. Доступные команды</h3>
-<p>Для управления ресурсом <code>/prices/</code> поддерживаются следующие команды: </p>
+<p>Для управления ресурсом <code>/date-prices/</code> поддерживаются следующие команды: </p>
 <ul>
 <li><code>GET</code> - получить одну страницу коллекции </li>
 <li><code>POST</code> - загрузить информацию по ценах </li>
 <li><code>OPTIONS</code> - мета-информация по структуре объекта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </li>
 </ul>
-<h4 id="17-2-1-get-prices-">17.2.1. <code>GET /prices/</code> - получить одну страницу коллекции.</h4>
-<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/prices</code></p>
+<h4 id="17-2-1-get-prices-">17.2.1. <code>GET /date-prices/</code> - получить одну страницу коллекции.</h4>
+<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/date-prices</code></p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
@@ -82,7 +82,7 @@
 <h5 id="-">Ответ с сервера:</h5>
 <p>Объект &quot;коллекция&quot; состоит из четырех полей (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Пример пустой коллекции, полученной в результате запроса: </p>
-<p><code>GET http://api.datawiz.io/api/v1/prices/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/date-prices/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -90,14 +90,14 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Пример коллекции из 2-х элементов: 
-<code>GET http://api.datawiz.io/api/v1/prices/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/date-prices/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
     &quot;count&quot;: 11, 
-    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/prices/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/date-prices/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
@@ -127,8 +127,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="17-2-2">17.2.2 <code>POST /prices/</code> - добавить один или несколько цен</h4>
-<p>Вид команды: <code>POST http://api.datawiz.io/api/v1/prices/?format=json</code></p>
+<h4 id="17-2-2">17.2.2 <code>POST /date-prices/</code> - добавить один или несколько цен</h4>
+<p>Вид команды: <code>POST http://api.datawiz.io/api/v1/date-prices/?format=json</code></p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
@@ -142,7 +142,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <h5 id="-">Данные запроса:</h5>
 <p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает новую цену товара. Важны все поля: <code>product_id</code>, <code>shop_id</code>, <code>date</code>, <code>original_price</code> і <code>price</code>. Порядок следования полей не принципиален.</p>
 <p>Пример запроса на добавление одной новой цены товара: 
-<code>POST http://api.datawiz.io/api/v1/prices/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/date-prices/.json</code> </p>
 <pre><code>{
     &quot;shop_id&quot;: &quot;3&quot;, 
     &quot;product_id&quot;: &quot;631&quot;
@@ -156,7 +156,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/prices/124/
+Location: http://api.datawiz.io/api/v1/date-prices/124/
 Allow: GET, POST, HEAD, OPTIONS
 
 {
@@ -185,9 +185,9 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="17-2-3-options-prices-">17.2.3. <code>OPTIONS /prices/</code> - мета-информация по структуре объекта</h4>
+</code></pre><h4 id="17-2-3-options-prices-">17.2.3. <code>OPTIONS /date-prices/</code> - мета-информация по структуре объекта</h4>
 <p>При выполнении данной команды возвращается такая JSON-структура: </p>
-<p><code>OPTIONS /api/v1/prices/</code> </p>
+<p><code>OPTIONS /api/v1/date-prices/</code> </p>
 <pre><code>HTTP 200 OK
 Allow: GET, POST, HEAD, OPTIONS
 Content-Type: application/json
