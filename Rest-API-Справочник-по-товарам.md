@@ -77,6 +77,14 @@
 <td>да</td>
 <td style="text-align:left">url единицы измерения</td>
 </tr>
+<tr>
+<td><code>markers</code></td>
+<td>JSON</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">нет</td>
+<td>так</td>
+<td style="text-align:left">дополнительные характеристики товара (вес, цвет, комплектация и др.)</td>
+</tr>
 </tbody>
 </table>
 <h3 id="9-2-">9.2. Доступные команды</h3>
@@ -135,6 +143,7 @@ Allow: GET, POST, HEAD, OPTIONS
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+            &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;}
         }, 
         {
             &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/1000/&quot;, 
@@ -145,6 +154,7 @@ Allow: GET, POST, HEAD, OPTIONS
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+            &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;}
         }
     ]
 }
@@ -180,6 +190,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
      &quot;name&quot;: &quot;New Product&quot;,
      &quot;category_id&quot;: &quot;232&quot;,
      &quot;unit_id&quot;: &quot;2&quot;
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-">Ответ сервера:</h5>
 <p>При корректной обработке запроса сервер возвращает код статуса 201 и статус создания обьекта. </p>
@@ -237,6 +248,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Батон обычный&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
+        &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;6 inch&quot;}
     },
     {
         &quot;product_id&quot;: &quot;TEST-PRODUCT-0015&quot;, 
@@ -244,6 +256,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Молоко 3.2%&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
+        &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;1 inch&quot;}
     },
     {
         &quot;product_id&quot;: &quot;TEST-PRODUCT-0016&quot;, 
@@ -251,6 +264,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Хлеб 1сорт&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
+        &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;4 inch&quot;}
     }
 ]
 </code></pre><h5 id="-">Ответ сервера:</h5>
@@ -358,7 +372,13 @@ Allow: GET, POST, HEAD, OPTIONS
                 &quot;type&quot;: &quot;field&quot;, 
                 &quot;required&quot;: false, 
                 &quot;read_only&quot;: true
-            }
+            },
+            &quot;markers&quot;: {
+                &quot;type&quot;: &quot;field&quot;,
+                &quot;required&quot;: false,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Markers&quot;
+            },
         }
     }
 }
@@ -441,6 +461,14 @@ Allow: GET, POST, HEAD, OPTIONS
 <td>да</td>
 <td style="text-align:left">url единицы измерения</td>
 </tr>
+<tr>
+<td><code>markers</code></td>
+<td>JSON</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">нет</td>
+<td>так</td>
+<td style="text-align:left">дополнительные характеристики товара (вес, цвет, комплектация и тд.)</td>
+</tr>
 </tbody>
 </table>
 <h3 id="10-2-">10.2. Доступные команды:</h3>
@@ -476,6 +504,7 @@ Allow: GET, POST, HEAD, OPTIONS
      &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/222/&quot;, 
      &quot;unit_id&quot;: &quot;2&quot;, 
      &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-">Сообщение об ошибке:</h5>
 <p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанным в ключе <code>detail</code>: </p>
@@ -513,6 +542,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
      &quot;name&quot;: &quot;Another Name&quot;,
      &quot;category_id&quot;: &quot;222&quot;,
      &quot;unit_id&quot;: &quot;2&quot;
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-">Ответ сервера:</h5>
 <p>При корректной обработке запроса сервер возвращает код статуса 200 и изменен объект с заполненным полем <code>url</code>. </p>
@@ -532,6 +562,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
      &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/222/&quot;, 
      &quot;unit_id&quot;: &quot;2&quot;, 
      &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-constraints-">Условия и ограничение (Constraints):</h5>
 <ul>
@@ -593,6 +624,7 @@ Allow: GET, POST, HEAD, OPTIONS
      &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/222/&quot;, 
      &quot;unit_id&quot;: &quot;2&quot;, 
      &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-constraints-">Условия и ограничение (Constraints):</h5>
 <ul>
@@ -718,6 +750,12 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
                 &quot;type&quot;: &quot;field&quot;, 
                 &quot;required&quot;: false, 
                 &quot;read_only&quot;: true
+            },
+            &quot;markers&quot;: {
+                &quot;type&quot;: &quot;field&quot;,
+                &quot;required&quot;: false,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Markers&quot;
             }
         }
     }
