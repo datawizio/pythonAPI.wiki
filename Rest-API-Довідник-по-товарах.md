@@ -143,7 +143,7 @@ Allow: GET, POST, HEAD, OPTIONS
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
-            &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;
+            &quot;markers&quot;: &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;
         }, 
         {
             &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/1000/&quot;, 
@@ -154,7 +154,7 @@ Allow: GET, POST, HEAD, OPTIONS
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
-            &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;
+            &quot;markers&quot; &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;
         }
     ]
 }
@@ -247,7 +247,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Батон звичайний&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
-        &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;6 inch&quot;
+        &quot;markers&quot; &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;6 inch&quot;
     },
     {
         &quot;product_id&quot;: &quot;TEST-PRODUCT-0015&quot;, 
@@ -255,7 +255,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Молоко 3.2%&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
-        &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;1 inch&quot;
+        &quot;markers&quot; &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;1 inch&quot;
     },
     {
         &quot;product_id&quot;: &quot;TEST-PRODUCT-0016&quot;, 
@@ -263,7 +263,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Хліб 1сорт&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
-        &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;4 inch&quot;
+        &quot;markers&quot; &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;4 inch&quot;
     }
 ]
 </code></pre><h5 id="-">Відповідь сервера:</h5>
