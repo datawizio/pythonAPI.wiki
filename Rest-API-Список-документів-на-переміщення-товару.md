@@ -55,7 +55,7 @@
 </tr>
 <tr>
 <td><code>sender_shop_id</code></td>
-<td>URL</td>
+<td>рядок</td>
 <td style="text-align:center">50</td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">ні</td>
