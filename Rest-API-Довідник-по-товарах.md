@@ -79,8 +79,8 @@
 </tr>
 <tr>
 <td><code>markers</code></td>
-<td>поле</td>
-<td style="text-align:center">ні</td>
+<td>JSON</td>
+<td style="text-align:center"></td>
 <td style="text-align:center">ні</td>
 <td>так</td>
 <td style="text-align:left">додаткові характеристики товару (вага, колір, комплектація і тд.)</td>
@@ -137,24 +137,24 @@ Allow: GET, POST, HEAD, OPTIONS
         {
             &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/proba/&quot;, 
             &quot;product_id&quot;: &quot;proba&quot;, 
-            &quot;barcode&quot;: &quot;null&quot;, 
+            &quot;barcode&quot;: null, 
             &quot;name&quot;: &quot;\&quot;La Festa\&quot; Капучіно GV 12,5*10*8шт (нат/розч) (вершки&quot;, 
             &quot;category_id&quot;: &quot;2&quot;, 
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
-            &quot;markers&quot;: &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;
+            &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;}
         }, 
         {
             &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/1000/&quot;, 
             &quot;product_id&quot;: &quot;1000&quot;, 
-            &quot;barcode&quot;: &quot;null&quot;, 
+            &quot;barcode&quot;: null, 
             &quot;name&quot;: &quot;\&quot;La Festa\&quot; Капучіно GV 12,5х10х8шт (нат/розч) горіх&quot; 
             &quot;category_id&quot;: &quot;2&quot;, 
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
-            &quot;markers&quot; &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;
+            &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;}
         }
     ]
 }
@@ -186,10 +186,11 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <code>POST http://api.datawiz.io/api/v1/products/.json</code> </p>
 <pre><code>{
      &quot;product_id&quot;: &quot;123456-TEST&quot;, 
-     &quot;barcode&quot;: &quot;null&quot;, 
+     &quot;barcode&quot;: null, 
      &quot;name&quot;: &quot;New Product&quot;,
      &quot;category_id&quot;: &quot;232&quot;,
-     &quot;unit_id&quot;: &quot;2&quot;
+     &quot;unit_id&quot;: &quot;2&quot;,
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
@@ -247,7 +248,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Батон звичайний&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
-        &quot;markers&quot; &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;6 inch&quot;
+        &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;6 inch&quot;}
     },
     {
         &quot;product_id&quot;: &quot;TEST-PRODUCT-0015&quot;, 
@@ -255,7 +256,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Молоко 3.2%&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
-        &quot;markers&quot; &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;1 inch&quot;
+        &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;1 inch&quot;}
     },
     {
         &quot;product_id&quot;: &quot;TEST-PRODUCT-0016&quot;, 
@@ -263,7 +264,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;name&quot;: &quot;Хліб 1сорт&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
         &quot;unit_id&quot;: &quot;2&quot;
-        &quot;markers&quot; &quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;4 inch&quot;
+        &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;4 inch&quot;}
     }
 ]
 </code></pre><h5 id="-">Відповідь сервера:</h5>
@@ -284,6 +285,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li>Не можна додати на сервер об'єкт, якщо не існує категорії із вказаним ідентифікатором <code>category_id</code></li>
 <li>Не можна додати на сервер об'єкт, якщо не існує одиниці виміру із вказаним ідентифікатором <code>unit_id</code></li>
 <li>Поле <code>name</code> не може бути порожнім.</li>
+<li>В полі markers не допускається використання вкладених структур (масивів і вкладених об`єктів)</li>
 </ul>
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним у позиції об'єкта, в якому відбулась помилка, навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
@@ -295,13 +297,11 @@ Vary: Accept
 Allow: GET, POST, HEAD, OPTIONS
 
 [
-    {}, 
     {
         &quot;category_id&quot;: [
             &quot;Category with id=322 does not exist&quot;
         ]
-    }, 
-    {}
+    }
 ]
 </code></pre><p>Як бачимо, помилка відбулась у другому об'єкті, в полі <code>category_id</code>. Тут вказана і причина помилки.</p>
 <h4 id="10-2-4-options-products-">9.2.4. <code>OPTIONS /products/</code> - мета-інформація по структурі об'єкта</h4>
@@ -460,6 +460,14 @@ Allow: GET, POST, HEAD, OPTIONS
 <td>так</td>
 <td style="text-align:left">url одиниць виміру</td>
 </tr>
+<tr>
+<td><code>markers</code></td>
+<td>JSON</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">ні</td>
+<td>так</td>
+<td style="text-align:left">додаткові характеристики товару (вага, колір, комплектація і тд.)</td>
+</tr>
 </tbody>
 </table>
 <h3 id="10-2-">10.2. Доступні команди:</h3>
@@ -494,7 +502,8 @@ Allow: GET, POST, HEAD, OPTIONS
      &quot;category_id&quot;: &quot;222&quot;,
      &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/222/&quot;, 
      &quot;unit_id&quot;: &quot;2&quot;, 
-     &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+     &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;,
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним в ключі <code>detail</code>: </p>
@@ -531,7 +540,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
      &quot;barcode&quot;: &quot;null&quot;,
      &quot;name&quot;: &quot;Another Name&quot;,
      &quot;category_id&quot;: &quot;222&quot;,
-     &quot;unit_id&quot;: &quot;2&quot;
+     &quot;unit_id&quot;: &quot;2&quot;,
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 200 і змінений об'єкт із заповненим полем <code>url</code>. </p>
@@ -550,7 +560,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
      &quot;category_id&quot;: &quot;222&quot;, 
      &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/222/&quot;, 
      &quot;unit_id&quot;: &quot;2&quot;, 
-     &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+     &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;,
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-constraints-">Умови та обмеження (Constraints):</h5>
 <ul>
@@ -612,6 +623,7 @@ Allow: GET, POST, HEAD, OPTIONS
      &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/222/&quot;, 
      &quot;unit_id&quot;: &quot;2&quot;, 
      &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+     &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-constraints-">Умови та обмеження (Constraints):</h5>
 <ul>
@@ -737,6 +749,12 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
                 &quot;type&quot;: &quot;field&quot;, 
                 &quot;required&quot;: false, 
                 &quot;read_only&quot;: true
+            },
+            &quot;markers&quot;: {
+                &quot;type&quot;: &quot;field&quot;,
+                &quot;required&quot;: false,
+                &quot;read_only&quot;: false,
+                &quot;label&quot;: &quot;Markers&quot;
             }
         }
     }
