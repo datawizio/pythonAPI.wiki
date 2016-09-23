@@ -35,7 +35,7 @@
 <td style="text-align:center">200</td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">ідентифікатор замовлення</td>
+<td style="text-align:left">ідентифікатор чека</td>
 </tr>
 <tr>
 <td><code>shop_id</code></td>
@@ -108,6 +108,14 @@
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
 <td style="text-align:left">масив товарів</td>
+</tr>
+<tr>
+<td><code>identifier</code></td>
+<td>список</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">так</td>
+<td style="text-align:center">ні</td>
+<td style="text-align:left">ідентифікатор документу повернення</td>
 </tr>
 </tbody>
 </table>
