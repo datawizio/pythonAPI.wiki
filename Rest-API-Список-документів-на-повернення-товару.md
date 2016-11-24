@@ -110,7 +110,7 @@
 <td style="text-align:left">масив товарів</td>
 </tr>
 <tr>
-<td><code>identifier</code></td>
+<td><code>refund_id</code></td>
 <td>список</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
