@@ -35,6 +35,7 @@ If only one parameter has been set, then the first or the last day of shop exist
 
 
 **Returns:**
+
 if `view_type: raw`, than formed table:
 
 <table>
