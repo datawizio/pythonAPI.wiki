@@ -37,7 +37,7 @@ characteristics that will be used for receiving selection results.
 ```
 type of column name.
 
-<p><li><code>view_type: raw, represent</code></li></p>
+`view_type: raw, represent`
 format of table representation.
 
 
