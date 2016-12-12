@@ -13,7 +13,7 @@
 <p>If the interval <code> [date_from, date_to]</code> has not been set, all the time of the shop existence will be used for selection.</p>
 <p>If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p>
 <p><code>interval: str,{"days","months","weeks","years", default: "days" }</code> depending on the parameter, the results will be grouped by days, weeks, months or years.</p>
-<p><li><code>by: str,</li></code></p>
+<p><li><code>by: str, list</li></code></p>
 <pre>                     <code>{"turnover":</code> turnover,
                      <code>"qty":</code> quantity of sold products,
                      <code>"receipts_qty":</code> quantity of receipts,
@@ -33,8 +33,47 @@ characteristics that will be used for receiving selection results.
             "id": &#60;category_id&#62; for names of columns,
             "both": &#60;category_id&#62;_&#60;category_name&#62; for names of columns,
             default: "name".</code></pre>
-<p><b>Returns:</b></p>
-<p>returns object 'DataFrame' with selection results</p>
+<p><li><code>view_type: raw, represent</code></li></p>
+формат представлення таблиці.
+
+
+**Returns:**
+
+if `view_type: raw`, than formed table:
+
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+
+if `view_type: represent`, than formed table:
+
 <table>
     <tr>
         <td></td>
@@ -61,7 +100,9 @@ characteristics that will be used for receiving selection results.
         <td>by</td>
  </tr>
 </table>
-<p><b>Examples:</b></p>
+
+**Examples:**
+
 <pre><code>dw = datawiz.DW()</code>
 dw.get_products_sale(products = [2833024, 2286946, 'sum'],by='turnover',</code>
                               shops = [305, 306, 318, 321], 
