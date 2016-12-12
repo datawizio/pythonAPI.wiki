@@ -1,19 +1,23 @@
 <h3>DW.get_categories_stock - returns information about stock grouped by categories</h3>
 
-<p><b>Parameters</b></p>   
-<li><code>categories: int, list</code>
-<p>id of the category or a list of ids that will be used for selection</p></li>
-<li><code>shops: int, list</code>
-<p>id of the shop or a list of ids that will be used for selection</p></li>
-<li><code>date_from: datetime, str {%Y-%m-%d}</code>
-<p>starting date of selection</p></li>
-<li><code>date_to: datetime, str {%Y-%m-%d}</code>
-<p>ending date of selection.</p></li>
+**Parameters**  
+* `categories: int, list`
+id of the category or a list of ids that will be used for selection
+
+* `shops: int, list`
+id of the shop or a list of ids that will be used for selection
+
+* `date_from: datetime, str {%Y-%m-%d}`
+starting date of selection
+
+* `date_to: datetime, str {%Y-%m-%d}`
+ending date of selection.
 
 If only `date_to` is set, then only `date_to` will be used for selection  
 
-If only `date_from` is set, then `date_from` will be used for starting of selection   
-`by: str,`
+If only `date_from` is set, then `date_from` will be used for starting of selection
+   
+`by: str, list`
 ```
         {'qty': Quantity of products on the balance,
          'stock_value': self cost of products on the balance},
@@ -30,10 +34,8 @@ characteristics that will be used for receiving selection results.
 ```
 type of column name 
 
-
-
-
-<p><b>Returns</b></p>   
+**Returns**
+ 
 Returns object 'DataFrame' in the format 
 <table>
 <tr><td></td><td>category1</td><td>category2</td><td>...categoryN</td></tr>
