@@ -22,7 +22,7 @@
 <p><code>"sold_product_value"</code>: собівартість проданих товарів,</p>
 <p><code>"receipts_qty"</code>: кількість чеків,</p>
 <code>default:"turnover"}</code>: 
-<p>поле, по якому хочемо отримати результат вибірки.</p>
+<p>поле або поля, по яких хочемо отримати результат вибірки.</p>
 </ul>
 
 <li><code>show:str,</li></code>
