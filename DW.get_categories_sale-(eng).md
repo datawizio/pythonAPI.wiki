@@ -15,7 +15,7 @@
 If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p></i>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
 <p>     depending on the parameter, the results will be grouped by days, weeks, months or years.
-<li><code>by: str,</li></code>
+<li><code>by: str, list</li></code>
 <ul><p><code>{"turnover"</code>: turnover,</p>
 <p><code>"qty"</code>: quantity of sold products,</p>
 <p><code>"profit"</code>: profit,</p>
@@ -30,8 +30,46 @@ If only one parameter has been set, then the first or the last day of shop exist
 <p><code> "id"&#60;:category_id&#62;</code> for names of columns,</p>
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code> for names of columns,</p>
 <p><code> default:"name"</code></p></ul>
-<p><b> Returns:</b>
-<p>Returns object 'DataFrame' with selection results .
+<p><li><code>view_type: raw, represent</code></li></p>
+формат представлення таблиці.
+
+
+**Returns:**
+if `view_type: raw`, than formed table:
+
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+
+if `view_type: represent`, than formed table:
+
 <div><table>
     <tr>
         <td></td>
