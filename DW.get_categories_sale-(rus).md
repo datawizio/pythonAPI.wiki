@@ -19,7 +19,7 @@
 <p><code>"qty"</code>: количество проданных товаров,</p>
 <p><code>"profit"</code>: прибыль,</p>
 <p><code>"sold_product_value"</code>: себестоимость проданных товаров,</p>
-<p><code>"receipts_qty"</code>: количество чеков</p>,
+<p><code>"receipts_qty"</code>: количество чеков,</p>
 <code>default:"turnover"}</code>: 
 <p>поле, по которому хотим получить результат выборки.</p>
 </ul>
