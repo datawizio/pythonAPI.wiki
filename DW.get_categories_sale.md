@@ -63,8 +63,7 @@
         <td>by</td>
         <td>by</td>
  </tr>
-</table>
-            </pre>
+</table>       </pre>
 <p>якщо view_type: represent, то формує таку таблицю:</p>
 <table>
     <tr>
