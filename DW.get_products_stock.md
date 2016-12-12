@@ -9,8 +9,8 @@
 <li><code>date_to: datetime, str {%Y-%m-%d}</code><p>кінцева дата вибірки.</li></p>
 </ul>
 <p>Якщо заданий тільки `date_to`, вибірка буде проводитись тільки для `date_to`.</p>
-<p>Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`</p>
-`by: str,`
+<p>Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`.</p>
+`by: str, list`
 ```
         {'qty': Кількість товарів на залишку,
          'stock_value': собівартість товарів на залишку},
@@ -25,13 +25,45 @@
                      <product_name> для назв колонок,
                      default: "id" }
 ```
-<p>тип імені колонок.</p>
+тип імені колонок.
 
+`view_type: raw, represent`
+формат представлення таблиці.
 
+<p><b>Returns:</b></p>
+<p>якщо view_type: raw, то формує наступну таблицю:</p>
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+<p>якщо view_type: represent, то формує таку таблицю:</p>
 
-
-<p><b>Returns</b></p>
-Повертає об’єкт DataFrame в форматі:
 <table>
 <tr><td></td><td>product1</td><td>product2</td><td>...productN</td></tr>
 <tr><td>date1</td><td>by</td><td>by</td><td>by</td></tr>
