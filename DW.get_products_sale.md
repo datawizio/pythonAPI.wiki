@@ -36,7 +36,11 @@
 
 <p><li><code>view_type: raw, represent</code></li></p>
 
-<pre><p>перетворює сирі дані, які поступають в API в табличний формат</p>
+<pre><p>формує дані в таблицю</p></pre>
+
+
+<p><b>Returns:</b></p>
+<pre><p>якщо view_type: raw, то формує наступну таблицю</p>
 <table>
     <tr>
         <td></td>
@@ -68,9 +72,6 @@
  </tr>
 </table>
             </pre>
-
-
-<p><b>Returns:</b></p>
 <p>повертає об’єкт DataFrame з результатами вибірки</p>
 <table>
     <tr>
