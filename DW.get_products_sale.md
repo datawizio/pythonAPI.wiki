@@ -35,7 +35,7 @@
             default: "name".</code></pre>
 
 <p><li><code>view_type: raw, represent</code></li></p>
-формує дані в таблицю
+формат даних - таблиця.
 
 
 <p><b>Returns:</b></p>
