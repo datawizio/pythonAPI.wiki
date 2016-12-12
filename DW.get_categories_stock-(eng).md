@@ -24,6 +24,7 @@ If only `date_from` is set, then `date_from` will be used for starting of select
           default: "qty"   
 ```
 characteristics that will be used for receiving selection results.   
+
 `show: str,`
 ```
                     {"name": <category_name> for names of columns,
@@ -33,6 +34,7 @@ characteristics that will be used for receiving selection results.
                      default: "id" }
 ```
 type of column name 
+
 `view_type: raw, represent`
 format of table representation.
 
