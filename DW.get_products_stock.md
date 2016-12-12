@@ -1,15 +1,19 @@
 <h3>DW.get_products_stock - повертає інформацію по залишках товарів.</h3>
 
-<p><b>Parameters</b></p>
-<ul>
-<li><code>categories: int, list</code><p>id категорії або список з id, по яких буде робитися вибірка</li></p>
-<li><code>products: int, list</code><p>id товару або список з id, по яких буде робитися вибірка</li></p>
-<li><code>shops: int, list</code><p>id магазину або список з id, по яких буде робитися вибірка</li></p>
-<li><code>date_from: datetime, str {%Y-%m-%d}</code><p>початкова дата вибірки</li></p>
-<li><code>date_to: datetime, str {%Y-%m-%d}</code><p>кінцева дата вибірки.</li></p>
-</ul>
-<p>Якщо заданий тільки `date_to`, вибірка буде проводитись тільки для `date_to`.</p>
-<p>Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`.</p>
+** Parameters**
+* `categories: int, list` id категорії або список з id, по яких буде робитися вибірка
+
+* `products: int, list` id товару або список з id, по яких буде робитися вибірка
+
+* `shops: int, list` id магазину або список з id, по яких буде робитися вибірка
+
+* `date_from: datetime, str {%Y-%m-%d}` початкова дата вибірки
+
+* `date_to: datetime, str {%Y-%m-%d}` кінцева дата вибірки.
+
+Якщо заданий тільки `date_to`, вибірка буде проводитись тільки для `date_to`.
+Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`.
+
 `by: str, list`
 ```
         {'qty': Кількість товарів на залишку,
