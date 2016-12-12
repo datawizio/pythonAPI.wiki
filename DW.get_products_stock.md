@@ -1,6 +1,6 @@
 <h3>DW.get_products_stock - повертає інформацію по залишках товарів.</h3>
 
-** Parameters**
+**Parameters**
 * `categories: int, list` id категорії або список з id, по яких буде робитися вибірка
 
 * `products: int, list` id товару або список з id, по яких буде робитися вибірка
@@ -34,7 +34,7 @@
 `view_type: raw, represent`
 формат представлення таблиці.
 
-** Returns:**
+**Returns:**
 якщо `view_type: raw`, то формує наступну таблицю:
 
 <table>
