@@ -12,7 +12,7 @@
 
 Если задан только `date_to`, выборка будет проводиться только для `date_to`   
 Если задан только `date_from`, выборка будет проводиться начиная с `date_from`   
-`by: str,`
+`by: str, list`
 ```
         {'qty': Количество товаров на остатке,
          'stock_value': себестоимость товаров на остатке},
@@ -30,10 +30,45 @@
 тип имени колонок
 
 
+<p><li><code>view_type: raw, represent</code></li></p>
+формат представления таблицы.
 
+**Returns:**
 
-<p><b>Returns</b></p>  
-Возвращает объект DataFrame в формате
+если `view_type: raw`, тогда формируется следующая таблица:
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+
+если `view_type: represent`, тогда формируется такая таблица:
+
 <table>
 <tr><td></td><td>category1</td><td>category2</td><td>...categoryN</td></tr>
 <tr><td>date1</td><td>by</td><td>by</td><td>by</td></tr>
