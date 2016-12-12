@@ -31,11 +31,45 @@
 ````
 <p>тип имени колонок.</p></li>
 
+<p><li><code>view_type: raw, represent</code></li></p>
+формат представления таблицы.
 
+**Returns:**
 
+если `view_type: raw`, тогда формируется следующая таблица:
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
 
-<p><b>Returns</b></p>   
-Возвращает объект DataFrame в формате
+если `view_type: represent`, тогда формируется такая таблица:
+
 <table>
 <tr><td></td><td>product1</td><td>product2</td><td>...productN</td></tr>
 <tr><td>date1</td><td>by</td><td>by</td><td>by</td></tr>
