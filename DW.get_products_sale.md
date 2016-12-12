@@ -49,14 +49,14 @@
         <td>...N</td>
     </tr>
     <tr>
-        <td>01.01</td>
+        <td>1</td>
         <td>by</td>
         <td>by</td>
         <td>by</td>
         <td>by</td>
     </tr>
     <tr>
-        <td>02.01</td>
+        <td>2</td>
         <td>by</td>
         <td>by</td>
         <td>by</td>
