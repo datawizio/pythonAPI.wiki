@@ -38,9 +38,9 @@
 формат представлення таблиці.
 
 
-<p><b>Returns:</b></p>
-<p>якщо view_type: raw, то формує наступну таблицю:</p>
-<pre><table>
+**Returns:**
+якщо `view_type: raw`, то формує наступну таблицю:
+<table>
     <tr>
         <td></td>
         <td>date</td>
@@ -70,8 +70,8 @@
         <td>by</td>
  </tr>
 </table>
-            </pre>
-<p>якщо view_type: represent, то формує таку таблицю:</p>
+
+якщо `view_type: represent`, то формує таку таблицю:
 <table>
     <tr>
         <td></td>
@@ -98,7 +98,7 @@
         <td>by</td>
  </tr>
 </table>
-<p><b>Examples:</b></p>
+**Examples:**
 <pre><code>dw = datawiz.DW()</code>
 dw.get_products_sale(products = [2833024, 2286946, 'sum'],by='turnover',</code>
                               shops = [305, 306, 318, 321], 
