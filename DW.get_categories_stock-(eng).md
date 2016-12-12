@@ -33,10 +33,46 @@ characteristics that will be used for receiving selection results.
                      default: "id" }
 ```
 type of column name 
+`view_type: raw, represent`
+format of table representation.
 
-**Returns**
+**Returns:**
+
+if `view_type: raw`, than formed table:
+
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+
+if `view_type: represent`, than formed table:
  
-Returns object 'DataFrame' in the format 
 <table>
 <tr><td></td><td>category1</td><td>category2</td><td>...categoryN</td></tr>
 <tr><td>date1</td><td>by</td><td>by</td><td>by</td></tr>
