@@ -19,6 +19,7 @@ ending date of selection.
 
 If only `date_to` is set, then only  `date_to` will be used for selection.
 If only `date_from` is set, then `date_from` will be used for starting of selection
+
 `by: str, list`
 ```
         {'qty': Quantity of products on the balance,
