@@ -29,8 +29,44 @@
 <p><code> "id"&#60;:category_id&#62;</code> для названий колонок,</p>
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code> для названий колонок,</p>
 <p><code> default:"name"</code></p></ul>
-<p><b> Returns:</b></p>
-<p>Возвращает объект DataFrame с результатами выборки.
+<p><li><code>view_type: raw, represent</code></li></p>
+формат представления таблицы.
+
+**Returns:**
+
+если `view_type: raw`, тогда формируется следующая таблица:
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+
+если `view_type: represent`, тогда формируется такая таблица:
 <div><table>
     <tr>
         <td></td>
