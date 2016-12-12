@@ -35,13 +35,12 @@
             default: "name".</code></pre>
 
 <p><li><code>view_type: raw, represent</code></li></p>
-
-<pre><p>формує дані в таблицю</p></pre>
+формує дані в таблицю
 
 
 <p><b>Returns:</b></p>
-<pre><p>якщо view_type: raw, то формує наступну таблицю</p>
-<table>
+<p>якщо view_type: raw, то формує наступну таблицю</p>
+<pre><table>
     <tr>
         <td></td>
         <td>date</td>
