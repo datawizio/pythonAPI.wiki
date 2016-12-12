@@ -13,7 +13,7 @@
 <p>Если промежуток<code> [date_from, date_to]</code> не задан, выборка будет за все время существования магазина.</p>
 <p>Если же задан только один из параметров, то вместо него будет использовано первый или последний день существования магазина.</p>
 <p><code>interval: str,{"days","months","weeks","years", default: "days" }</code> в зависимости от параметра, результат будет сгруппированный по дням, неделям, месяцам или годам.</p>
-<p><li><code>by: str,</li></code></p>
+<p><li><code>by: str, list</li></code></p>
 <pre>                     <code>{"turnover":</code> оборот,
                      <code>"qty":</code> количество проданных товаров,
                      <code>"receipts_qty":</code> количество чеков,
@@ -33,8 +33,44 @@
             "id": &#60;category_id&#62; для названий колонок,
             "both": &#60;category_id&#62;_&#60;category_name&#62; для названий колонок,
             default: "name".</code></pre>
-<p><b>Returns:</b></p>
-<p>возвращает объект DataFrame с результатами выборки</p>
+<p><li><code>view_type: raw, represent</code></li></p>
+формат представления таблицы.
+
+
+**Returns:**
+если `view_type: raw`, тогда формируется следующая таблица:
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+
+если `view_type: represent`, тогда формируется такая таблица:
 <table>
     <tr>
         <td></td>
