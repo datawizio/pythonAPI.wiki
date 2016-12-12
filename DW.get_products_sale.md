@@ -35,11 +35,11 @@
             default: "name".</code></pre>
 
 <p><li><code>view_type: raw, represent</code></li></p>
-формат даних - таблиця.
+формат представлення таблиці.
 
 
 <p><b>Returns:</b></p>
-<p>якщо view_type: raw, то формує наступну таблицю</p>
+<p>якщо view_type: raw, то формує наступну таблицю:</p>
 <pre><table>
     <tr>
         <td></td>
@@ -71,7 +71,7 @@
  </tr>
 </table>
             </pre>
-<p>повертає об’єкт DataFrame з результатами вибірки</p>
+<p>якщо view_type: represent, то формує таку таблицю:</p>
 <table>
     <tr>
         <td></td>
