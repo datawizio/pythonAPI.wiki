@@ -34,7 +34,7 @@ characteristics that will be used for receiving selection results.
             "both": &#60;category_id&#62;_&#60;category_name&#62; for names of columns,
             default: "name".</code></pre>
 <p><li><code>view_type: raw, represent</code></li></p>
-формат представлення таблиці.
+format of table representation.
 
 
 **Returns:**
