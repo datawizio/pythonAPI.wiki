@@ -15,12 +15,12 @@
 Якщо ж заданий тільки один з параметрів, то замість нього буде використано перший або останій день існування магазину.</p></i>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
 <p>     залежно від параметра, результат буде згруповано по днях, тижнях, місяцях, або роках.
-<li><code>by: str,</li></code>
+<li><code>by: str, list</li></code>
 <ul><p><code>{"turnover"</code>: оборот,</p>
 <p><code>"qty"</code>: кількість проданих товарів,</p>
 <p><code>"profit"</code>: прибуток,</p>
 <p><code>"sold_product_value"</code>: собівартість проданих товарів,</p>
-<p><code>"receipts_qty"</code>: кількість чеків</p>,
+<p><code>"receipts_qty"</code>: кількість чеків,</p>
 <code>default:"turnover"}</code>: 
 <p>поле, по якому хочемо отримати результат вибірки.</p>
 </ul>
@@ -30,9 +30,43 @@
 <p><code> "id"&#60;:category_id&#62;</code> для назв колонок,</p>
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code> для назв колонок,</p>
 <p><code> default:"name"</code></p></ul>
-<p><b> Returns:</b>
-<p>Повертає об’єкт DataFrame з результатами вибірки.
-<div><table>
+<p><li><code>view_type: raw, represent</code></li></p>
+формат представлення таблиці.
+<p><b>Returns:</b></p>
+<p>якщо view_type: raw, то формує наступну таблицю:</p>
+<pre><table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>qty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+            </pre>
+<p>якщо view_type: represent, то формує таку таблицю:</p>
+<table>
     <tr>
         <td></td>
         <td>category 1</td>
