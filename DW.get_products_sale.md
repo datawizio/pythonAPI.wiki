@@ -42,7 +42,7 @@
         <td></td>
         <td>date</td>
         <td>product</td>
-        <td>gty</td>
+        <td>qty</td>
         <td>...N</td>
     </tr>
     <tr>
