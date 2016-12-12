@@ -35,7 +35,7 @@
 формат представлення таблиці.
 
 <p><b>Returns:</b></p>
-<p>якщо view_type: raw, то формує наступну таблицю:</p>
+<p>якщо `view_type: raw`, то формує наступну таблицю:</p>
 <table>
     <tr>
         <td></td>
@@ -66,7 +66,7 @@
         <td>by</td>
  </tr>
 </table>
-<p>якщо view_type: represent, то формує таку таблицю:</p>
+<p>якщо `view_type: represent`, то формує таку таблицю:</p>
 
 <table>
 <tr><td></td><td>product1</td><td>product2</td><td>...productN</td></tr>
