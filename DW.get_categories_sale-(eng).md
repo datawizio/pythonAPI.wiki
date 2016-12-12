@@ -31,7 +31,7 @@ If only one parameter has been set, then the first or the last day of shop exist
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code> for names of columns,</p>
 <p><code> default:"name"</code></p></ul>
 <p><li><code>view_type: raw, represent</code></li></p>
-формат представлення таблиці.
+format of table represantation.
 
 
 **Returns:**
