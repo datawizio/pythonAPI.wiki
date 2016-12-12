@@ -32,7 +32,7 @@
 
 
 <p><b>Returns:</b></p>
-<p>якщо view_type: raw, то формує наступну таблицю:</p>
+<p>якщо `view_type: raw`, то формує наступну таблицю:</p>
 <table>
     <tr>
         <td></td>
@@ -64,7 +64,7 @@
  </tr>
 </table>
 
-<p>якщо view_type: represent, то формує таку таблицю:</p>
+<p>якщо `view_type: represent`, то формує таку таблицю:</p>
 <table>
 <tr><td></td><td>category1</td><td>category2</td><td>...categoryN</td></tr>
 <tr><td>date1</td><td>by</td><td>by</td><td>by</td></tr>
