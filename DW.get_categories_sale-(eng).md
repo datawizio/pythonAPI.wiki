@@ -20,7 +20,7 @@ If only one parameter has been set, then the first or the last day of shop exist
 <p><code>"qty"</code>: quantity of sold products,</p>
 <p><code>"profit"</code>: profit,</p>
 <p><code>"sold_product_value"</code>: self cost of sold products,</p>
-<p><code>"receipts_qty"</code>: quantity of receipts</p>,
+<p><code>"receipts_qty"</code>: quantity of receipts,</p>
 <code>default:"turnover"}</code>: 
 <p>characteristics that will be used for receiving results of selection.</p>
 </ul>
