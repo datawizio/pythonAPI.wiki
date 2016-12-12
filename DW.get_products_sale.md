@@ -33,6 +33,43 @@
             "id": &#60;category_id&#62; для назв колонок,
             "both": &#60;category_id&#62;_&#60;category_name&#62; для назв колонок,
             default: "name".</code></pre>
+
+<p><li><code>view_type: raw, represent</code></li></p>
+
+<pre><p>перетворює сирі дані, які поступають в API в табличний формат</p>
+<table>
+    <tr>
+        <td></td>
+        <td>date</td>
+        <td>product</td>
+        <td>gty</td>
+        <td>...N</td>
+    </tr>
+    <tr>
+        <td>01.01</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>02.01</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+    </tr>
+    <tr>
+        <td>...N</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+        <td>by</td>
+ </tr>
+</table>
+            </pre>
+
+
 <p><b>Returns:</b></p>
 <p>повертає об’єкт DataFrame з результатами вибірки</p>
 <table>
