@@ -42,7 +42,7 @@ if `view_type: raw`, than formed table:
     <tr>
         <td></td>
         <td>date</td>
-        <td>product</td>
+        <td>category</td>
         <td>qty</td>
         <td>...N</td>
     </tr>
