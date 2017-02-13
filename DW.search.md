@@ -4,7 +4,7 @@
 <p>Пошуковий запит.</p></li>
 <p><li><code>level: int</code></p>
 <p>фільтрування по рівню категорії (тільки для <code>by="category"</code>).</p></li>
-<p><li><code>by: str, {"category", "product",
+<p><li><code>by: str, {"category", "product", "both",
                    default: "product"}</code></p>
 
 <p>Пошук по категоріях або по товарах. Якщо пошуковий запит не заданий, будуть повернені всі категорії (у випадку коли <code>by=category</code>)</p></li>
