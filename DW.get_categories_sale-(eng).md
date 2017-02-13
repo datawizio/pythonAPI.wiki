@@ -10,9 +10,8 @@
 <li><code>weekday: int {monday - 0, sunday - 6}</code> <p>day of the week that will be used for selection.</li>
 <li><code>date_from: datetime, str {%Y-%m-%d}</code> <p> starting date of selection.</li>
 <li><code>date_to: datetime, str {%Y-%m-%d}</code> <p> ending date of selection.</li>
-
-<p><i>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for selection.
-If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p></i>
+<p> If the interval <code> [date_from, date_to]</code> has not been set, last 30 days will be used for selection.</p>
+<p> If only one parameter has been set, then 30 days from selected parameter will be used for selection.</p>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
 <p>     depending on the parameter, the results will be grouped by days, weeks, months or years.
 <li><code>by: str, list</li></code>
@@ -106,4 +105,4 @@ dw.get_categories_sale(categories = [50599, 50600, "sum"],
 						date_to = datetime.date(2015, 9, 9)
 						interval = datawiz.WEEKS)
 </code></pre>
-<p>Returns turnover data for categories with id [50599, 50600], from 9-8-2015 till 9-9-2015 for shops [305, 306, 318, 321], grouped by weeks.</p>
+Returns turnover data for categories with id [50599, 50600], from 9-8-2015 till 9-9-2015 for shops [305, 306, 318, 321], grouped by weeks.
