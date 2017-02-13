@@ -22,9 +22,9 @@ If only `date_from` is set, then `date_from` will be used for starting of select
 
 `by: str, list`
 ```
-        {'qty': Quantity of products on the balance,
+        {'stock_qty': Quantity of products on the balance,
          'stock_value': self-cost  products on the balance},
-          default: "qty"   
+          default: "stock_qty"   
 ```
 characteristics that will be used for receiving selection results.   
 `show: str,`
@@ -50,7 +50,7 @@ if `view_type: raw`, than formed table:
         <td></td>
         <td>date</td>
         <td>product</td>
-        <td>qty</td>
+        <td>stock_qty</td>
         <td>...N</td>
     </tr>
     <tr>
