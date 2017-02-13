@@ -105,4 +105,5 @@ dw.get_categories_sale(categories = [50599, 50600, "sum"],
 						date_to = datetime.date(2015, 9, 9)
 						interval = datawiz.WEEKS)
 </code></pre>
+
 Returns turnover data for categories with id [50599, 50600], from 9-8-2015 till 9-9-2015 for shops [305, 306, 318, 321], grouped by weeks.
