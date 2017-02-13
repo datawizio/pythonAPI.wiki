@@ -12,9 +12,9 @@
 Якщо заданий тільки `date_from`, вибірка буде проводитися починаючи з `date_from`   
 `by: str, list`
 ```
-        {'qty': Кількість товарів на залишку,
+        {'stock_qty': Кількість товарів на залишку,
          'stock_value': собівартість товарів на залишку},
-          default: "qty"   
+          default: "stock_qty"   
 ```
 поле або поля, по яких хочемо отримати результат вибірки.   
 `show: str,`
@@ -38,7 +38,7 @@
         <td></td>
         <td>date</td>
         <td>product</td>
-        <td>qty</td>
+        <td>stock_qty</td>
         <td>...N</td>
     </tr>
     <tr>
