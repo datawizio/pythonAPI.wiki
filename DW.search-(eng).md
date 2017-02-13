@@ -4,7 +4,7 @@
 <p>Search query.</p></li>
 <p><li><code>level: int</code></p>
 <p>filter by level (only when <code>by="category"</code> chosen).</p></li>
-<p><li><code>by: str, {"category", "product",
+<p><li><code>by: str, {"category", "product", "both",
                    default: "product"}</code></p>
 
 <p>Searching by categories or by products. If search query is empty, then returns all categories (only when <code>by="category"</code> chosen)</p></li>
