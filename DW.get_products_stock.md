@@ -16,9 +16,9 @@
 
 `by: str, list`
 ```
-        {'qty': Кількість товарів на залишку,
+        {'stock_qty': Кількість товарів на залишку,
          'stock_value': собівартість товарів на залишку},
-          default: "qty"   
+          default: "stock_qty"   
 ```
 <p>поле або поля, по яких хочемо отримати результат вибірки.</p>
 `show: str,`
@@ -43,7 +43,7 @@
         <td></td>
         <td>date</td>
         <td>product</td>
-        <td>qty</td>
+        <td>stock_qty</td>
         <td>...N</td>
     </tr>
     <tr>
