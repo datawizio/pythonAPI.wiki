@@ -25,13 +25,13 @@
 <td><code>manager_id</code></td>
 <td>рядок</td>
 <td style="text-align:center">200</td>
-<td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
+<td style="text-align:center">ні</td>
 <td style="text-align:left">ідентифікатор категорійного менеджера</td>
 </tr>
 <tr>
 <td><code>shops</code></td>
-<td>рядок</td>
+<td>список</td>
 <td style="text-align:center">100</td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
 <td><code>categories</code></td>
-<td>рядок</td>
+<td>список</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
@@ -140,7 +140,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="24-2-2">24.2.2 <code>POST /shop/</code> - додати одного чи декількох категорійних менеджерів</h4>
+<h4 id="24-2-2">24.2.2 <code>POST /categorical-manager/</code> - додати одного чи декількох категорійних менеджерів</h4>
 <p>Вид команди: POST http://api.datawiz.io/api/v1/categorical-manager/?format=json</p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -158,8 +158,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <code>POST http://api.datawiz.io/api/v1/categorical-manager/.json</code> </p>
 <pre><code>{
     &quot;manager_id&quot;: &quot;124&quot;, 
-    &quot;shops&quot;: &quot;Shop1&quot;, 
-    &quot;categories&quot;: &quot;Алкогольні напої&quot;, 
+    &quot;shops&quot;: [&quot;Shop1&quot;, &quot;Shop2&quot;],
+    &quot;categories&quot;: [&quot;Алкогольні_напої&quot;], 
     &quot;name&quot;: &quot;Олександр&quot;, 
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
@@ -204,41 +204,67 @@ Vary: Accept
 Allow: GET, HEAD, OPTIONS 
 
 {
-    "count": 3,
-    "next": null,
-    "previous": null,
-    "results": [
-        {
-            "url": "/api/v1/categorical-manager/CATEGORICAL-ID-DPLD-2FQF-ZQSN/",
-            "manager_id": "CATEGORICAL-ID-DPLD-2FQF-ZQSN",
-            "shops": [
-                "9856d0f5-0929-11e5-80d8-7054d2c57800"
-            ],
-            "categories": [
-                "99fdc926-5e2b-11e6-bfc8-00505600b73b"
-            ],
-            "name": "Vasya",
-            "date_from": null
-        },
-        {
-            "url": "/api/v1/categorical-manager/CATEGORICAL-ID-PGEK-DZFY-4FU2/",
-            "manager_id": "CATEGORICAL-ID-PGEK-DZFY-4FU2",
-            "shops": [],
-            "categories": [],
-            "name": "Vasya",
-            "date_from": null
-        },
-        {
-            "url": "/api/v1/categorical-manager/CATEGORICAL-ID-S929-MHDH-0EDQ/",
-            "manager_id": "CATEGORICAL-ID-S929-MHDH-0EDQ",
-            "shops": [
-                "9856d0f5-0929-11e5-80d8-7054d2c57800"
-            ],
-            "categories": [
-                ""
-            ],
-            "name": "Vasya",
-            "date_from": null
+    "name": "Categorical Manager List",
+    "description": "",
+    "renders": [
+        "application/json",
+        "text/html"
+    ],
+    "parses": [
+        "application/json",
+        "application/x-www-form-urlencoded",
+        "multipart/form-data"
+    ],
+    "actions": {
+        "POST": {
+            "url": {
+                "type": "string",
+                "required": false,
+                "read_only": true,
+                "label": "Url"
+            },
+            "manager_id": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Manager id",
+                "max_length": 200
+            },
+            "shops": {
+                "type": "list",
+                "required": true,
+                "read_only": false,
+                "label": "Shops",
+                "child": {
+                    "type": "integer",
+                    "required": true,
+                    "read_only": false
+                }
+            },
+            "categories": {
+                "type": "list",
+                "required": true,
+                "read_only": false,
+                "label": "Categories",
+                "child": {
+                    "type": "integer",
+                    "required": true,
+                    "read_only": false
+                }
+            },
+            "name": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Name",
+                "max_length": 100
+            },
+            "date_from": {
+                "type": "date",
+                "required": false,
+                "read_only": false,
+                "label": "Date from"
+            }
         }
-    ]
+    }
 }
