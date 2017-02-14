@@ -10,8 +10,8 @@
 <li><code>date_to: datetime, str {%Y-%m-%d}</code>
 <p>ending date of selection.</p></li>
 
-<p> If the interval <code> [date_from, date_to]</code> has not been set, last 30 days will be used for selection.</p>
-<p> If only one parameter has been set, then 30 days from selected parameter will be used for selection.</p>
+<p> If the interval <code> [date_from, date_to]</code> has not been set, last 30 client's days will be used for selection.</p>
+<p> If only one parameter has been set, then 30 client's days from selected parameter will be used for selection.</p>
 
 
 <p><b>Returns</b></p>
