@@ -10,8 +10,8 @@
 <li><code>date_from: datetime, str {%Y-%m-%d}</code><p>starting date of selection.</li></p>
 <li><code>date_to: datetime, str {%Y-%m-%d}</code><p>ending date of selection.</li></p>
 </ul>
-<p> If the interval <code> [date_from, date_to]</code> has not been set, last 30 days will be used for selection.</p>
-<p> If only one parameter has been set, then 30 days from selected parameter will be used for selection.</p>
+<p> If the interval <code> [date_from, date_to]</code> has not been set, last 30 client's days will be used for selection.</p>
+<p> If only one parameter has been set, then 30 client's days from selected parameter will be used for selection.</p>
 <p><code>interval: str,{"days","months","weeks","years", default: "days" }</code> depending on the parameter, the results will be grouped by days, weeks, months or years.</p>
 <p><li><code>by: str, list</li></code></p>
 <pre>                     <code>{"turnover":</code> turnover,
