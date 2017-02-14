@@ -27,7 +27,7 @@
 <td style="text-align:center">200</td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">так</td>
-<td style="text-align:left"ідентифікатор категорійного менеджера</td>
+<td style="text-align:left">ідентифікатор категорійного менеджера</td>
 </tr>
 <tr>
 <td><code>shops</code></td>
