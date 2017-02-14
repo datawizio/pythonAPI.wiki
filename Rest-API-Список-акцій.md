@@ -229,7 +229,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
     &quot;name&quot;: &quot;Молоко&quot;, 
     &quot;description&quot;: &quot;Акція_по_молоку&quot;, 
     &quot;date_from&quot;: &quot;2-02-2015&quot;, 
-    &quot;date_from&quot;: &quot;2-03-2015&quot;, 
+    &quot;date_to&quot;: &quot;2-03-2015&quot;, 
     &quot;products&quot;: [&quot;Молоко_козацьке&quot;], 
     
 }
