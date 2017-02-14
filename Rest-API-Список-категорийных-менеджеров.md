@@ -1,6 +1,6 @@
 </code></pre><h2 id="24-categorical-manager-">24. Ресурс <code>/categorical-manager/</code> (<em>Список категорийных менеджеров</em>, Коллекция, Только для чтения)</h2>
 <p><em>Список  категорийных менеджеров</em> - это список категорийных менеджеров, которые работают в магазинах сети клиента и соответствующие им идентификаторы. С помощью ресурса <code>/categorical-manager/</code> можно получить доступ &quot;только для чтения&quot; к списку категорийных менеджеров. </p>
-<h3 id="24-1-categorical-manager-">24.1. Структура об'єкта Categorical-manager:</h3>
+<h3 id="24-1-categorical-manager-">24.1. Структура объекта Categorical-manager:</h3>
 <table>
 <thead>
 <tr>
@@ -19,7 +19,7 @@
 <td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
-<td style="text-align:left">url этого обьекта</td>
+<td style="text-align:left">url этого объекта</td>
 </tr>
 <tr>
 <td><code>manager_id</code></td>
@@ -64,9 +64,9 @@
 </tbody>
 </table>
 <h3 id="24-2-">24.2. Доступные команды</h3>
-<p>Для управления ресурсом <code>/categorical-manager/</code> поддержываются следуищие команды:</p>
+<p>Для управления ресурсом <code>/categorical-manager/</code> поддерживаются следующие команды:</p>
 <ul>
-<li><code>GET</code> - получить одну страницу колекции</li>
+<li><code>GET</code> - получить одну страницу коллекции</li>
 <li><code>POST</code> - добавить нового категорийного менеджера</li>
 <li><code>OPTIONS</code> - мета-информация по структуре объекта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа</li>
@@ -131,7 +131,7 @@ Allow: GET, HEAD, OPTIONS
     ]
 }
 </code></pre><h5 id="-">Сообщение об ошибке:</h5>
-<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записаннoe в ключе <code>detail</code> и/или в поле <code>http.response.content</code>: </p>
+<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанное в ключе <code>detail</code> и/или в поле <code>http.response.content</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -142,7 +142,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 }
 </code></pre>
 <h4 id="24-2-2">24.2.2 <code>POST /categorical-manager/</code> - добавить один или несколько категорийных менеджеров</h4>
-<p>Вид команди: POST http://api.datawiz.io/api/v1/categorical-manager/?format=json</p>
+<p>Вид команды: POST http://api.datawiz.io/api/v1/categorical-manager/?format=json</p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
@@ -150,7 +150,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 </ul>
 <h5 id="-">Параметры:</h5>
 <ul>
-<li><code>format = json | api</code> - аналог вишеуказанных суффиксах </li>
+<li><code>format = json | api</code> - аналог вышеуказанных суффиксах </li>
 
 <h5 id="-">Данные запроса:</h5>
 <p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает новую категорию. Важны все поля: <code>manager_id</code>, <code>shops</code>, <code>categories</code> и <code>name</code>. Порядок следования полей не принципиален.</p>
@@ -163,7 +163,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
     &quot;name&quot;: &quot;Олег&quot;, 
 }
 </code></pre><h5 id="-">Ответ сервера:</h5>
-<p>При корректной обработке запроса сервер возвращает код статуса 201 и статус создания обьекта.</p>
+<p>При корректной обработке запроса сервер возвращает код статуса 201 и статус создания объекта.</p>
 <p>Пример ответа сервера: </p>
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
