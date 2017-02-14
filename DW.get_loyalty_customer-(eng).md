@@ -7,7 +7,9 @@ _Returns data about clients of loyalty program._
 <p>Starting date of selection.</p></li>
 <li><code>date_to: datetime.date, str {%Y-%m-%d}</code>
 <p>Ending date of selection.</p></li>
-<p>If the interval <code>[date_from, date_to]</code> has not been set, all the time of the shop existence will be used for selection. If only one parameter has been set, then the first or the last day of shop existence will be used correspondingly.</p>
+<p> If the interval <code> [date_from, date_to]</code> has not been set, last 30 client's days will be used for selection.</p>
+<p> If only one parameter has been set, then 30 client's days from selected parameter will be used for selection.</p>
+
 <li><code>shops: int, list</code>
 <p>Id of the shop or a list of ids.</p></li>
 <li><code>name: str, list</code>
