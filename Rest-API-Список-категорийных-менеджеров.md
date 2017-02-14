@@ -141,7 +141,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="24-2-2">24.2.2 <code>POST /categorical-manager/</code> - добавить один или несколько категорийных менеджеров</h4>
+<h4 id="24-2-2">24.2.2 <code>POST /categorical-manager/</code> - добавить одного или нескольких категорийных менеджеров</h4>
 <p>Вид команды: POST http://api.datawiz.io/api/v1/categorical-manager/?format=json</p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
