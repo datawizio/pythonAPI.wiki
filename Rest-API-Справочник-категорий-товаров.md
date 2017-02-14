@@ -81,7 +81,7 @@
 <li><code>ordering=-name</code> - сортировать по полю в обратном порядке </li>
 </ul>
 <h5 id="-">Ответ с сервера:</h5>
-<p>Объект &quot;коллекция&quot; из четырех полей (<code>count</code>,<code>next</code>, <code>previous</code>,<code>results</code>). </p>
+<p>Объект &quot;коллекция&quot; состоит из четырех полей (<code>count</code>,<code>next</code>, <code>previous</code>,<code>results</code>). </p>
 <p>Пример пустой коллекции, полученной в результате запроса: </p>
 <p><code>GET http://api.datawiz.io/api/v1/categories/.json/?search=unknown-name</code> </p>
 <pre><code>{
