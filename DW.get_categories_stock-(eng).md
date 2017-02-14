@@ -13,9 +13,9 @@ starting date of selection
 * `date_to: datetime, str {%Y-%m-%d}`
 ending date of selection.
 
-If only `date_to` is set, then only `date_to` will be used for selection  
-
-If only `date_from` is set, then `date_from` will be used for starting of selection
+If only `date_to` has been set, then `date_to` - 30 : `date_to` will be used for selection.
+If only `date_from`, has been set, then `date_from`: `date_from` + 30 will be used for selection.
+If the interval <code> [date_from, date_to]</code> has not been set, last 30 days will be used for selection.
    
 `by: str, list`
 ```
