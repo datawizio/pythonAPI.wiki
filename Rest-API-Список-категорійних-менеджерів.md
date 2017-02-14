@@ -1,6 +1,6 @@
 </code></pre><h2 id="24-categorical-manager-">24. Ресурс <code>/categorical-manager/</code> (<em>Список категорійних менеджерів</em>, Колекція, Тільки для читання)</h2>
 <p><em>Список категорійних менеджерів</em> - це список категорійних менеджерів, які працюють в магазинах мережі клієнта і відповідні до них ідентифікатори. З допомогою ресурсу <code>/categorical-manager/</code> можна отримати доступ &quot;тільки для читання&quot; до списку категорійних менеджерів. </p>
-<h3 id="24-1-shop-">24.1. Структура об'єкта Shop:</h3>
+<h3 id="24-1-categorical-manager-">24.1. Структура об'єкта Categorical-manager:</h3>
 <table>
 <thead>
 <tr>
@@ -195,7 +195,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="24-2-3-options-shop-">24.2.3. <code>OPTIONS /shop/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="24-2-3-options-categorical-manager-">24.2.3. <code>OPTIONS /categorical-manager/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/categorical-manager/</code> </p>
 <pre><code>HTTP 200 OK 
@@ -204,156 +204,41 @@ Vary: Accept
 Allow: GET, HEAD, OPTIONS 
 
 {
-    &quot;name&quot;: &quot;Shop List&quot;, 
-    &quot;description&quot;: &quot;&quot;, 
-    &quot;renders&quot;: [
-        &quot;application/json&quot;, 
-        &quot;text/html&quot;
-    ], 
-    &quot;parses&quot;: [
-        &quot;application/json&quot;, 
-        &quot;application/x-www-form-urlencoded&quot;, 
-        &quot;multipart/form-data&quot;
+    "count": 3,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "url": "/api/v1/categorical-manager/CATEGORICAL-ID-DPLD-2FQF-ZQSN/",
+            "manager_id": "CATEGORICAL-ID-DPLD-2FQF-ZQSN",
+            "shops": [
+                "9856d0f5-0929-11e5-80d8-7054d2c57800"
+            ],
+            "categories": [
+                "99fdc926-5e2b-11e6-bfc8-00505600b73b"
+            ],
+            "name": "Vasya",
+            "date_from": null
+        },
+        {
+            "url": "/api/v1/categorical-manager/CATEGORICAL-ID-PGEK-DZFY-4FU2/",
+            "manager_id": "CATEGORICAL-ID-PGEK-DZFY-4FU2",
+            "shops": [],
+            "categories": [],
+            "name": "Vasya",
+            "date_from": null
+        },
+        {
+            "url": "/api/v1/categorical-manager/CATEGORICAL-ID-S929-MHDH-0EDQ/",
+            "manager_id": "CATEGORICAL-ID-S929-MHDH-0EDQ",
+            "shops": [
+                "9856d0f5-0929-11e5-80d8-7054d2c57800"
+            ],
+            "categories": [
+                ""
+            ],
+            "name": "Vasya",
+            "date_from": null
+        }
     ]
 }
-</code></pre><h2 id="24-categorical-manager-id-id-">24. Ресурс <code>/categorical-manager/{id}</code> - певний об'єкт із <em>Списку категорійних менеджерів</em> з ідентифікатором <code>{id}</code></h2>
-<p>Скориставшись ресурсом <code>/categorical-manager/{id}</code> можна завантажити з серверу об'єкт <code>categorical-manager</code> із <em>Списку категорійних менеджерів</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>shop_id</code> існуючого об'єкта. Перелік наявних об'єктів та їх ідентифікатори можна отримати скориставшись командою <code>GET /categorical-manager/</code> (детальніше див.вище розділ <em>&quot;1. Ресурс <code>/categorical-manager/</code> (Список магазинів, Колекція, Тільки для читання)&quot;</em>)</p>
-<h3 id="2-1-shop-">2.1. Структура об'єкта Shop:</h3>
-<table>
-<thead>
-<tr>
-<th>Назва поля</th>
-<th>Тип поля</th>
-<th style="text-align:center">розмір</th>
-<th style="text-align:center">Обов'язкове</th>
-<th style="text-align:center">Тільки читання</th>
-<th style="text-align:left">Примітки</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>url</code></td>
-<td>URL</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">url цього об'єкта </td>
-</tr>
-<tr>
-<td><code>shop_id</code></td>
-<td>рядок</td>
-<td style="text-align:center">50</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">повинен бути унікальним і відповідати <code>id</code> магазину з клієнтської бухгалтерії програми </td>
-</tr>
-<tr>
-<td><code>name</code></td>
-<td>рядок</td>
-<td style="text-align:center">100</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">найменування магазину</td>
-</tr>
-<tr>
-<td><code>address</code></td>
-<td>рядок</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">нет</td>
-<td style="text-align:center">да</td>
-<td style="text-align:left">адрес магазину</td>
-</tr>
-<tr>
-<td><code>open_date</code></td>
-<td>рядок</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">дата відкриття магазину</td>
-</tr>
-<tr>
-<td><code>longitude</code></td>
-<td>число</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">довгота</td>
-</tr>
-<tr>
-<td><code>latitude</code></td>
-<td>число</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">широта</td>
-</tr>
-</tbody>
-</table>
-<h3 id="2-2-">2.2. Доступні команди:</h3>
-<p>З ресурсом <code>/categorical-manager/{id}</code> підтримуються наступні команди: </p>
-<ul>
-<li><code>GET</code> - отримати об'єкт з <code>shop_id = {id}</code></li>
-<li><code>OPTIONS</code> - мета-інформація по структурі об'єкта</li>
-<li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
-</ul>
-<h4 id="2-2-1-get-shop_id-id-">2.2.1. <code>GET</code> - отримати об'єкт з <code>shop_id = {id}</code></h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/categorical-manager/12345</code> - отримати об'єкт з <code>shop_id = 12345</code> </p>
-<h5 id="-">Суфікси:</h5>
-<ul>
-<li><code>.json</code> - Отримати відповідь з серверу в форматі JSON </li>
-<li><code>.api</code> - Отримати відповідь з серверу в форматі HTML (тестова платформа)</li>
-</ul>
-<h5 id="-">Параметри:</h5>
-<ul>
-<li><code>Format = json | api</code> - встановити формат даних. Аналог вищевказаних суфіксів </li>
-</ul>
-<h5 id="-">Ответ с сервера:</h5>
-<p>При відправці на сервер команди <code>GET /categorical-manager/{id}</code> з пустим тілом запиту сервер повертає об'єкт заданої структури в форматі JSON чи повідомлення про помилку. </p>
-<p>Наприклад, <code>GET http://api.datawiz.io/api/v1/categorical-manager/1/.json</code>: </p>
-<pre><code>HTTP 200 OK
-Content-Type: application/json
-Vary: Accept
-Allow: GET, HEAD, OPTIONS
-
-{
-    &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/categorical-manager/1&quot;, 
-    &quot;shop_id&quot;: &quot;1&quot;, 
-    &quot;name&quot;: &quot;Shop 1&quot;
-    &quot;address&quot;: &quot;address Shop 1&quot; 
-    &quot;longitude&quot;: &quot;123&quot;         
-    &quot;latitude&quot;: &quot;123&quot;
-
-           
-}
-</code></pre><h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь з відповідним статусом, а також повідомлення про помилку, записаним в ключі <code>detail</code> і/чи в полі <code>http.response.content</code>: </p>
-<pre><code>HTTP 404 NOT FOUND 
-Content-Type: application/json 
-Vary: Accept 
-Allow: GET, HEAD, OPTIONS 
-
-{
-     &quot;detail&quot;: &quot;Not found&quot; 
-}
-</code></pre><h4 id="2-2-2-options-categorical-manager-id-">2.2.2.<code>OPTIONS/categorical-manager/{id}/</code>- мета-інформація по структурі об'єкта</h4>
-<p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/categorical-manager/1/</code> </p>
-<pre><code>HTTP 200 OK
-Content-Type: application/json
-Vary: Accept
-Allow: GET, HEAD, OPTIONS
-
-{
-    &quot;name&quot;: &quot;Shop Detail&quot;, 
-    &quot;description&quot;: &quot;&quot;, 
-    &quot;renders&quot;: [
-        &quot;application/json&quot;, 
-        &quot;text/html&quot;
-    ], 
-    &quot;parses&quot;: [
-        &quot;application/json&quot;, 
-        &quot;application/x-www-form-urlencoded&quot;, 
-        &quot;multipart/form-data&quot;
-    ]
-}
-</code></pre>
