@@ -4,7 +4,7 @@
 <ul>
 <li><code>date_from: datetime</code><p>starting date of period of pairs forming.</li></p>
 <li><code>date_to: datetime</code><p>ending date of period of pairs forming.</li></p>
-<p> If the interval <code> [date_from, date_to]</code> has not been set, last 30 client's days will be used for selection.</p>
+<p> If the interval <code>[date_from, date_to]</code> has not been set, last 30 client's days will be used for selection.</p>
 <p> If only one parameter has been set, then 30 client's days from selected parameter will be used for selection.</p>
 <li><code>shops: int, list</code></li><p>id of the shop or a list of shops.</li></p>
 <li><code>hours: list [&#60;0...23&#62;, &#60;0...23&#62;, ...]</code><p>hours.</li></p>
