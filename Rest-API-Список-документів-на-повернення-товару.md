@@ -191,7 +191,7 @@
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="22-2-1-get-refund-documents">22.2.1. <code>GET /refund-documents/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="23-2-1-get-refund-documents">23.2.1. <code>GET /refund-documents/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/refund-documents</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -282,7 +282,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="22-2-2">22.2.2 <code>POST /refund-documents/</code> - додати інформацію по документу на повернення продукту</h4>
+<h4 id="23-2-2">23.2.2 <code>POST /refund-documents/</code> - додати інформацію по документу на повернення продукту</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/refund-documents/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
