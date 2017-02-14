@@ -150,7 +150,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 </ul>
 <h5 id="-">Параметры:</h5>
 <ul>
-<li><code>format = json | api</code> - аналог вышеуказанных суффиксах </li>
+<li><code>format = json | api</code> - аналог вышеуказанных суффиксов </li>
 
 <h5 id="-">Данные запроса:</h5>
 <p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает новую категорию. Важны все поля: <code>manager_id</code>, <code>shops</code>, <code>categories</code> и <code>name</code>. Порядок следования полей не принципиален.</p>
