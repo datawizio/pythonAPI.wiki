@@ -12,7 +12,8 @@
 <p>Якщо ж заданий тільки один з параметрів, то вибірка буде за 30 днів клієнта від вибраного параметра.</p>
 <p><code>type: str, {'full', 'short', 'info'}</code> Тип виводу товарів в чеку <code>default: 'full'</code>
 <p><code>loyalty: int, list</code>id клієнта або список іd клієнтів програми лояльності</p>
-<p><code>only_loyalty: bool, default: False</code><br/>Якщо <code>True</code>, повертає тільки чеки клієнтів програми лояльності<code></code></p>
+<p><code>only_loyalty: bool, default: False</code><br/></p>
+<p>Якщо <code>True</code>, повертає тільки чеки клієнтів програми лояльності<code></code></p>
 <p><b>Returns:</b></p>
 <p>Повертає список з чеками.</p>
            [
