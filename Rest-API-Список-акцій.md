@@ -171,7 +171,7 @@ Allow: GET, HEAD, OPTIONS
             "products": []
         },
         {
-            "url": "/api/v1/sale/SALE-ID-ALFK-NLKS-EG9G/",
+            "url": "http://api.datawiz.io/api/v1/sale/SALE-ID-ALFK-NLKS-EG9G/",
             "shops": [
                 "6d153e30-5076-11e5-ab16-000c29883704",
                 "0f9e8ac0-3cd5-11e5-9d5b-000c29883704",
@@ -187,14 +187,14 @@ Allow: GET, HEAD, OPTIONS
             "date_to": "2016-03-09",
             "products": [
                 {
-                    "url": "http://api2.test.datawiz.io/api/v1/sale/SALE-ID-ALFK-NLKS-EG9G/products/c9e89a8e-1cd9-11e5-b5eb-000c29883704/",
+                    "url": "http://api.datawiz.io/api/v1/sale/SALE-ID-ALFK-NLKS-EG9G/products/c9e89a8e-1cd9-11e5-b5eb-000c29883704/",
                     "product_id": "c9e89a8e-1cd9-11e5-b5eb-000c29883704",
-                    "product_url": "http://api2.test.datawiz.io/api/v1/product/c9e89a8e-1cd9-11e5-b5eb-000c29883704/"
+                    "product_url": "http://api.datawiz.io/api/v1/product/c9e89a8e-1cd9-11e5-b5eb-000c29883704/"
                 },
                 {
-                    "url": "http://api2.test.datawiz.io/api/v1/sale/SALE-ID-ALFK-NLKS-EG9G/products/d840c496-2195-11e5-8f96-000c29883704/",
+                    "url": "http://api.datawiz.io/api/v1/sale/SALE-ID-ALFK-NLKS-EG9G/products/d840c496-2195-11e5-8f96-000c29883704/",
                     "product_id": "d840c496-2195-11e5-8f96-000c29883704",
-                    "product_url": "http://api2.test.datawiz.io/api/v1/product/d840c496-2195-11e5-8f96-000c29883704/"
+                    "product_url": "http://api.datawiz.io/api/v1/product/d840c496-2195-11e5-8f96-000c29883704/"
                 }
     ]
 }
