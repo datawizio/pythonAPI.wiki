@@ -15,7 +15,7 @@
 <p>Якщо ж заданий тільки один з параметрів, то вибірка буде за 30 днів клієнта від вибраного параметра.</p>
 </i>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
-<p>     залежно від параметра, результат буде згруповано по днях, тижнях, місяцях, або роках.
+<p>     залежно від параметра, результат буде згруповано по днях, тижнях, місяцях, або роках. </p>
 <li><code>by: str, list</li></code>
 <ul><p><code>{"turnover"</code>: оборот,</p>
 <p><code>"qty"</code>: кількість проданих товарів,</p>
@@ -27,10 +27,12 @@
 </ul>
 
 <li><code>show:str,</li></code>
-<ul><code>{"name": &#60;category_name&#62;</code> для назв колонок,
+<ul>
+<p><code>{"name": &#60;category_name&#62;</code> для назв колонок,</p>
 <p><code> "id"&#60;:category_id&#62;</code> для назв колонок,</p>
 <p><code> "both": &#60;category_id&#62;_&#60;category_name&#62;</code> для назв колонок,</p>
-<p><code> default:"name"</code></p></ul>
+<p><code> default:"name"</code></p>
+</ul>
 <p><li><code>view_type: raw, represent</code></li></p>
 формат представлення таблиці.
 <p><b>Returns:</b></p>
