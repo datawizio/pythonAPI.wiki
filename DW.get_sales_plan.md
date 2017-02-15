@@ -2,7 +2,7 @@
 
 <p><b>Parameters</b></p>
 <ul>
-<li><code>date: datetime, str {"%Y-%m"}</code>
+<li><code>date: datetime, str {"%Y-%m"}</code></li>
 <li><code>category: int,</code><p>id категорії, для якої хочемо отримати результат</p></li>
 <li><code>shops: int, list</code><p>id магазину, або список з id по яких буде робитися вибірка</p></li>
 </ul>
