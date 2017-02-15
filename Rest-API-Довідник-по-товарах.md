@@ -168,7 +168,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="9-2-2-post-products-">9.2.2. <code>POST /products/</code> - додати один об'єкт у <em>Довідник по товарах</em></h4>
+</code></pre><h4 id="9-2-2-post-products-">9.2.2. <code>POST /products/</code> - додати один об'єкт у <em>Довідник по товарах</em>.</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/products/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -225,7 +225,7 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="9-2-3-post-products-bulk-">9.2.3. <code>POST /products/</code> - пакетне (<em>bulk</em>) додавання об'єктів у <em>Довідник по товарах</em></h4>
+</code></pre><h4 id="9-2-3-post-products-bulk-">9.2.3. <code>POST /products/</code> - пакетне (<em>bulk</em>) додавання об'єктів у <em>Довідник по товарах</em>.</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/products/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -304,7 +304,7 @@ Allow: GET, POST, HEAD, OPTIONS
     }
 ]
 </code></pre><p>Як бачимо, помилка відбулась у другому об'єкті, в полі <code>category_id</code>. Тут вказана і причина помилки.</p>
-<h4 id="10-2-4-options-products-">9.2.4. <code>OPTIONS /products/</code> - мета-інформація по структурі об'єкта</h4>
+<h4 id="10-2-4-options-products-">9.2.4. <code>OPTIONS /products/</code> - мета-інформація по структурі об'єкта.</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/products/</code> </p>
 <pre><code>HTTP 200 OK
@@ -381,7 +381,7 @@ Allow: GET, POST, HEAD, OPTIONS
         }
     }
 }
-</code></pre><h2 id="10-products-id-">10. Ресурс <code>/products/{id}</code> - визначений об'єкт з <em>Довідника по товарах</em></h2>
+</code></pre><h2 id="10-products-id-">10. Ресурс <code>/products/{id}</code> - визначений об'єкт з <em>Довідника по товарах</em>.</h2>
 <p>Скориставшись ресурсом <code>/products/{id}</code> можна завантажити з сервера, модифікувати повністю і частково, а також вилучити вибраний об'єкт з <em>Довідника по товарах</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>product_id</code> існуючого об'єкта. Перелік існуючих об'єктів та їх ідентифікаторів можна отримати скориставшись командою &#39;GET /products/&#39; (детальніше див.розділ <em>&quot;[9. Ресурс <code>/products/</code> (Довідник по товарах, Колекція)]&quot;</em>) </p>
 <h3 id="10-1-">10.1. Структура об'єкта:</h3>
 <table>
@@ -480,7 +480,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </li>
 </ul>
-<h4 id="10-2-1-get-product_id-id-">10.2.1. <code>GET</code> - отримати об'єкт з <code>product_id={id}</code></h4>
+<h4 id="10-2-1-get-product_id-id-">10.2.1. <code>GET</code> - отримати об'єкт з <code>product_id={id}</code>.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/products/12345</code> - отримати об'єкт з <code>product_id=12345</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -515,7 +515,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="10-2-2-put-products-id-">10.2.2. <code>PUT /products /{id}/</code> - <em>повністю</em> замінити об'єкт на сервері новим</h4>
+</code></pre><h4 id="10-2-2-put-products-id-">10.2.2. <code>PUT /products /{id}/</code> - <em>повністю</em> замінити об'єкт на сервері новим.</h4>
 <p>Фактично даний запит працює, як два послідовних запити: 
 1 Видалити об'єкт із старим product_id = {id} (<code>DELETE</code>) 
 2 Створити новий об'єкт із новим <code>product_id</code> (<code>POST</code>) </p>
@@ -584,7 +584,7 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="10-2-3-patch-products-id-">10.2.3. <code>PATCH /products/{id}/</code> - змінити значення <em>окремих</em> полів об'єкта</h4>
+</code></pre><h4 id="10-2-3-patch-products-id-">10.2.3. <code>PATCH /products/{id}/</code> - змінити значення <em>окремих</em> полів об'єкта.</h4>
 <p>Команда <code>PATCH</code> використовується, якщо потрібно змінити окремі поля об'єкта. Команда <code>PATCH</code> у всьому схожа на команду <code>PUT</code>, тільки в ній можна вказувати не всі об'єкти, а тільки ті поля, які необхідно змінити. </p>
 <p>Вид команди: <code>PATCH http://api.datawiz.io/api/v1/products/12345/.json</code> - замінити окремі поля об'єкта з <code>product_id = 12345</code> на інші</p>
 <h5 id="-">Суфікси:</h5>
