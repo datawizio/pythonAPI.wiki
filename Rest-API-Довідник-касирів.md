@@ -39,8 +39,8 @@
 </tr>
 </tbody>
 </table>
-<h3 id="13-2-">13.2. Доступні команди</h3>
-<p>З ресурсом <code>/cashiers/</code> підтримуються наступні команди: </p>
+<h3 id="13-2-">13.2. Доступні команди:</h3>
+<p>З ресурсом <code>/cashiers/</code> підтримуються наступні команди:</p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - добавити одиницю виміру чи список одиниць виміру у <em>Довідник касирів</em> </li>
@@ -108,7 +108,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="13-2-2-post-cashiers-">13.2.2. <code>POST /cashiers/</code> - добавити один об'єкт у <em>Довідник касирів</em></h4>
+</code></pre><h4 id="13-2-2-post-cashiers-">13.2.2. <code>POST /cashiers/</code> - добавити один об'єкт у <em>Довідник касирів</em>.</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/cashiers/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -159,7 +159,7 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="13-2-3-post-cashiers-bulk-">13.2.3. <code>POST /cashiers/</code> - пакетне (<em>bulk</em>) додавання об'єктів у <em>Довідник касирів</em></h4>
+</code></pre><h4 id="13-2-3-post-cashiers-bulk-">13.2.3. <code>POST /cashiers/</code> - пакетне (<em>bulk</em>) додавання об'єктів у <em>Довідник касирів</em>.</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/cashiers/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -269,7 +269,7 @@ Allow: GET, POST, HEAD, OPTIONS
         }
     }
 }
-</code></pre><h2 id="14-cashiers-id-">14. Ресурс <code>cashiers/{id}</code> - визначений об'єкт із <em>Довідника касирів</em></h2>
+</code></pre><h2 id="14-cashiers-id-">14. Ресурс <code>cashiers/{id}</code> - визначений об'єкт із <em>Довідника касирів</em>.</h2>
 <p>Скориставшись ресурсом <code>/cashiers/{id}</code> можна отримати із сервера, модифікувати повністю і частково, а також видалити вибраний об'єкт із  <em>Довідника касирів</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>cashier_id</code> існуючого об'єкта. Перелік існуючих об'єктів і їх ідентифікаторів можна отримати скориставшись командою &#39;GET /cashiers/&#39; (детальніше див.розділ <em>&quot;[13. Ресурс <code>/cashiers/</code> (Довідник касирів, Колекція)]&quot;</em>) </p>
 <h3 id="14-1-">14.1. Структура об'єкта:</h3>
 <table>
@@ -354,7 +354,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="14-2-2-put-cashiers-id-">14.2.2. <code>PUT /cashiers/{id}/</code> - <em>повністю</em> замінити об'єкт на сервері новим</h4>
+</code></pre><h4 id="14-2-2-put-cashiers-id-">14.2.2. <code>PUT /cashiers/{id}/</code> - <em>повністю</em> замінити об'єкт на сервері новим.</h4>
 <p>Фактично даний запит працює, як два послідовних запити: 
 1 Видалити об'єкт із старим cashier_id = {id} (<code>DELETE</code>) 
 2 Створити новий об'єкт із новим <code>cashier_id</code> (<code>POST</code>) </p>
@@ -411,7 +411,7 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="14-2-3-patch-cashiers-id-">14.2.3. <code>PATCH /cashiers/{id}/</code> - змінити значення <em>окремих</em> полів об'єкта</h4>
+</code></pre><h4 id="14-2-3-patch-cashiers-id-">14.2.3. <code>PATCH /cashiers/{id}/</code> - змінити значення <em>окремих</em> полів об'єкта.</h4>
 <p>Команда <code>PATCH</code> використовується, якщо потрібно змінити окремі поля об'єкта. Команда <code>PATCH</code> у всьому схожа на команду <code>PUT</code>, тільки в ній можна вказувати не весь об'єкт, а тільки ті поля, які необхідно змінити. </p>
 <p>Вид команди: <code>PATCH http://api.datawiz.io/api/v1/cashiers/5/.json</code> - замінити окремі поля об'єкта з <code>cashier_id=5</code> на інші</p>
 <h5 id="-">Суфікси:</h5>
@@ -464,7 +464,7 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="14-2-4-delete-cashiers-id-">14.2.4. <code>DELETE /cashiers/{id}/</code> - вилучити із <em>Довідника касирів</em></h4>
+</code></pre><h4 id="14-2-4-delete-cashiers-id-">14.2.4. <code>DELETE /cashiers/{id}/</code> - вилучити із <em>Довідника касирів</em>.</h4>
 <p>Команда <code>DELETE</code> використовується для видалення вказаного об'єкта із <em>Довідника касирів</em> </p>
 <p>Вид команди: <code>DELETE http://api.datawiz.io/api/v1/cashiers/100/</code> - вилучити об'єкт з cashier_id=<code>100</code></p>
 <h5 id="-">Суфікси:</h5>
@@ -500,7 +500,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="14-2-5-options-cashiers-id-">14.2.5.<code>OPTIONS /cashiers/{id}/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="14-2-5-options-cashiers-id-">14.2.5.<code>OPTIONS /cashiers/{id}/</code> - мета-інформація по структурі об'єкта.</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/cashiers/100/</code> </p>
 <pre><code>HTTP 200 OK
