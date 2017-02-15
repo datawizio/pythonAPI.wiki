@@ -149,7 +149,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="11-2-2-post-loyalty-">11.2.2. <code>POST /loyalty/</code> - додати один запис у <em>Список клієнтів, які беруть участь у програмі лояльності</em></h4>
+</code></pre><h4 id="11-2-2-post-loyalty-">11.2.2. <code>POST /loyalty/</code> - додати один запис у <em>Список клієнтів, які беруть участь у програмі лояльності</em>.</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/loyalty/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -206,7 +206,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;Date has wrong format. Use one of these formats instead: YYYY[-MM[-DD]], YYYY-MM-DD&quot;
     ]
 }
-</code></pre><h4 id="11-2-3-post-loyalty-bulk-">11.2.3. <code>POST /loyalty/</code> - пакетне (<em>bulk</em>) додавання об'єктів у <em>Список клієнтів, які беруть участь у програмі лояльності</em></h4>
+</code></pre><h4 id="11-2-3-post-loyalty-bulk-">11.2.3. <code>POST /loyalty/</code> - пакетне (<em>bulk</em>) додавання об'єктів у <em>Список клієнтів, які беруть участь у програмі лояльності</em>.</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/loyalty/?format=json</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -285,7 +285,7 @@ Allow: GET, POST, HEAD, OPTIONS
     }
 ]
 </code></pre><p>Як видно, помилка відбулась в третьому об'єкті, в полі <code>name</code>. Тут же вказана і причина помилки.</p>
-<h4 id="11-2-4-options-loyalty-">11.2.4. <code>OPTIONS /loyalty/</code> - мета-інформація по структурі об'єкта </h4>
+<h4 id="11-2-4-options-loyalty-">11.2.4. <code>OPTIONS /loyalty/</code> - мета-інформація по структурі об'єкта.</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/loyalty/</code> </p>
 <pre><code>HTTP 200 OK
@@ -352,7 +352,7 @@ Allow: GET, POST, HEAD, OPTIONS
         }
     }
 }
-</code></pre><h2 id="12-loyalty-id-">12. Ресурс <code>loyalty/{id}</code> - визначений об'єкт із <em>Списку клієнтів, які беруть участь у програмі лояльності</em></h2>
+</code></pre><h2 id="12-loyalty-id-">12. Ресурс <code>loyalty/{id}</code> - визначений об'єкт із <em>Списку клієнтів, які беруть участь у програмі лояльності</em>.</h2>
 <p>Скориставшись ресурсом <code>/loyalty/{id}</code> можна отримати з сервера, модифікувати повністю і частково, а також видалити вибраний об'єкт із <em>Списку клієнтів, які беруть участь у програмі лояльності</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>loyalty_id</code> існуючого об'єкта. Перелік існуючих об'єктів і їх ідентифікаторів можна отримати скориставшись командою &#39;GET /loyalty/&#39; (детальніше див.розділ <em>&quot;[11. Ресурс <code>/loyalty/</code> (Список клієнтів, які беруть участь у програмі лояльності, Колекція)]&quot;</em>) </p>
 <h3 id="12-1-">12.1. Структура об'єкта:</h3>
 <table>
@@ -435,7 +435,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="12-2-1-get-loyalty_id-id-">12.2.1. <code>GET</code> - отримати об'єкт з <code>loyalty_id={id}</code></h4>
+<h4 id="12-2-1-get-loyalty_id-id-">12.2.1. <code>GET</code> - отримати об'єкт з <code>loyalty_id={id}</code>.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/loyalty/4</code> - отримати об'єкт з <code>loyalty_id=4</code> </p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -544,7 +544,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;Date has wrong format. Use one of these formats instead: YYYY-MM-DD&quot;
     ]
 }
-</code></pre><h4 id="12-2-3-patch-loyalty-id-">12.2.3. <code>PATCH /loyalty/{id}/</code> - змінити значення <em>окремих</em> полів об'єкта </h4>
+</code></pre><h4 id="12-2-3-patch-loyalty-id-">12.2.3. <code>PATCH /loyalty/{id}/</code> - змінити значення <em>окремих</em> полів об'єкта.</h4>
 <p>Команда <code>PATCH</code> використовується, якщо потрібно змінити окремі поля об'єкта. Команда <code>PATCH</code> у всьому схожа на команду <code>PUT</code>, тільки в ній можна вказувати не ввесь об'єкт, а тільки ті поля, які необхідно змінити. </p>
 <p>Вид команди: <code>PATCH http://api.datawiz.io/api/v1/loyalty/5/.json</code> - замінити окремі поля об'єкта з <code>loyalty_id=5</code> на інші</p>
 <h5 id="-">Суфікси:</h5>
@@ -639,7 +639,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="12-2-5-options-loyalty-id-">12.2.5.<code>OPTIONS /loyalty/{id}/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="12-2-5-options-loyalty-id-">12.2.5.<code>OPTIONS /loyalty/{id}/</code> - мета-інформація по структурі об'єкта.</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/loyalty/100/</code> </p>
 <pre><code>HTTP 200 OK
