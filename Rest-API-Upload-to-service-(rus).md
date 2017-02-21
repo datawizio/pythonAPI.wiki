@@ -59,7 +59,7 @@ Vary: Accept
 Allow: POST
 {"results": "Task was started."}
 ```
-Пример ответа с ошыбкой:
+Пример ответа с ошибкой:
 
 ```
 HTTP 200 OK 
@@ -86,7 +86,7 @@ Vary: Accept
 Allow: POST
 {"results": "Task was started."}
 ```
-Пример ответа с ошыбкой:
+Пример ответа с ошибкой:
 
 ```
 HTTP 200 OK 
