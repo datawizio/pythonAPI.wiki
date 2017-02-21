@@ -2,7 +2,7 @@
 <table>
  <tr><td>Параметр</td><td>Значение</td></tr>
  <tr><td>function</td><td>upload_to_service<br>clear_client<br>cache_data</td></tr>
- <tr><td>email</td><td>&lt;email&gt;<br>Емейл, на который прийдте оповещение об окончании функции</td></tr>
+ <tr><td>email</td><td>&lt;email&gt;<br>Е-мэйл, на который придет оповещение об окончании функции</td></tr>
 
 </table>
 
