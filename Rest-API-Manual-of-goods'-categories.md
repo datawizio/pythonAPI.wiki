@@ -60,7 +60,7 @@
 <ul>
 <li><code>GET</code> - get one page of the collection </li>
 <li><code>POST</code> - add new goods' category or the list of categories to <em>Manual of goods' categories</em> </li>
-<li><code>OPTIONS</code> - meta-information of the object's structure</li>
+<li><code>OPTIONS</code> - meta-information on the object's structure</li>
 <li><code>HEAD</code> - analog of <code>GET</code>, but returns only the title of the answer</li>
 </ul>
 <h4 id="5-2-1-get-categories-">5.2.1. <code>GET /categories/</code> - get one page of the collection.</h4>
@@ -235,7 +235,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <h5 id="-">Error notification:</h5>
 <p>In the case of the error server returns the answer with the corresponding status and the error notification noted in the position of the object where the error happenned, opposite the name of the field with which this error is connected. If the error concerns not the certan field but the whole object, then the error notification will be noted opposite the key <code>non_field_errors</code>. </p>
 <p>NOTE. Every error notification embodies <em>collection</em> (<em>file</em>) of lines of symbols. </p>
-<p>Sample of the answer of the server if the error occurs (field <code>parent_id</code> of thefirst object is transfered incorrectly): </p>
+<p>Sample of the answer of the server if the error occurs (field <code>parent_id</code> of the first object is transfered incorrectly): </p>
 <pre><code>HTTP 400 BAD REQUEST
 Content-Type: application/json
 Vary: Accept
@@ -250,7 +250,7 @@ Allow: GET, POST, HEAD, OPTIONS
     {}
 ]
 </code></pre><p>Apparently the error occured in the first object in the field <code>parent_id</code>. Here the reason of the error is noted.</p>
-<h4 id="5-2-4-options-categories-">5.2.4. <code>OPTIONS /categories/</code> - meta-information of the object's structure</h4>
+<h4 id="5-2-4-options-categories-">5.2.4. <code>OPTIONS /categories/</code> - meta-information on the object's structure</h4>
 <p>JSON-structure is returned when the given command is performed: </p>
 <p><code>OPTIONS /api/v1/categories/</code> </p>
 <pre><code>HTTP 200 OK
@@ -368,7 +368,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>PUT</code> - <em>entirely</em> replace the objet on the server by a new one </li>
 <li><code>PATCH</code> - change the meaning of <em>specific</em> firlds of the object </li>
 <li><code>DELETE</code> - remove from <em>Manual of goods' categories</em> object with <code>category_id={id}</code></li>
-<li><code>OPTIONS</code> - meta-information of the object's structure </li>
+<li><code>OPTIONS</code> - meta-information on the object's structure </li>
 <li><code>HEAD</code> - analog of <code>GET</code>, but returns only the title of the answer </li>
 </ul>
 <h4 id="6-2-1-get-category_id-id-">6.2.1. <code>GET</code> - get object from <code>category_id={id}</code></h4>
@@ -422,7 +422,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li><code>format=json</code> - Interact with the server in JSON format</li>
 <li><code>format=api</code> - Interact with the server in HTML format (test platform)</li>
 </ul>
-<h5 id="-">Data request::</h5>
+<h5 id="-">Data request:</h5>
 <p>In the request JSON-object is transmitted with the new meaning of the object </p>
 <p>All three fields are important: <code>category_id</code>, <code>parent_id</code> і <code>name</code>. Field <code>parent_id</code> can be null, if the category has no parent (upper-level category). The order of the fields is not fundamental.</p>
 <p>Sample of request to replace object in <em>List of cashiers' terminals</em>: </p>
@@ -448,7 +448,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h5 id="-constraints-">Constraints(Constraints):</h5>
 <ul>
-<li>If the object with the identificator <code>category_id</code> already exists on the server, тthen the given request replaces the object on the server (replace) without warning.</li>
+<li>If the object with the identificator <code>category_id</code> already exists on the server, then the given request replaces the object on the server (replace) without warning.</li>
 <li>The object can not be added to the server if the parent category does not ALREADY exist with the mentioned identificator <code>parent_id</code> </li>
 <li>Field <code>name</code> can not be empty.</li>
 </ul>
@@ -481,15 +481,15 @@ Allow: GET, POST, HEAD, OPTIONS
 <h5 id="-">Data request:</h5>
 <p>In the request JSON-object with the new meaning of <em>specific</em> fields of objects is delivered </p>
 <p>All three fields are important: <code>category_id</code>, <code>shop_id</code> and <code>name</code>. </p>
-<p>Приклад запиту на заміну значення поля <code>name</code> для об'єкта з <code>category_id=100</code> в <em>Довіднику категорій товарів</em>: </p>
+<p>Sample of request to change the meaning of the field <code>name</code> for the object from <code>category_id=100</code> in <em>Manual of goods' categories</em>: </p>
 <p><code>PATCH http://api.datawiz.io/api/v1/categories/100/.json</code> </p>
 <pre><code>{
      &quot;name&quot;: &quot;category #100&quot; 
 }
-</code></pre><h5 id="-">Відповідь сервера:</h5>
-<p>При коректній обробці запиту сервер повертає код статусу 200 і змінений об'єкт із заповненим полем <code>url</code>. </p>
-<p>ПРИМІТКА! Якщо змінювалось поле <code>category_id</code>, то і поле <code>url</code> також зміниться! </p>
-<p>Приклад відповіді сервера: </p>
+</code></pre><h5 id="-">Answer of the server:</h5>
+<p>If the request was processed properly, server returns the code of status 200 and the modified object with completed field <code>url</code>. </p>
+<p>NOTE! If the field <code>category_id</code> was changed, then the field <code>url</code> also changes! </p>
+<p>Sample of the answer of the server: </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application/json 
 Vary: Accept 
@@ -502,16 +502,16 @@ Allow: GET, POST, HEAD, OPTIONS
     &quot;parent_id&quot;: &quot;3&quot;, 
     &quot;parent_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/3/&quot;
 }
-</code></pre><h5 id="-constraints-">Обмеження (Constraints):</h5>
+</code></pre><h5 id="-constraints-">Constraints (Constraints):</h5>
 <ul>
-<li>Якщо об'єкт з ідентифікатором <code>category_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
-<li>Не можна добавити на сервер об'єкт, якщо ВЖЕ не існує батьківської категорії з вказаним ідентифікатором <code>parent_id</code> </li>
-<li>Поле <code>name</code> не може бути порожнім.</li>
+<li>If the object with the identificator <code>category_id</code> already exists on the server, then the given request replaces the object on the server (replace) without warning.</li>
+<li>The object can not be added to the server if the parent category does not ALREADY exist with the mentioned identificator <code>parent_id</code> </li>
+<li>Field <code>name</code> can not be empty.</li>
 </ul>
-<h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не визначеного поля, а всього об'єкту, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
-<p>ПРИМІТКА. Кожне повідомлення про помилку являє собою <em>колекцію</em> (<em>масив</em>) рядків символів. </p>
-<p>Приклад відповіді сервера при виникненні помилки (поле <code>name</code> передано порожнім): </p>
+<h5 id="-">Error notification:</h5>
+<p>In the case of the error server returns the answer with the corresponding status and the error notification noted opposite the name of the field with which this error is connected.  If the error concerns not the certan field but the whole object, then the error notification will be noted opposite the key <code>non_field_errors</code>. </p>
+<p>NOTE. Every error notification embodies <em>collection</em> (<em>file</em>) of lines of symbols. </p>
+<p>Sample of the answer of the server if the error occurs (field <code>name</code> is empty): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
@@ -521,34 +521,34 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="6-2-4-delete-categories-id-">6.2.4. <code>DELETE /categories/{id}/</code> - вилучити із <em>Довідника категорій товарів</em></h4>
-<p>Команда <code>DELETE</code> використовується для вилучення вказаного об'єкта із <em>Довідника категорій товарів</em> </p>
-<p>Вид команди: <code>DELETE http://api.datawiz.io/api/v1/categories/100/</code> - вилучити об'єкт з category_id=<code>100</code></p>
-<h5 id="-">Суфікси:</h5>
+</code></pre><h4 id="6-2-4-delete-categories-id-">6.2.4. <code>DELETE /categories/{id}/</code> - delete from <em>Manual of goods' categories</em></h4>
+<p>Command <code>DELETE</code> is used to delete the certain object from <em>Manual of goods' categories</em> </p>
+<p>Type of command: <code>DELETE http://api.datawiz.io/api/v1/categories/100/</code> - delete object from category_id=<code>100</code></p>
+<h5 id="-">Suffixes:</h5>
 <ul>
-<li><code>.json</code> - взаємодіяти з сервером в форматі JSON </li>
-<li><code>.api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
+<li><code>.json</code> - Interact with the server in JSON format </li>
+<li><code>.api</code> - Interact with the server in HTML format (test platform)</li>
 </ul>
-<h5 id="-">Параметри:</h5>
+<h5 id="-">Parametres:</h5>
 <ul>
-<li><code>format=json</code> - взаємодіяти з сервером в форматі JSON</li>
-<li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
+<li><code>format=json</code> - Interact with the server in JSON format</li>
+<li><code>format=api</code> - Interact with the server in HTML format (test platform)</li>
 </ul>
-<h5 id="-">Данні запиту:</h5>
-<p>В запиті нічого передавати не потрібно. </p>
-<h5 id="-">Відповідь сервера:</h5>
-<p>При коректній обробці запиту сервер повертає код статусу <em>204 NO CONTENT</em>.</p>
-<p>Приклад відповіді сервера: </p>
+<h5 id="-">Data request:</h5>
+<p>Nothing should be transmitted in the request. </p>
+<h5 id="-">Answer of the server:</h5>
+<p>If the request was processed properly, server returns the code of status <em>204 NO CONTENT</em>.</p>
+<p>Sample of the answer of the server: </p>
 <pre><code>HTTP 204 NO CONTENT 
 Content-Type: application/json 
 Vary: Accept 
 Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
-</code></pre><h5 id="-constraints-">Обмеження(Constraints):</h5>
+</code></pre><h5 id="-constraints-">Constraints(Constraints):</h5>
 <ul>
-<li>Не можна видалити категорію, якщо у неї є &#39;діти&#39; і/або на неї посилаються об'єкти із <em>Довідника номенклатури</em> (<em>Довідника товарів</em>) </li>
+<li>The category can not be deleted if it has &#39;children&#39; and/or objects from <em>Manual of nomenclature</em> (<em>Manual of goods</em>) are referred to it</li>
 </ul>
-<h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним в ключі <code>detail</code>: </p>
+<h5 id="-">Error notification:</h5>
+<p>In the case of the error server returns the answer with the corresponding status and the error notification noted in the key <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -557,8 +557,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="6-2-5-options-categories-id-">6.2.5.<code>OPTIONS /categories/{id}/</code> - мета-інформація по структурі об'єкта</h4>
-<p>При виконанні даної команди повертається така JSON-структура: </p>
+</code></pre><h4 id="6-2-5-options-categories-id-">6.2.5.<code>OPTIONS /categories/{id}/</code> - meta-information on the object's structure</h4>
+<p>When the command is performed the given JSON-structure is returned: </p>
 <p><code>OPTIONS /api/v1/categories/100/</code> </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
