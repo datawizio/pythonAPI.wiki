@@ -76,7 +76,7 @@
 <li><code>page_size={nn}</code> - set up the size of the page equal <code>{nn}</code> objects </li>
 <li><code>page={n}</code> - load the page <code>{n}</code></li>
 <li><code>parent_id={n}</code> - show only categories which belong to the parent category from <code>category id={n}</code></li>
-<li><code>search = {substring}</code> - show only objects in whose field <code>name</code> fragment<em>&quot;{substring}&quot;</em> was found&quot</li>
+<li><code>search = {substring}</code> - show only objects in whose field <code>name</code> fragment<em>&quot;{substring}&quot; was found </em>&quot</li>
 <li><code>ordering=name</code> - sort in the field in alphabetical order (from smallest - to biggest) </li>
 <li><code>ordering=-name</code> - sort in the field in alphabetical order </li>
 </ul>
