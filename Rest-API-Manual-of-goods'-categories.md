@@ -141,7 +141,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li><code>format=api</code> - Interact with the server in HTML format (test platform) </li>
 </ul>
 <h5 id="-">Data request:</h5>
-<p>In the request JSON-object e.g. <em>словник (dictionary)</em> is delivered, which describes the new category. All fields are important: <code>category_id</code>, <code>parent_id</code> та <code>name</code>. Field <code>parent_id</code> can be null, if the category does not have the parent category (upper-level category). The order of the fields is not fundamental.</p>
+<p>In the request JSON-object e.g. <em>dictionary (dictionary)</em> is delivered, which describes the new category. All fields are important: <code>category_id</code>, <code>parent_id</code> and <code>name</code>. Field <code>parent_id</code> can be null, if the category does not have the parent category (upper-level category). The order of the fields is not fundamental.</p>
 <p>Sample of request to add one new object to <em>Manual of goods' categories</em>: 
 <code>POST http://api.datawiz.io/api/v1/categories/.json</code> </p>
 <pre><code>{
@@ -305,7 +305,7 @@ Allow: GET, POST, HEAD, OPTIONS
     }
 }
 </code></pre><h2 id="6-categories-id-">6. Resource <code>categories/{id}</code> - defined object from <em>Manual of goods' categories</em></h2>
-<p>When using resource code>/categories/{id}</code> you can get from the server, modificate entirely or partly, and also delete the chosen object from <em>Manual of goods' categories</em>. In order to choose the needed object you should change <code>{id}</code> in URL resource to the identificator from field <code>category_id</code> of the existing object. The list of the existing objects and their identificators you can get when using command &#39;GET /categories/&#39; (for more information see paragraph <em>&quot;[5. Resource <code>/categories/</code> (Manual of goods' categories, Collection)]&quot;</em>) </p>
+<p>When using resource <code>/categories/{id}</code> you can get from the server, modificate entirely or partly, and also delete the chosen object from <em>Manual of goods' categories</em>. In order to choose the needed object you should change <code>{id}</code> in URL resource to the identificator from field <code>category_id</code> of the existing object. The list of the existing objects and their identificators you can get when using command &#39;GET /categories/&#39; (for more information see paragraph <em>&quot;[5. Resource <code>/categories/</code> (Manual of goods' categories, Collection)]&quot;</em>) </p>
 <h3 id="6-1-">6.1. Object's structure:</h3>
 <table>
 <thead>
@@ -424,7 +424,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 </ul>
 <h5 id="-">Data request:</h5>
 <p>In the request JSON-object is transmitted with the new meaning of the object </p>
-<p>All three fields are important: <code>category_id</code>, <code>parent_id</code> і <code>name</code>. Field <code>parent_id</code> can be null, if the category has no parent (upper-level category). The order of the fields is not fundamental.</p>
+<p>All three fields are important: <code>category_id</code>, <code>parent_id</code> and <code>name</code>. Field <code>parent_id</code> can be null, if the category has no parent (upper-level category). The order of the fields is not fundamental.</p>
 <p>Sample of request to replace object in <em>List of cashiers' terminals</em>: </p>
 <p><code>PUT http://api.datawiz.io/api/v1/categories/126/.json</code> </p>
 <pre><code>{
@@ -432,7 +432,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
      &quot;name&quot;: &quot;Cookery (new)&quot;,
      &quot;parent_id&quot;: &quot;3&quot;
 }
-</code></pre><p>Here fields <code>parent_id</code> and <code>name</code> are replaced. Notice that if themeaning of the key field is replaced (<code>identifier</code>, in our case- <code>category_id</code>), this field changes everywhere and all the connections wil be saved.</p>
+</code></pre><p>Here fields <code>parent_id</code> and <code>name</code> are replaced. Notice that if the meaning of the key field is replaced (<code>identifier</code>, in our case - <code>category_id</code>), this field changes everywhere and all the connections will be saved.</p>
 <h5 id="-">Answer of the server:</h5>
 <p>If the request was processed properly, server returns the code of status 200 and status of the object's creation. </p>
 <p>Sample of the answer of the server: </p>
