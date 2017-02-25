@@ -72,7 +72,7 @@
 </ul>
 <h5 id="-">Parameters:</h5>
 <ul>
-<li><code>format=json|api</code> - analogue of the above suffixes </li>
+<li><code>format=json|api</code> - analog of the above suffixes </li>
 <li><code>page_size={nn}</code> - set up the size of the page equal <code>{nn}</code> objects </li>
 <li><code>page={n}</code> - load the page <code>{n}</code></li>
 <li><code>parent_id={n}</code> - show only categories which belong to the parent category from <code>category id={n}</code></li>
@@ -194,7 +194,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li>`format=api - Interact with the server in HTML format (test platform) </li>
 </ul>
 <h5 id="-">Data request:</h5>
-<p>In the request JSON-object e.g. <em>список (list)</em> is delivered, which contains one or more objects which describe the new category. Transfer to the server not one by one but block-by-block allows to increase the data transfer rate.</p>
+<p>In the request JSON-object e.g. <em>list (list)</em> is delivered, which contains one or more objects which describe the new category. Transfer to the server not one by one but block-by-block allows to increase the data transfer rate.</p>
 <p>Sample of the request to add three new objects to <em>Manual of goods' categories</em>:
 <code>POST http://api.datawiz.io/api/v1/categories/.json</code> </p>
 <pre><code>[
@@ -304,18 +304,18 @@ Allow: GET, POST, HEAD, OPTIONS
         }
     }
 }
-</code></pre><h2 id="6-categories-id-">6. Ресурс <code>categories/{id}</code> - визначений об'єкт із <em>Довідника категорій товарів</em></h2>
-<p>Скориставшись ресурсом <code>/categories/{id}</code> можна отримати з сервера, модифікувати повністю чи частково, а також видалити вибраний об'єкт із <em>Довідника категорій товарів</em>. Для вибору потрібного об'єкта необхідно замінити <code>{id}</code> в URL ресурсу на ідентифікатор із поля <code>category_id</code> існуючого об'єкта. Перелік існуючих об'єктів і їх ідентифікаторів можна отримати скориставшись командою &#39;GET /categories/&#39; (детальніше див.розділ <em>&quot;[5. Ресурс <code>/categories/</code> (Довідник категорій товарів, Колекція)]&quot;</em>) </p>
-<h3 id="6-1-">6.1. Структура об'єкта:</h3>
+</code></pre><h2 id="6-categories-id-">6. Resource <code>categories/{id}</code> - defined object from <em>Manual of goods' categories</em></h2>
+<p>When using resource code>/categories/{id}</code> you can get from the server, modificate entirely or partly, and also delete the chosen object from <em>Manual of goods' categories</em>. In order to choose the needed object you should change <code>{id}</code> in URL resource to the identificator from field <code>category_id</code> of the existing object. The list of the existing objects and their identificators you can get when using command &#39;GET /categories/&#39; (for more information see paragraph <em>&quot;[5. Resource <code>/categories/</code> (Manual of goods' categories, Collection)]&quot;</em>) </p>
+<h3 id="6-1-">6.1. Object's structure:</h3>
 <table>
 <thead>
 <tr>
-<th>Назва поля</th>
-<th>Тип поля</th>
-<th style="text-align:center">розмір</th>
-<th style="text-align:center">Обов'язково</th>
-<th>Тільки читання</th>
-<th style="text-align:left">Примітка</th>
+<th>Name of the field</th>
+<th>Type of the field</th>
+<th style="text-align:center">size</th>
+<th style="text-align:center">Necessary</th>
+<th>Only reading</th>
+<th style="text-align:left">Note</th>
 </tr>
 </thead>
 <tbody>
@@ -323,68 +323,68 @@ Allow: GET, POST, HEAD, OPTIONS
 <td><code>url</code></td>
 <td>URL</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td>так</td>
-<td style="text-align:left">url цього об'єкта</td>
+<td style="text-align:center">no</td>
+<td>yes</td>
+<td style="text-align:left">url of this object</td>
 </tr>
 <tr>
 <td><code>category_id</code></td>
-<td>рядок</td>
+<td>line</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">так</td>
-<td>ні</td>
-<td style="text-align:left">повинен бути унікальним та відповідати<code>id</code> категорії товару з клієнтської  бухгалтерської програми</td>
+<td style="text-align:center">yes</td>
+<td>no</td>
+<td style="text-align:left">should be unique and correspond to <code>id</code> of the goods' category from the client's account program</td>
 </tr>
 <tr>
 <td><code>parent_id</code></td>
 <td>рядок</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">так</td>
-<td>ні</td>
-<td style="text-align:left">ідентифікатор батьківської категорії чи null (для категорій верхнього рівня). <code>parent_id</code> повинен відповідати <code>id</code> категорії товару з клієнтської  бухгалтерської програми</td>
+<td style="text-align:center">yes</td>
+<td>no</td>
+<td style="text-align:left">identificator of the parent category or null (for the categories of the upper level). <code>parent_id</code> should correspond to <code>id</code> of the goods' category from the client's account program</td>
 </tr>
 <tr>
 <td><code>name</code></td>
-<td>рядок</td>
+<td>line</td>
 <td style="text-align:center">100</td>
-<td style="text-align:center">так</td>
-<td>ні</td>
-<td style="text-align:left">найменування категорії товару</td>
+<td style="text-align:center">yes</td>
+<td>no</td>
+<td style="text-align:left">name of the goods' category</td>
 </tr>
 <tr>
 <td><code>parent_url</code></td>
 <td>URL</td>
 <td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td>так</td>
-<td style="text-align:left">URL батьківської категорії</td>
+<td style="text-align:center">no</td>
+<td>yes</td>
+<td style="text-align:left">URL of the parent's category</td>
 </tr>
 </tbody>
 </table>
-<h3 id="6-2-">6.2. Доступні команди:</h3>
-<p>З ресурсом <code>/categories/{id}</code> підтримують наступні команди: </p>
+<h3 id="6-2-">6.2. Available commands:</h3>
+<p>With resource <code>/categories/{id}</code> following commands are performed: </p>
 <ul>
-<li><code>GET</code> - отримати об'єкт з <code>category_id={id}</code></li>
-<li><code>PUT</code> - <em>повністю</em> замінити об'єкт на сервері новим </li>
-<li><code>PATCH</code> - змінити значення <em>окремих</em> полів об'єкта </li>
-<li><code>DELETE</code> - вилучити із <em>Довідника категорій товарів</em> об'єкт з <code>category_id={id}</code></li>
-<li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
-<li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </li>
+<li><code>GET</code> - get object from <code>category_id={id}</code></li>
+<li><code>PUT</code> - <em>entirely</em> replace the objet on the server by a new one </li>
+<li><code>PATCH</code> - change the meaning of <em>specific</em> firlds of the object </li>
+<li><code>DELETE</code> - remove from <em>Manual of goods' categories</em> object with <code>category_id={id}</code></li>
+<li><code>OPTIONS</code> - meta-information of the object's structure </li>
+<li><code>HEAD</code> - analog of <code>GET</code>, but returns only the title of the answer </li>
 </ul>
-<h4 id="6-2-1-get-category_id-id-">6.2.1. <code>GET</code> - отримати об'єкт з <code>category_id={id}</code></h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/categories/1-1</code> - отримати об'єкт з <code>category_id=&quot;1-1&quot;</code> </p>
-<h5 id="-">Суфікси:</h5>
+<h4 id="6-2-1-get-category_id-id-">6.2.1. <code>GET</code> - get object from <code>category_id={id}</code></h4>
+<p>Type of the command: <code>GET http://api.datawiz.io/api/v1/categories/1-1</code> - get object from <code>category_id=&quot;1-1&quot;</code> </p>
+<h5 id="-">Suffixes:</h5>
 <ul>
-<li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
-<li><code>.api</code> - Отримати відповідь з сервера в форматі HTML (тестова платформа) </li>
+<li><code>.json</code> - Get the answer from the server in JSON format </li>
+<li><code>.api</code> - Get the answer from the server in HTML format (test platform) </li>
 </ul>
-<h5 id="-">Параметри:</h5>
+<h5 id="-">Parametres:</h5>
 <ul>
-<li><code>format=json|api</code> - встановити формат даних. Аналог вищевказаних суфіксів </li>
+<li><code>format=json|api</code> - determine data format. Analog of the above suffixes </li>
 </ul>
-<h5 id="-">Відповідь з сервера:</h5>
-<p>При відправлені на сервер команди <code>GET /categories/{id}</code> з порожнім тілом запиту сервер повертає об'єкт заданої структури в форматі JSON чи повідомлення про помилку. </p>
-<p>Наприклад , <code>GET http://api.datawiz.io/api/v1/categories/126/.json</code>: </p>
+<h5 id="-">Answer from the server:</h5>
+<p>When the command <code>GET /categories/{id}</code> is send to the server with the empty body request, server returns object of the stated structure in JSON format or the error notification. </p>
+<p>Example, <code>GET http://api.datawiz.io/api/v1/categories/126/.json</code>: </p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
@@ -393,12 +393,12 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
     &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/categories/126/&quot;, 
     &quot;category_id&quot;: &quot;126&quot;, 
-    &quot;name&quot;: &quot;Кулінарія&quot;, 
+    &quot;name&quot;: &quot;Cookery&quot;, 
     &quot;parent_id&quot;: &quot;2&quot;, 
     &quot;parent_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;
 }
-</code></pre><h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним в ключі <code>detail</code>: </p>
+</code></pre><h5 id="-">Error notification:</h5>
+<p>In the case of the error, server returns the answer with the appropriate status, and also the error notification posted in the key <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -407,35 +407,35 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="6-2-2-put-categories-id-">6.2.2. <code>PUT /categories/{id}/</code> - <em>повністю</em> замінити об'єкт на сервері новим</h4>
-<p>Фактично даний запит працює, як два послідовних запити: 
-1 Видалити об'єкт із старим category_id = {id} (<code>DELETE</code>) 
-2 Створити новий об'єкт із новим <code>category_id</code> (<code>POST</code>) </p>
-<p>Вид команди: <code>PUT http://api.datawiz.io/api/v1/categories/126/.json</code> - замінити об'єкт з category_id=&quot;126&quot; на інший</p>
-<h5 id="-">Суфікси:</h5>
+</code></pre><h4 id="6-2-2-put-categories-id-">6.2.2. <code>PUT /categories/{id}/</code> - <em>entirely</em> replace the object on the server by a new one</h4>
+<p>Practically this request works as two sequential requests: 
+1 Delete the object with the old category_id = {id} (<code>DELETE</code>) 
+2 Create new object with new <code>category_id</code> (<code>POST</code>) </p>
+<p>Type of the command: <code>PUT http://api.datawiz.io/api/v1/categories/126/.json</code> - replace the object from category_id=&quot;126&quot; with another</p>
+<h5 id="-">Suffixes:</h5>
 <ul>
-<li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
-<li><code>.api</code> - Взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
+<li><code>.json</code> - Interact with the server in JSON format </li>
+<li><code>.api</code> - Interact with the server in HTML format (test platform)</li>
 </ul>
-<h5 id="-">Параметри:</h5>
+<h5 id="-">Parametres:</h5>
 <ul>
-<li><code>format=json</code> - взаємодіяти з сервером в форматі JSON</li>
-<li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
+<li><code>format=json</code> - Interact with the server in JSON format</li>
+<li><code>format=api</code> - Interact with the server in HTML format (test platform)</li>
 </ul>
-<h5 id="-">Дані запиту:</h5>
-<p>В запиті передається JSON-об'єкт із новим значенням об'єкта </p>
-<p>Важливі всі три поля: <code>category_id</code>, <code>parent_id</code> і <code>name</code>. Поле <code>parent_id</code> може приймати значення null, якщо категорія не має батьківської (категорія верхнього рівня). Порядок слідування полів не принциповий.</p>
-<p>Приклад запиту на заміну об'єкта в <em>Списку касових терміналів</em>: </p>
+<h5 id="-">Data request::</h5>
+<p>In the request JSON-object is transmitted with the new meaning of the object </p>
+<p>All three fields are important: <code>category_id</code>, <code>parent_id</code> і <code>name</code>. Field <code>parent_id</code> can be null, if the category has no parent (upper-level category). The order of the fields is not fundamental.</p>
+<p>Sample of request to replace object in <em>List of cashiers' terminals</em>: </p>
 <p><code>PUT http://api.datawiz.io/api/v1/categories/126/.json</code> </p>
 <pre><code>{
      &quot;category_id&quot;: &quot;126&quot;, 
-     &quot;name&quot;: &quot;Кулінарія (нова)&quot;,
+     &quot;name&quot;: &quot;Cookery (new)&quot;,
      &quot;parent_id&quot;: &quot;3&quot;
 }
-</code></pre><p>Тут під заміну попадають поля <code>parent_id</code> і <code>name</code>. Зауважимо, що при заміні значення ключового поля (<code>identifier</code>, в даному випадку- <code>category_id</code>), дане поле зміниться всюди, і всі зв'язки збережуться.</p>
-<h5 id="-">Відповідь сервера:</h5>
-<p>При коректній обробці запиту сервер повертає код статусу 200 і статус створення об'єкта. </p>
-<p>Приклад відповіді сервера: </p>
+</code></pre><p>Here fields <code>parent_id</code> and <code>name</code> are replaced. Notice that if themeaning of the key field is replaced (<code>identifier</code>, in our case- <code>category_id</code>), this field changes everywhere and all the connections wil be saved.</p>
+<h5 id="-">Answer of the server:</h5>
+<p>If the request was processed properly, server returns the code of status 200 and status of the object's creation. </p>
+<p>Sample of the answer of the server: </p>
 <pre><code>HTTP 201 CREATED 
 Content-Type: application/json 
 Vary: Accept 
@@ -446,16 +446,16 @@ Allow: GET, POST, HEAD, OPTIONS
     &quot;updated&quot;: 0, 
     &quot;inserted&quot;: 1
 }
-</code></pre><h5 id="-constraints-">Обмеження(Constraints):</h5>
+</code></pre><h5 id="-constraints-">Constraints(Constraints):</h5>
 <ul>
-<li>Якщо об'єкт з ідентифікатором <code>category_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
-<li>Не можна добавити на сервер об'єкт, якщо ВЖЕ не існує батьківської категорії із вказаним ідентифікатором <code>parent_id</code> </li>
-<li>Поле <code>name</code> не може бути порожнім.</li>
+<li>If the object with the identificator <code>category_id</code> already exists on the server, тthen the given request replaces the object on the server (replace) without warning.</li>
+<li>The object can not be added to the server if the parent category does not ALREADY exist with the mentioned identificator <code>parent_id</code> </li>
+<li>Field <code>name</code> can not be empty.</li>
 </ul>
-<h5 id="-">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
-<p>ПРИМІТКА. Кожне повідомлення про помилку являє собою <em>колекцію</em> (<em>масив</em>) рядків символів. </p>
-<p>Приклад відповіді сервера при виникненні помилки (поле <code>name</code> передано порожнім): </p>
+<h5 id="-">Error notification:</h5>
+<p>In the case of the error server returns the answer with the corresponding status and the error notification noted opposite the name of the field with which this error is connected. If the error concerns not the certan field but the whole object, then the error notification will be noted opposite the key <code>non_field_errors</code>. </p>
+<p>NOTE. Every error notification embodies <em>collection</em> (<em>file</em>) of lines of symbols. </p>
+<p>Sample of the answer of the server if the error occurs (field <code>name</code> is empty): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
@@ -465,22 +465,22 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="6-2-3-patch-categories-id-">6.2.3. <code>PATCH /categories/{id}/</code> - змінити значення <em>окремих</em> полів об'єкта</h4>
-<p>Команда <code>PATCH</code> використовується, якщо потрібно змінити окремі поля об'єкта. Команда <code>PATCH</code> у всьому схожа на команду <code>PUT</code>, тільки в ній можна вказувати не ввесь об'єкт, а тільки ті поля, які необхідно змінити. </p>
-<p>Вид команди: <code>PATCH http://api.datawiz.io/api/v1/categories/1-100/.json</code> - замінити окремі поля об'єкта з <code>category_id=1-100</code> на інші</p>
-<h5 id="-">Суфікси:</h5>
+</code></pre><h4 id="6-2-3-patch-categories-id-">6.2.3. <code>PATCH /categories/{id}/</code> - change the meaning of the <em>specific</em> fields of the object</h4>
+<p>Command <code>PATCH</code> is used is specific fields of the object should be changed. Command <code>PATCH</code> is similar to command <code>PUT</code>, but here you can instruct not the entire object, but only those fields needed to be changed. </p>
+<p>Type of command: <code>PATCH http://api.datawiz.io/api/v1/categories/1-100/.json</code> - change specific fields of the object from <code>category_id=1-100</code> to others</p>
+<h5 id="-">Suffixes:</h5>
 <ul>
-<li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
-<li><code>.api</code> - Взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
+<li><code>.json</code> - Interact with the server in JSON format </li>
+<li><code>.api</code> -  Interact with the server in HTML format (test platform)</li>
 </ul>
-<h5 id="-">Параметри:</h5>
+<h5 id="-">Parametres:</h5>
 <ul>
-<li><code>format=json</code> - взаємодіяти з сервером в форматі JSON</li>
-<li><code>format=api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа)</li>
+<li><code>format=json</code> - Interact with the server in JSON format</li>
+<li><code>format=api</code> - Interact with the server in HTML format (test platform)</li>
 </ul>
-<h5 id="-">Дані запиту:</h5>
-<p>В запиті передається JSON-об'єкт з новим значенням <em>окремих</em> полів об'єкта </p>
-<p>Важливі всі три поля: <code>category_id</code>, <code>shop_id</code> і <code>name</code>. </p>
+<h5 id="-">Data request:</h5>
+<p>In the request JSON-object with the new meaning of <em>specific</em> fields of objects is delivered </p>
+<p>All three fields are important: <code>category_id</code>, <code>shop_id</code> and <code>name</code>. </p>
 <p>Приклад запиту на заміну значення поля <code>name</code> для об'єкта з <code>category_id=100</code> в <em>Довіднику категорій товарів</em>: </p>
 <p><code>PATCH http://api.datawiz.io/api/v1/categories/100/.json</code> </p>
 <pre><code>{
