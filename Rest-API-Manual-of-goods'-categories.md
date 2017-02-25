@@ -5,7 +5,7 @@
 <thead>
 <tr>
 <th>Name of the field</th>
-<th>Type of the fieldя</th>
+<th>Type of the field</th>
 <th style="text-align:center">size</th>
 <th style="text-align:center">Necessary</th>
 <th>Only reading</th>
