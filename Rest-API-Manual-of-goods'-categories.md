@@ -55,8 +55,8 @@
 </tr>
 </tbody>
 </table>
-<h3 id="5-2-">5.2. Available instructions</h3>
-<p>With resource <code>/categories/</code> following instructions are performed: </p>
+<h3 id="5-2-">5.2. Available commands</h3>
+<p>With resource <code>/categories/</code> following commands are performed: </p>
 <ul>
 <li><code>GET</code> - get one page of the collection </li>
 <li><code>POST</code> - add new goods' category or the list of categories to <em>Manual of goods' categories</em> </li>
