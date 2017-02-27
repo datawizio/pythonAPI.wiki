@@ -1,5 +1,5 @@
-<h2 id="5-categories-">5. Resource <code>/categories/</code> (Manual of goods' categories, Collections)</h2>
-<p><em>Manual of goods' categories</em> - is an hierarchical (treelike) list of goods' categories. With the help of resource <code>/categories/</code> you can get the access to the list of goods' categories, and also add new categories to the manual and delete the unnecessary ones. </p>
+<h2 id="5-categories-">5. Resource <code>/categories/</code> (Manual of products'  categories, Collections)</h2>
+<p><em>Manual of products' categories</em> - is an hierarchical (treelike) list of products' categories. With the help of resource <code>/categories/</code> you can get the access to the list of products' categories, and also add new categories to the manual and delete the unnecessary ones. </p>
 <h3 id="5-1-">5.1. Object's structure:</h3>
 <table>
 <thead>
@@ -27,7 +27,7 @@
 <td style="text-align:center">50</td>
 <td style="text-align:center">yes</td>
 <td>no</td>
-<td style="text-align:left">should be unique and correspond to <code>id</code> of the goods' category from the client's account program </td>
+<td style="text-align:left">should be unique and correspond to <code>id</code> of the product's category from the client's account program </td>
 </tr>
 <tr>
 <td><code>parent_id</code></td>
@@ -35,7 +35,7 @@
 <td style="text-align:center">50</td>
 <td style="text-align:center">yes</td>
 <td>no</td>
-<td style="text-align:left">identificator of the parent category or null (for the categories of the upper level). <code>parent_id</code> should correspond to <code>id</code> of the goods' category from the client's account program</td>
+<td style="text-align:left">identificator of the parent category or null (for the categories of the upper level). <code>parent_id</code> should correspond to <code>id</code> of the product's category from the client's account program</td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -43,7 +43,7 @@
 <td style="text-align:center">100</td>
 <td style="text-align:center">yes</td>
 <td>no</td>
-<td style="text-align:left">name of the goods' category</td>
+<td style="text-align:left">name of the product's category</td>
 </tr>
 <tr>
 <td><code>parent_url</code></td>
@@ -59,7 +59,7 @@
 <p>With resource <code>/categories/</code> following commands are performed: </p>
 <ul>
 <li><code>GET</code> - get one page of the collection </li>
-<li><code>POST</code> - add new goods' category or the list of categories to <em>Manual of goods' categories</em> </li>
+<li><code>POST</code> - add new product's category or the list of categories to <em>Manual of products' categories</em> </li>
 <li><code>OPTIONS</code> - meta-information on the object's structure</li>
 <li><code>HEAD</code> - analog of <code>GET</code>, but returns only the title of the answer</li>
 </ul>
@@ -128,7 +128,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
-</code></pre><h4 id="5-2-2-post-categories-">5.2.2. <code>POST /categories/</code> - add one object to <em>Manual of goods' categories</em></h4>
+</code></pre><h4 id="5-2-2-post-categories-">5.2.2. <code>POST /categories/</code> - add one object to <em>Manual of products' categories</em></h4>
 <p>Type of the command: <code>POST http://api.datawiz.io/api/v1/categories/?format=json</code> </p>
 <h5 id="-">Suffixes:</h5>
 <ul>
@@ -142,7 +142,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 </ul>
 <h5 id="-">Data request:</h5>
 <p>In the request JSON-object e.g. <em>dictionary (dictionary)</em> is delivered, which describes the new category. All fields are important: <code>category_id</code>, <code>parent_id</code> and <code>name</code>. Field <code>parent_id</code> can be null, if the category does not have the parent category (upper-level category). The order of the fields is not fundamental.</p>
-<p>Sample of request to add one new object to <em>Manual of goods' categories</em>: 
+<p>Sample of request to add one new object to <em>Manual of products' categories</em>: 
 <code>POST http://api.datawiz.io/api/v1/categories/.json</code> </p>
 <pre><code>{
     &quot;category_id&quot;: &quot;124&quot;, 
@@ -181,7 +181,7 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="5-2-3-post-categories-bulk-">5.2.3. <code>POST /categories/</code> - batch (<em>bulk</em>) object's addition to <em>Manual of goods' categories</em></h4>
+</code></pre><h4 id="5-2-3-post-categories-bulk-">5.2.3. <code>POST /categories/</code> - batch (<em>bulk</em>) object's addition to <em>Manual of products' categories</em></h4>
 <p>Type of the command: <code>POST http://api.datawiz.io/api/v1/categories/?format=json</code> </p>
 <h5 id="-">Suffixes:</h5>
 <ul>
@@ -195,7 +195,7 @@ Allow: GET, POST, HEAD, OPTIONS
 </ul>
 <h5 id="-">Data request:</h5>
 <p>In the request JSON-object e.g. <em>list (list)</em> is delivered, which contains one or more objects which describe the new category. Transfer to the server not one by one but block-by-block allows to increase the data transfer rate.</p>
-<p>Sample of the request to add three new objects to <em>Manual of goods' categories</em>:
+<p>Sample of the request to add three new objects to <em>Manual of products' categories</em>:
 <code>POST http://api.datawiz.io/api/v1/categories/.json</code> </p>
 <pre><code>[
     {
@@ -304,8 +304,8 @@ Allow: GET, POST, HEAD, OPTIONS
         }
     }
 }
-</code></pre><h2 id="6-categories-id-">6. Resource <code>categories/{id}</code> - defined object from <em>Manual of goods' categories</em></h2>
-<p>When using resource <code>/categories/{id}</code> you can get from the server, modificate entirely or partly, and also delete the chosen object from <em>Manual of goods' categories</em>. In order to choose the needed object you should change <code>{id}</code> in URL resource to the identificator from field <code>category_id</code> of the existing object. The list of the existing objects and their identificators you can get when using command &#39;GET /categories/&#39; (for more information see paragraph <em>&quot;[5. Resource <code>/categories/</code> (Manual of goods' categories, Collection)]&quot;</em>) </p>
+</code></pre><h2 id="6-categories-id-">6. Resource <code>categories/{id}</code> - defined object from <em>Manual of products' categories</em></h2>
+<p>When using resource <code>/categories/{id}</code> you can get from the server, modificate entirely or partly, and also delete the chosen object from <em>Manual of products' categories</em>. In order to choose the needed object you should change <code>{id}</code> in URL resource to the identificator from field <code>category_id</code> of the existing object. The list of the existing objects and their identificators you can get when using command &#39;GET /categories/&#39; (for more information see paragraph <em>&quot;[5. Resource <code>/categories/</code> (Manual of products' categories, Collection)]&quot;</em>) </p>
 <h3 id="6-1-">6.1. Object's structure:</h3>
 <table>
 <thead>
@@ -333,7 +333,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <td style="text-align:center">50</td>
 <td style="text-align:center">yes</td>
 <td>no</td>
-<td style="text-align:left">should be unique and correspond to <code>id</code> of the goods' category from the client's account program</td>
+<td style="text-align:left">should be unique and correspond to <code>id</code> of the product's category from the client's account program</td>
 </tr>
 <tr>
 <td><code>parent_id</code></td>
@@ -341,7 +341,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <td style="text-align:center">50</td>
 <td style="text-align:center">yes</td>
 <td>no</td>
-<td style="text-align:left">identificator of the parent category or null (for the categories of the upper level). <code>parent_id</code> should correspond to <code>id</code> of the goods' category from the client's account program</td>
+<td style="text-align:left">identificator of the parent category or null (for the categories of the upper level). <code>parent_id</code> should correspond to <code>id</code> of the product's category from the client's account program</td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -349,7 +349,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <td style="text-align:center">100</td>
 <td style="text-align:center">yes</td>
 <td>no</td>
-<td style="text-align:left">name of the goods' category</td>
+<td style="text-align:left">name of the product's category</td>
 </tr>
 <tr>
 <td><code>parent_url</code></td>
@@ -367,7 +367,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li><code>GET</code> - get object from <code>category_id={id}</code></li>
 <li><code>PUT</code> - <em>entirely</em> replace the objet on the server by a new one </li>
 <li><code>PATCH</code> - change the meaning of <em>specific</em> firlds of the object </li>
-<li><code>DELETE</code> - remove from <em>Manual of goods' categories</em> object with <code>category_id={id}</code></li>
+<li><code>DELETE</code> - remove from <em>Manual of products' categories</em> object with <code>category_id={id}</code></li>
 <li><code>OPTIONS</code> - meta-information on the object's structure </li>
 <li><code>HEAD</code> - analog of <code>GET</code>, but returns only the title of the answer </li>
 </ul>
@@ -481,7 +481,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <h5 id="-">Data request:</h5>
 <p>In the request JSON-object with the new meaning of <em>specific</em> fields of objects is delivered </p>
 <p>All three fields are important: <code>category_id</code>, <code>shop_id</code> and <code>name</code>. </p>
-<p>Sample of request to change the meaning of the field <code>name</code> for the object from <code>category_id=100</code> in <em>Manual of goods' categories</em>: </p>
+<p>Sample of request to change the meaning of the field <code>name</code> for the object from <code>category_id=100</code> in <em>Manual of products' categories</em>: </p>
 <p><code>PATCH http://api.datawiz.io/api/v1/categories/100/.json</code> </p>
 <pre><code>{
      &quot;name&quot;: &quot;category #100&quot; 
@@ -521,8 +521,8 @@ Allow: GET, POST, HEAD, OPTIONS
          &quot;This field is required.&quot; 
      ] 
 }
-</code></pre><h4 id="6-2-4-delete-categories-id-">6.2.4. <code>DELETE /categories/{id}/</code> - delete from <em>Manual of goods' categories</em></h4>
-<p>Command <code>DELETE</code> is used to delete the certain object from <em>Manual of goods' categories</em> </p>
+</code></pre><h4 id="6-2-4-delete-categories-id-">6.2.4. <code>DELETE /categories/{id}/</code> - delete from <em>Manual of products' categories</em></h4>
+<p>Command <code>DELETE</code> is used to delete the certain object from <em>Manual of products' categories</em> </p>
 <p>Type of command: <code>DELETE http://api.datawiz.io/api/v1/categories/100/</code> - delete object from category_id=<code>100</code></p>
 <h5 id="-">Suffixes:</h5>
 <ul>
@@ -545,7 +545,7 @@ Vary: Accept
 Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 </code></pre><h5 id="-constraints-">Constraints(Constraints):</h5>
 <ul>
-<li>The category can not be deleted if it has &#39;children&#39; and/or objects from <em>Manual of nomenclature</em> (<em>Manual of goods</em>) are referred to it</li>
+<li>The category can not be deleted if it has &#39;children&#39; and/or objects from <em>Manual of nomenclature</em> (<em>Manual of products'</em>) are referred to it</li>
 </ul>
 <h5 id="-">Error notification:</h5>
 <p>In the case of the error server returns the answer with the corresponding status and the error notification noted in the key <code>detail</code>: </p>
