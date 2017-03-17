@@ -98,7 +98,7 @@
         <td>by</td>
  </tr>
 </table>
-**Examples:**
+<p><b>Examples:</b></p>
 <pre><code>dw = datawiz.DW()</code>
 dw.get_products_sale(products = [2833024, 2286946, 'sum'],by='turnover',</code>
                               shops = [305, 306, 318, 321], 
