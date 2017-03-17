@@ -24,7 +24,8 @@
 
 [Довідник касирів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BA%D0%B0%D1%81%D0%B8%D1%80%D1%96%D0%B2) <br/>
 Це загальний список касирів мережі магазинів (без прив'язки до конкретного магазину). Дозволяє отримати доступ до списку касирів, а також додавати в довідник нові дані.
-<p>[Список чеків](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%87%D0%B5%D0%BA%D1%96%D0%B2) <br/>
+
+[Список чеків](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%87%D0%B5%D0%BA%D1%96%D0%B2) <br/>
 Це список касових чеків, кожен з яких включає в себе список товарних позицій. З допомогою даного ресурсу можна отримати доступ до списку чеків, а також додавати нові чеки.
 
 [Список цін](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%86%D1%96%D0%BD) <br/>
