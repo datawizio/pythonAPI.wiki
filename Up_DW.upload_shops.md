@@ -28,6 +28,7 @@ _Відправляє на сервер інформацію про магази
 <p>Кількість блоків даних, які необхідно пропустити.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_shops('/home/user/shops.csv', skip_chunks=2)
