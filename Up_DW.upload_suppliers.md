@@ -32,6 +32,7 @@ Aбо шлях до файлу *.csv.
      
       
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_suppliers('/home/user/suppliers.csv')
