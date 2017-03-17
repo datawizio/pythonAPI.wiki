@@ -20,11 +20,16 @@ _Завантажує на сервер дані постачальників._
 Aбо шлях до файлу *.csv.
 
 <p><b>Parameters:</b></p>
-<li><code>columns: list,  </code>
+
+`columns: list`,
+
+ ````
                 default: ['supplier_id',
                           'name', 'supplier_code',
                           'phone', 'commodity_credit_days',
                           'address']`   
+````
+
 <p>Упорядкований список колонок таблиці в файлі <filename>.csv.</p></li>
 
 <li><code>splitter: str, default: ";"</code>
