@@ -27,6 +27,7 @@ _Відправляє на сервер інформацію про термін
 <p>Кількість блоків даних, які необхідно пропустити.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_terminals('/home/user/terminals.csv', skip_chunks=2)
