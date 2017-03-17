@@ -35,7 +35,8 @@ Aбо шлях до файлу *.csv.
 ```` 
 <p>Упорядкований список колонок таблиці в файлі <filename>.csv.</p></li>
 
-<li><code>splitter: str, default: ";"</code>
+* `splitter: str, default: ";"`
+
  <p>Розділювач даних в <filename>.csv</p></li>
 
 <p><b>Examples:</b></p>
