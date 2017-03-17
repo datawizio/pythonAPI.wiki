@@ -80,7 +80,9 @@
 
 
 <p><b>Examples</b></p>
+
 ```
+
 dw = datawiz.DW()
             dw.get_categories_stock(categories = [68805, 69607], by='stock_value',
 				shops = [601, 641],
