@@ -17,11 +17,11 @@
 <li><code>inventory.csv</code> - залишки товарів</li>
 </ul>
 
-<p><b>Returns</b></p>
+**Returns**
 Завантажує дані  на сервіс
 
 
-<p><b>Examples</b></p>
+**Examples**
 
 ```
 dw = datawiz.DW()
