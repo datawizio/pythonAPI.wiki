@@ -1,4 +1,4 @@
-<h3>Up_DW.upload_inventory - відправляє на сервер дані товарів на залишку.</h3>
+### Up_DW.upload_inventory - відправляє на сервер дані товарів на залишку.
 _Відправляє на сервер інформацію про товари на залишку._
 
 Приймає список об’єктів товару
@@ -17,8 +17,10 @@ _Відправляє на сервер інформацію про товари
 ```
 або шлях до файлу *.csv.
 
-<p><b>Parameters:</b></p>
-<li><code>columns: list</code>
+**Parameters:**
+
+* `columns: list`
+
 ```
 default:
 [              
@@ -35,13 +37,15 @@ default:
        'stock_total_price'
 ]
 ```   
-<p>Упорядкований список колонок таблиці в файлі *.csv/</p></li>
 
-<li><code>splitter: str, default: ";"</code><p>Розділювач даних в файлі *.csv.</p></li>
+Упорядкований список колонок таблиці в файлі *.csv.
 
-<li><code>skip_chunks: int, default: 0</code><p>Кількість блоків даних, які необхідно пропустити.</p></li>
+* `splitter: str, default: ";"` Розділювач даних в файлі *.csv.
 
-<p><b>Examples:</b></p>
+* `skip_chunks: int, default: 0` Кількість блоків даних, які необхідно пропустити.
+
+**Examples:**
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_inventory('/home/user/inventory.csv', skip_chunks=2)
