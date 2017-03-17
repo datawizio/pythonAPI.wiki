@@ -6,8 +6,11 @@
 <li><code>category: int,</code><p>id категорії, для якої хочемо отримати результат</p></li>
 <li><code>shops: int, list</code><p>id магазину, або список з id по яких буде робитися вибірка</p></li>
 </ul>
+
 `by: str`   
+
 ```
+
                {'qty': кількість продажів,
                 'turnover': оборот,
                 'receipts_qty': кількість чеків
@@ -51,7 +54,9 @@
 </table>
 
 <p><b>Examples</b></p>   
+
 ```
+
 dw = datawiz.DW()
             dw.get_lost_sales(category = 68805,
 				shops = [601, 641],
