@@ -1,42 +1,60 @@
-<p>[Вступ](https://github.com/datawizio/pythonAPI/wiki/REST-API-%D0%92%D1%81%D1%82%D1%83%D0%BF)<br/>
+[Вступ](https://github.com/datawizio/pythonAPI/wiki/REST-API-%D0%92%D1%81%D1%82%D1%83%D0%BF)<br/>
 Загальний опис сервісу Datawiz BI. А також основних його команд, ресурсів та даних.
-<p>[Аутентифікація користувача](https://github.com/datawizio/pythonAPI/wiki/REST-API-%D0%90%D1%83%D1%82%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F-%D0%BA%D0%BE%D1%80%D0%B8%D1%81%D1%82%D1%83%D0%B2%D0%B0%D1%87%D0%B0) <br/>
+
+[Аутентифікація користувача](https://github.com/datawizio/pythonAPI/wiki/REST-API-%D0%90%D1%83%D1%82%D0%B5%D0%BD%D1%82%D0%B8%D1%84%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%8F-%D0%BA%D0%BE%D1%80%D0%B8%D1%81%D1%82%D1%83%D0%B2%D0%B0%D1%87%D0%B0) <br/>
 Опис процесу та процедури перевірки особи користувача.
-<p>[Список магазинів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D1%96%D0%B2) <br/>
+
+[Список магазинів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D1%96%D0%B2) <br/>
 Це список назв магазинів мережі клієнта та їх ідентифікаторів. Дозволяє отримати доступ для читання до списку магазинів.
-<p>[Список касових терміналів для кожного з магазинів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%B0%D1%81%D0%BE%D0%B2%D0%B8%D1%85-%D1%82%D0%B5%D1%80%D0%BC%D1%96%D0%BD%D0%B0%D0%BB%D1%96%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B7-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D1%96%D0%B2) <br/>
+
+[Список касових терміналів для кожного з магазинів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%B0%D1%81%D0%BE%D0%B2%D0%B8%D1%85-%D1%82%D0%B5%D1%80%D0%BC%D1%96%D0%BD%D0%B0%D0%BB%D1%96%D0%B2-%D0%B4%D0%BB%D1%8F-%D0%BA%D0%BE%D0%B6%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B7-%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD%D1%96%D0%B2) <br/>
 Це список терміналів обслуговування покупців стосовно кожного магазину торгової мережі. Дозволяє отримати доступ до списку касових терміналів, а також додавати у довідник нові термінали.
-<p>[Довідник категорій товарів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D0%B9-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%96%D0%B2) <br/>
+
+[Довідник категорій товарів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D0%B9-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%96%D0%B2) <br/>
 Це ієрархічний список категорій товарів, який дозволяє отримати доступ до списку категорій товарів, а також додавати чи видаляти категорії із довідника.
-<p>[Довідник одиниць виміру товарів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8%D1%86%D1%8C-%D0%B2%D0%B8%D0%BC%D1%96%D1%80%D1%83-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%96%D0%B2) <br/>
+
+[Довідник одиниць виміру товарів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8%D1%86%D1%8C-%D0%B2%D0%B8%D0%BC%D1%96%D1%80%D1%83-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%96%D0%B2) <br/>
 Це список одиниць виміру товарів, з допомогою якого можна отримати доступ до списку одиниць виміру товарів, а також додавати в довідник нові од.виміру.
-<p>[Довідник по товарах](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0%D1%85) <br/>
+
+[Довідник по товарах](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BF%D0%BE-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0%D1%85) <br/>
 Це список назв товарів та їх ідентифікаторів. Дозволяє отримати доступ до списку товарів, а також додавати в довідник нові товари.
-<p>[Список клієнтів, які беруть участь у програмі лояльності](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%BB%D1%96%D1%94%D0%BD%D1%82%D1%96%D0%B2,-%D1%8F%D0%BA%D1%96-%D0%B1%D0%B5%D1%80%D1%83%D1%82%D1%8C-%D1%83%D1%87%D0%B0%D1%81%D1%82%D1%8C-%D1%83-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D1%96-%D0%BB%D0%BE%D1%8F%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%96) <br/>
+
+[Список клієнтів, які беруть участь у програмі лояльності](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%BB%D1%96%D1%94%D0%BD%D1%82%D1%96%D0%B2,-%D1%8F%D0%BA%D1%96-%D0%B1%D0%B5%D1%80%D1%83%D1%82%D1%8C-%D1%83%D1%87%D0%B0%D1%81%D1%82%D1%8C-%D1%83-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D1%96-%D0%BB%D0%BE%D1%8F%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%96) <br/>
 Це список покупців, які зареєструвались в програмі лояльності мережі магазинів. Дає можливість отримати доступ до списку клієнтів, які беруть участь у програмі лояльності, а також додавати в довідник нових учасників програми.
-<p>[Довідник касирів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BA%D0%B0%D1%81%D0%B8%D1%80%D1%96%D0%B2) <br/>
+
+[Довідник касирів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%BA-%D0%BA%D0%B0%D1%81%D0%B8%D1%80%D1%96%D0%B2) <br/>
 Це загальний список касирів мережі магазинів (без прив'язки до конкретного магазину). Дозволяє отримати доступ до списку касирів, а також додавати в довідник нові дані.
 <p>[Список чеків](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%87%D0%B5%D0%BA%D1%96%D0%B2) <br/>
 Це список касових чеків, кожен з яких включає в себе список товарних позицій. З допомогою даного ресурсу можна отримати доступ до списку чеків, а також додавати нові чеки.
-<p>[Список цін](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%86%D1%96%D0%BD) <br/>
+
+[Список цін](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%86%D1%96%D0%BD) <br/>
 Це список цін товарів у магазинах мережі клієнта. Надає доступ до списку цін на товари, та можливість додавати нові ціни.
-<p>[Список залишків](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B7%D0%B0%D0%BB%D0%B8%D1%88%D0%BA%D1%96%D0%B2) <br/>
+
+[Список залишків](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B7%D0%B0%D0%BB%D0%B8%D1%88%D0%BA%D1%96%D0%B2) <br/>
 Це перелік залишків товарів у магазинах мережі клієнта. Дозволяє отримати доступ до списку залишків товарів та додавати інформацію про залишки товарів.
-<p>[Список постачальників товару](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D1%96%D0%B2-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83) <br/>
+
+[Список постачальників товару](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D1%96%D0%B2-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83) <br/>
 Це список всіх постачальників, з якими були ведуться торгові відносини.
-<p>[Список документів на замовлення продукту](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%BD%D0%B0-%D0%B7%D0%B0%D0%BC%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%83) <br/>
+
+[Список документів на замовлення продукту](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%BD%D0%B0-%D0%B7%D0%B0%D0%BC%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%83) <br/>
 Це документ, який складається магазином під час замовлення товарів у постачальника чи виробника. Він включає назву товару, артикул, штрих-код, одиниці виміру, ціну та кількість  товару.
-<p>[Список документів на отримання товару](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%BD%D0%B0-%D0%BE%D1%82%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BD%D1%8F-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83) <br/>
+
+[Список документів на отримання товару](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%BD%D0%B0-%D0%BE%D1%82%D1%80%D0%B8%D0%BC%D0%B0%D0%BD%D0%BD%D1%8F-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83) <br/>
 Це накладна, в якій зазначені дані на поставлений постачальником товар в магазин. В накладній вказується назва товару, штрих-код, ціна, кількість.
-<p>[Список документів на переміщення товару](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%BD%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D1%96%D1%89%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83) <br/>
+
+[Список документів на переміщення товару](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%BD%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D1%96%D1%89%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83) <br/>
 Це документ із зазначеними деталями відносно переміщення товару між складами та магазинами.
-<p>[Список документів на повернення товару](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%BD%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83) <br/>
+
+[Список документів на повернення товару](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%96%D0%B2-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D0%BD%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%83) <br/>
 Це документ із зазначеними деталями відносно повернення товару в магазин.
-<p>[Список категорійних менеджерів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D0%B9%D0%BD%D0%B8%D1%85-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D1%96%D0%B2) <br/>
+
+[Список категорійних менеджерів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D1%96%D0%B9%D0%BD%D0%B8%D1%85-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D1%96%D0%B2) <br/>
 Це список категорійних менеджерів, які працюють в магазинах мережі клієнта.
-<p>[Список акцій](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B0%D0%BA%D1%86%D1%96%D0%B9) <br/>
+
+[Список акцій](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B0%D0%BA%D1%86%D1%96%D0%B9) <br/>
 Це список акцій, які відбувались чи відбуваються у магазинах мережі клієнта.
-<p>[Завантаженням даних на сервіс](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service) <br/>
+
+[Завантаженням даних на сервіс](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service) <br/>
 Це функції для управління завантаженням даних на сервіс.
 
 ### [Перелік проблем, які можуть виникнути під час інтеграції](https://github.com/datawizio/pythonAPI/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BB%D1%96%D0%BA-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC,-%D1%8F%D0%BA%D1%96-%D0%BC%D0%BE%D0%B6%D1%83%D1%82%D1%8C-%D0%B2%D0%B8%D0%BD%D0%B8%D0%BA%D0%BD%D1%83%D1%82%D0%B8-%D0%BF%D1%96%D0%B4-%D1%87%D0%B0%D1%81-%D1%96%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D1%96%D1%97)
