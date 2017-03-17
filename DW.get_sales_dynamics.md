@@ -12,7 +12,9 @@
     
 <li><code>show: str, {"id", "name", "both", default="name"}</code><p> Тип назв колонок</p></li>  
 </ul>   
+
 `by: str`   
+
 ```        
           {'turnover': оборот,
            'receipts_qty': кількість чеків, 
@@ -36,6 +38,7 @@
 
 
 <p><b>Examples</b></p>   
+
 ```
 dw = datawiz.DW()
             dw.get_sales_dynamics(
