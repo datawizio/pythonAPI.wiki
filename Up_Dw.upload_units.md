@@ -26,6 +26,7 @@ _Відправляє на сервер інформацію щодо одини
 <p>Кількість блоків даних, які необхідно пропустити.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_units('/home/user/units.csv', skip_chunks=2)
