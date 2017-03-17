@@ -33,11 +33,12 @@ Aбо шлях до файлу *.csv.
 Упорядкований список колонок таблиці в файлі <filename>.csv
 
 * `splitter: str, default: ";"`
+
 Розділювач даних в файлі <filename>.csv.
 
 **Examples:**
 
 ```
 dwup = datawiz_upload.Up_DW()
-dwup.upload_relocate_doc ('/home/user/relocate_doc.csv', )
+dwup.upload_relocate_doc ('/home/user/relocate_doc.csv',)
 ```
