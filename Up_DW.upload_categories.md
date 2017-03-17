@@ -24,6 +24,7 @@ _Відправляє на сервер інформацію про катего
 </ul>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_categories('/home/user/categories.csv', skip_chunks=2)
