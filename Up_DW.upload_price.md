@@ -25,6 +25,7 @@ _Відправляє на сервер інформацію про ціни т�
 <li><code>skip_chunks: int, default: 0</code><p>Кількість блоків даних, які необхідно пропустити.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_price('/home/user/price.csv', skip_chunks=2)
