@@ -20,5 +20,8 @@
         "loyalty_id":&#60;loyalty_id&#62;
  }</code></pre>
 <p><b>Examples:</b></p>
+
+````
           dw = datawiz.DW()
           dw.get_receipt(19623631)
+````
