@@ -25,7 +25,9 @@
 
 
 <p><b>Examples</b></p> 
+
 ```
+
 dw = datawiz.DW()
             dw.get_sales(
 				date_from = datetime.date(2015, 8, 9),
