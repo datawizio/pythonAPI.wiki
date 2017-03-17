@@ -24,18 +24,22 @@ _Завантажує на сервер документи на отриманн
 Aбо шлях до файлу *.csv.
 
 <p><b>Parameters:</b></p>
-<li><code>columns: list,</code>
+
+* `columns: list,`
+````
                 default: ['document_id', 'shop_id',
                           'supplier_id', 'product_id',
                           'qty', 'document_date',
                           'document_number',
                           'responsible', 'order_id', 'price', 'price_total']` 
+````
 <p>Упорядкований список колонок таблиці в файлі <filename>.csv</p></li>
 
 <li><code>splitter: str, default: ";"</code>
 <p>Розділювач даних в файлі <filename>.csv.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_receive_doc ('/home/user/receive_doc.csv', )
