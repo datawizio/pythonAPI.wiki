@@ -1,4 +1,4 @@
-####Up_DW.upload_cashiers - загружает на сервер данные поставщиков.
+#### Up_DW.upload_cashiers - загружает на сервер данные поставщиков.
 
 _Загружает на сервер данные поставщиков._
 
@@ -19,7 +19,7 @@ _Загружает на сервер данные поставщиков._
 ```
 Или путь к файлу *.csv.
 
-####Parameters:
+#### Parameters:
 - `columns: list,  
                 default: ['supplier_id',
                           'name', 'supplier_code',
@@ -31,7 +31,8 @@ _Загружает на сервер данные поставщиков._
 Разделитель данных в файле <filename>.csv.
      
       
-####Examples:
+#### Examples:
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_suppliers('/home/user/suppliers.csv')
