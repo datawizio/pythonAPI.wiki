@@ -26,6 +26,7 @@ _Отправляет на сервер информацию про кассир
 <p>Количество блоков данных, которые необходимо пропустить.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_cashiers('/home/user/cashiers.csv', skip_chunks=2)
