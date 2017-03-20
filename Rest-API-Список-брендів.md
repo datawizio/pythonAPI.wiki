@@ -147,14 +147,12 @@ Content-Type: application / json
 Vary: Accept 
 Location: http://api.datawiz.io/api/v1/brands/2173120/ 
 Allow: GET, POST, HEAD, OPTIONS 
-
-````
 {
             "url": "http://api.datawiz.io/api/v1/brands/9a80509e-e8fc-11e0-83c3-00132107ba1d/",
             "brand_id": "9a80509e-e8fc-11e0-83c3-00132107ba1d",
             "name": "LD"
 } 
-````
+</code></pre>
 
 <h5 id="constraints">Обмеження (Constraints):</h5>
 <p>Не можна додати на сервер бренд, якщо вже існує бренд з таким ідентифікатором <code>brand_id</code> </p>
