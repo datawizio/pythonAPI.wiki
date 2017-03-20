@@ -1,4 +1,4 @@
-####Up_DW.upload_terminals - отправляет на сервер данные терминалов.
+#### Up_DW.upload_terminals - отправляет на сервер данные терминалов.
 
 _Отправляет на сервер информацию про терминалы._
 
@@ -16,7 +16,7 @@ _Отправляет на сервер информацию про термин
 ```
 или путь к файлу *.csv.
 
-####Parameters:
+#### Parameters:
 - `columns: list, default: ['terminal_id', 'shop_id', 'name']`   
 Упорядоченный список колонок таблицы в файле *.csv.
 
@@ -26,7 +26,8 @@ _Отправляет на сервер информацию про термин
 - `skip_chunks: int, default: 0`   
 Количество блоков данных, которые необходимо пропустить.
 
-####Examples:
+#### Examples:
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_terminals('/home/user/terminals.csv', skip_chunks=2)
