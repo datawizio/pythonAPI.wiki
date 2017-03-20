@@ -1,8 +1,9 @@
-####Up_DW.upload_receive_doc - загружает на сервер документы на получение товаров.
+#### Up_DW.upload_receive_doc - загружает на сервер документы на получение товаров.
 
 _Загружает на сервер документы на получение товаров._
 
 Принимает список объектов в формате.
+
 ```
         [
             {
@@ -23,7 +24,7 @@ _Загружает на сервер документы на получение
 ```
 Или путь к файлу *.csv.
 
-####Parameters:
+#### Parameters:
 - `columns: list,
                 default: ['document_id', 'shop_id',
                           'supplier_id', 'product_id',
@@ -35,7 +36,8 @@ _Загружает на сервер документы на получение
 - `splitter: str, default: ";"`   
 Разделитель данных в файле <filename>.csv.
 
-####Examples:
+#### Examples:
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_receive_doc ('/home/user/receive_doc.csv', )
