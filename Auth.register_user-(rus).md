@@ -10,6 +10,7 @@
 
 <p><b>Returns</b>   </p>
 Возвращает словарь в формате JSON   
+
 ```
 {
    'API_KEY': <API_KEY>,
@@ -17,6 +18,7 @@
 }
 ```
 <p><b>Examples</b></p>   
+
 ```
 dw = datawiz_auth.Auth()
 dw.register_user('username', 'my-email@com', 'mystrongpasswd')
