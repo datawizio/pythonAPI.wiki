@@ -2,6 +2,7 @@
 <p><i>Shows the client's name, name of his chain store, date of the first and the last receipt of a customer in the chain.</i></p>
 <p><b>Returns:</b></p>
 <p>returns information about a client.</p>
+
        {
            "shops": [
                        {"<shop_id>": "<shop_name>"},
