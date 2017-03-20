@@ -6,17 +6,14 @@
 <p>Пароль для входа в учетную запись</p></li>
 
 
-
-
 <p><b>Returns</b></p> 
-Возвращает обьект    
+Возвращает обьект 
+   
 ```
 {
   "API_KEY":"<Api Key>",
   "API_SECRET": "<Api Secret>",
   "ClIENT_ID": "<Client ID>"
-
-
 }
 
 ```
@@ -27,6 +24,7 @@
 
 
 <p><b>Examples</b></p>   
+
 ```
 dw = datawiz_auth.Auth()
 dw.generate_secret('example@mail.com', '12345')
