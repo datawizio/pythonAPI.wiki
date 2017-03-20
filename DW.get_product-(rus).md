@@ -5,6 +5,7 @@
 <p>ID товара или список id</p>    
 <p><b>Returns:</b></p>
 <p>Возвращает товар или список товаров в формате</p>
+
        {   "category_id": <category_id>,
            "category_name": <category_name>,
            "identifier": <product_identifier>,
@@ -13,6 +14,7 @@
            "unit_id": <unit_id>,
            "unit_name": <unit_name>
        }
+
 <p><b>Examples:</b></p>
 <pre><code>dw = datawiz.DW()
 dw.get_product(products=[745645, 665765])<code></pre>
