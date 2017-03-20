@@ -3,13 +3,13 @@
 
 
 
-###Step 1 - setting up of Datawiz library  
+### Step 1 - setting up of Datawiz library  
 ```
 git clone https://github.com/datawizio/pythonAPI.git
 cd pythonAPI
 pip install -r requirments.txt
 ```
-###Step 2 - registering a new user    
+### Step 2 - registering a new user    
 ```
 python
 from datawiz_upload import Up_DW
@@ -18,7 +18,7 @@ user = dw.register_user('<name>', '<email>', '<password>')
 print user['API_KEY'], ':' , user['API_SECRET']
 ```
 Save a pair email: the key to the following access to API 
-###Step 3 - data downloading 
+### Step 3 - data downloading 
 ```
 #Initialize a copy of the class 
 dw = Up_DW(API_KEY=user['API_KEY'], API_SECRET = user['API_SECRET'])
