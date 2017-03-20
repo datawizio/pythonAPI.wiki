@@ -15,6 +15,7 @@
 <p><code>only_loyalty: bool, default: False</code><br/>If <code>True</code>, only receipts of loyalty program clients are returned <code></code></p>
 <p><b>Returns:</b></p>
 <p>Returns a list of receipts.</p>
+
            [
                {
                "receipt_id": <receipt_id>,
@@ -57,11 +58,14 @@
 </table>
 
 <p><b>Examples:</b></p>
+
+````
        dw = datawiz.DW()
        dw.get_receipts(categories = [50599, 50600],
                shops = [305, 306, 318, 321],
                date_from = datetime.date(2015, 8, 9),
                date_to = datetime.date(2015, 9, 9),
                type = "short")
+````
 <p>Consequently, we have received all receipts including products that belong to the categories [50599, 50600], for shops [305, 306, 318, 321], for the period from 2015.8.9 till 2015.9.9 in concise form.
    
