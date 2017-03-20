@@ -19,6 +19,7 @@ _Отправляет на сервер информацию про клиент
 
 <p><b>Parameters:</b></p>
 <li><code>columns: list,</code></li>   
+
 ```
  default: 
                           ['loyalty_id',
@@ -42,6 +43,7 @@ _Отправляет на сервер информацию про клиент
 <p>Количество блоков данных, которые необходимо пропустить.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_loyalty_client_info('/home/user/clients.csv', skip_chunks=2)
