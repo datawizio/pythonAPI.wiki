@@ -46,6 +46,7 @@ Sorted list of columns in the table in the file *.csv.
 <p>Number of data blocks that have to be omitted.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_products('/home/user/products.csv', skip_chunks=2)
