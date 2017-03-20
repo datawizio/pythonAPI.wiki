@@ -18,7 +18,8 @@ _Отправляет на сервер информацию про товары
 или путь к файлу *.csv.
 
 <p><b>Parameters:</p></b>
-<li><code>columns: list</code></li>   
+<li><code>columns: list</code></li>  
+ 
 ```
 default:
 [              
