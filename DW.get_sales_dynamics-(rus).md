@@ -39,6 +39,7 @@
 </table>
 
 <p><b>Examples</b></p>   
+
 ```
 dw = datawiz.DW()
             dw.get_sales_dynamics(
