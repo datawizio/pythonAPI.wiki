@@ -93,6 +93,7 @@ if `view_type: represent`, than formed table:
 
 
 <p><b>Examples</b></p>   
+
 ```
 dw = datawiz.DW()
             dw.get_products_stock(categories = [68805, 69607], by='stock_value',
