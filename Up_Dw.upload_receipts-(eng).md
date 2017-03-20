@@ -3,6 +3,7 @@
 _Uploads information about receipts to the server._
 
 <p>Gets a list of objects of the receipt in the format</p>
+
 ```
        [{
                    'order_id': <order_id>,
@@ -31,6 +32,7 @@ _Uploads information about receipts to the server._
 <p><b>Parameters:</b></p>
 
 <li><code>columns: list,</code></li>
+
 ``` 
 default: [
                         'shop_id',
