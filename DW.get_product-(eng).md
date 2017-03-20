@@ -5,6 +5,7 @@
 <p>ID of the product or a list of ids</p>    
 <p><b>Returns:</b></p>
 <p>Returns the product or a list of products in the format</p>
+
        {   "category_id": <category_id>,
            "category_name": <category_name>,
            "identifier": <product_identifier>,
