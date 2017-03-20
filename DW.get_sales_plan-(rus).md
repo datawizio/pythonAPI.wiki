@@ -50,6 +50,7 @@
 </table>
 
 <p><b>Examples</b></p>
+
 ```
 dw = datawiz.DW()
             dw.get_lost_sales(category = 68805,
