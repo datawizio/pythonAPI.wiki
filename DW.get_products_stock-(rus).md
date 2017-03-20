@@ -92,6 +92,7 @@ id магазина или список с id, по которым будет д
 
 
 <p><b>Examples</b></p>   
+
 ```
 dw = datawiz.DW()
             dw.get_products_stock(categories = [68805, 69607], by='stock_value',
