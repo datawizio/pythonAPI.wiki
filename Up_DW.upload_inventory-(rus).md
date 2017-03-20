@@ -44,6 +44,7 @@ default:
 <p>Количество блоков данных, которые необходимо пропустить.</p></li>
 
 <p><b>Examples:</p></b>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_inventory('/home/user/inventory.csv', skip_chunks=2)
