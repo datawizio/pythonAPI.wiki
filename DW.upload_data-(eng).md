@@ -21,6 +21,7 @@ Uploads data to the service
 
 
 <p><b>Examples</b></p>
+
 ```
 dw = datawiz.DW()
 dw.upload_data(path='/home/user/data/')
