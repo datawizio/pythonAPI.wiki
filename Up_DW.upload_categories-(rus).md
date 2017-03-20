@@ -27,6 +27,7 @@ _Отправляет на сервер информацию про катего
 <p>Количество блоков данных, которые необходимо пропустить.</p></li>
 
 <p><b>Examples:</p></b>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_categories('/home/user/categories.csv', skip_chunks=2)
