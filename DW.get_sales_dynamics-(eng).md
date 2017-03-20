@@ -15,6 +15,7 @@
 
 <li><code>show: str, {"id", "name", "both", default="name"}</code>
 <p>Type of column names</p></li>
+
 `by: str`   
 
 ```        
