@@ -30,6 +30,7 @@ Number of data blocks that have to be omitted.</p></li>
 </ul>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_price('/home/user/price.csv', skip_chunks=2)
