@@ -10,6 +10,7 @@ Creates an archive with a user's data which includes shops, POS, cashiers, units
 
 
 <p><b>Examples</b></p>
+
 ```
 dw = datawiz.DW()
 dw.download_data(path='/home/user/data/')
