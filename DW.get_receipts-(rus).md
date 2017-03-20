@@ -15,6 +15,7 @@
 <p><code>only_loyalty: bool, default: False</code><br/>Если <code>True</code>, возвращает только чеки клиентов программы лояльности<code></code></p>
 <p><b>Returns:</b></p>
 <p>Возвращает список с чеками.</p>
+
            [
                {
                "receipt_id": <receipt_id>,
@@ -57,11 +58,15 @@
 </table>
 
 <p><b>Examples:</b></p>
+
+````
        dw = datawiz.DW()
        dw.get_receipts(categories = [50599, 50600],
                shops = [305, 306, 318, 321],
                date_from = datetime.date(2015, 8, 9),
                date_to = datetime.date(2015, 9, 9),
                type = "short")
+````
+
 <p>В результате получили все чеки , которые включают продукты, принадлежащие категориям [50599, 50600], по магазинам [305, 306, 318, 321],за период с 2015.8.9 по 2015.9.9 в сокращенном виде.
    
