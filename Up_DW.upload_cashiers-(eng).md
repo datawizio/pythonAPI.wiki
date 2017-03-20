@@ -26,6 +26,7 @@ Or a path to the file  *.csv.
 <p>Number of data blocks that have to be omitted.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_cashiers('/home/user/cashiers.csv', skip_chunks=2)
