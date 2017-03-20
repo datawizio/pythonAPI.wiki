@@ -17,6 +17,7 @@ Returns wordindex, where id of category is the key, and id of parent category is
 
 
 <p><b>Examples:</b></p>
+
 ```
 dw = datawiz.DW() 
 dw.get_parent([34555, 34556], level=2)
