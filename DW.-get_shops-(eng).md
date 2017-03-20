@@ -2,6 +2,7 @@
 <p><i>Returns information about a shop: name of the shop, its address, location on the map and geographic position.</i></p>
 <p><b>Returns:</b></p>
 <p>Returns a list of a client's shops.</p>
+
        [ {
            '<shop_id>': {
                            "name": <shop_name>,
