@@ -10,6 +10,7 @@
 </ul>
 <p><b>Returns:</b></p>
 <p>Returns wordindex where keys are ids and values are names.</p>
+
        {'<category_id>': <category_name>
            ...
        }
