@@ -8,6 +8,7 @@
 <p>Type of names (for categories or products).</p>
 <p><b>Returns:</b></p>
 <p>Returns wordindex where names are keys and ids are values.</p>
+
        {'<category_name>': <category_id>
            ...
        }
