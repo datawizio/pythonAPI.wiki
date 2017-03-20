@@ -19,6 +19,7 @@ or a path to the file *.csv.
 
 <p><b>Parameters:</b></p>
 <li><code>columns: list</code></li>
+
 ```
 default:
 [              
@@ -44,6 +45,7 @@ Sorted list of columns in the table in the file *.csv/
 <p>Number of data blocks that have to be omitted.</p></li>
 
 <p><b>Examples:</b></p>
+
 ```
 dwup = datawiz_upload.Up_DW()
 dwup.upload_inventory('/home/user/inventory.csv', skip_chunks=2)
