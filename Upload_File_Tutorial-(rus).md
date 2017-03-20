@@ -3,13 +3,13 @@
 
 
 
-###Шаг 1 - установка библиотеки datawiz   
+### Шаг 1 - установка библиотеки datawiz   
 ```
 git clone https://github.com/datawizio/pythonAPI.git
 cd pythonAPI
 pip install -r requirments.txt
 ```
-###Шаг 2 - создание нового пользователя    
+### Шаг 2 - создание нового пользователя    
 ```
 python
 from datawiz_upload import Up_DW
@@ -18,7 +18,7 @@ user = dw.register_user('<name>', '<email>', '<password>')
 print user['API_KEY'], ':' , user['API_SECRET']
 ```
 Сохраняем пару email:ключ для дальнейшего доступа к API 
-###Шаг 3 - загрузка данных 
+### Шаг 3 - загрузка данных 
 ```
 #Инициализируем экземпляр класса 
 dw = Up_DW(API_KEY=user['API_KEY'], API_SECRET = user['API_SECRET'])
