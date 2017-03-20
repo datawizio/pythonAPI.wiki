@@ -6,6 +6,7 @@
 <p>id of the category or a list of chosen categories. If it is not set, then the category of the highest level will be used.</p>
 <p><b>Returns:</b>   
 returns object of the category or a list of object of a certain type</p>
+
 ```
        {
            "children": [
