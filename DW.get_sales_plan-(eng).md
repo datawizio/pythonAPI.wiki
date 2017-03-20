@@ -7,6 +7,7 @@
 <li><code>shops: int, list</code>
 <p>id of the shop or a list of ids that will be used for selection</p></li>
 `by: str`    
+
 ```
                {'qty': quantity of sales,
                 'turnover': turnover,
@@ -51,6 +52,7 @@ for `on="category"`
 </table>
 
 <p><b>Examples</b></p>   
+
 ```
 dw = datawiz.DW()
             dw.get_lost_sales(category = 68805,
