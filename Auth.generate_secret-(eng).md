@@ -8,13 +8,12 @@
 
 <p><b>Returns</b></p>  
 Returns object, in format    
+
 ```
 {
   "API_KEY":"<Api Key>",
   "API_SECRET": "<Api Secret>",
   "ClIENT_ID": "<Client ID>"
-
-
 }
 
 ```
@@ -25,6 +24,7 @@ Returns object, in format
 
 
 <p><b>Examples</b></p>  
+
 ```
 dw = datawiz_auth.Auth()
 dw.generate_secret('example@mail.com', '12345')
