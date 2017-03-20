@@ -16,6 +16,7 @@
 <li><code>show: str, {"id", "name", "both", default="name"}</code>
 <p>Type of column names</p></li>
 `by: str`   
+
 ```        
           {'turnover': turnover,
            'receipts_qty': quantity of receipts, 
@@ -39,6 +40,7 @@ Returns object 'DataFrame' in the format
 
 
 <p><b>Examples</b></p>   
+
 ```
 dw = datawiz.DW()
             dw.get_sales_dynamics(
