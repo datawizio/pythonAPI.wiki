@@ -56,6 +56,7 @@
 Це список акцій, які відбувались чи відбуваються у магазинах мережі клієнта.
 
 [Список брендів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D1%96%D0%B2) <br/>
+Це список брендів, які є наявні мережі.
 
 [Завантаженням даних на сервіс](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service) <br/>
 Це функції для управління завантаженням даних на сервіс.
