@@ -132,7 +132,6 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <p>Приклад коректних запитів на додавання нового бренду: 
 <code>POST http://api.datawiz.io/api/v1/brands/.json</code>
 <pre><code>{
- "url": "http://api.datawiz.io/api/v1/brands/0fa9d963-62b9-11e5-81c6-001b21a1ef75/",
             "brand_id": "0fa9d963-62b9-11e5-81c6-001b21a1ef75",
             "name": "КАЛИНІВКА"
 } 
@@ -145,12 +144,11 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED 
 Content-Type: application / json 
 Vary: Accept 
-Location: http://api.datawiz.io/api/v1/brands/2173120/ 
+Location: http://api.datawiz.io/api/v1/brands/
 Allow: GET, POST, HEAD, OPTIONS 
 {
-            "url": "http://api.datawiz.io/api/v1/brands/9a80509e-e8fc-11e0-83c3-00132107ba1d/",
-            "brand_id": "9a80509e-e8fc-11e0-83c3-00132107ba1d",
-            "name": "LD"
+"created": 1,
+"updated": 0
 } 
 </code></pre>
 
@@ -172,7 +170,7 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h4 id="2623-options-reseipts-">26.2.3. <code>OPTIONS /reseipts/</code> - мета-інформація по структурі об'єкта</h4>
+<h4 id="2623-options-reseipts-">26.2.3. <code>OPTIONS /brands/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/brands/</code> </p>
 
@@ -183,59 +181,38 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "count": 1650,
-    "next": "http://api.datawiz.io/api/v1/brands/?page=2",
-    "previous": null,
-    "results": [
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/9a80509e-e8fc-11e0-83c3-00132107ba1d/",
-            "brand_id": "9a80509e-e8fc-11e0-83c3-00132107ba1d",
-            "name": "LD"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/6e5c8cf5-1e74-11e2-8087-000c295faca5/",
-            "brand_id": "6e5c8cf5-1e74-11e2-8087-000c295faca5",
-            "name": "R-1"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/9a8050af-e8fc-11e0-83c3-00132107ba1d/",
-            "brand_id": "9a8050af-e8fc-11e0-83c3-00132107ba1d",
-            "name": "Kiss"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/df351273-ab71-11e4-a9fe-001b21a1ef75/",
-            "brand_id": "df351273-ab71-11e4-a9fe-001b21a1ef75",
-            "name": "ТЕРЬОШКИН"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/e6c2eb5c-cbc8-11e0-83f6-0027139014cf/",
-            "brand_id": "e6c2eb5c-cbc8-11e0-83f6-0027139014cf",
-            "name": "СИРОВИНА 0%"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/f5563496-8c9f-11e2-8431-001b21a1ef75/",
-            "brand_id": "f5563496-8c9f-11e2-8431-001b21a1ef75",
-            "name": "ОБЛАДНАНННЯ"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/e1ab5034-2930-11e5-9de3-001b21a1ef75/",
-            "brand_id": "e1ab5034-2930-11e5-9de3-001b21a1ef75",
-            "name": "ПЕНТИЛЮК"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/22afa932-6e48-11e4-a90a-001b21a1ef75/",
-            "brand_id": "22afa932-6e48-11e4-a90a-001b21a1ef75",
-            "name": "ШАБО"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/bde9c079-a3a0-11e3-a81c-001b21a1ef75/",
-            "brand_id": "bde9c079-a3a0-11e3-a81c-001b21a1ef75",
-            "name": "МАЧО"
-        },
-        {
-            "url": "http://api.datawiz.io/api/v1/brands/5d225f3a-829d-11e3-a82a-001b21a1ef75/",
-            "brand_id": "5d225f3a-829d-11e3-a82a-001b21a1ef75",
-            "name": "МОШУК"
+    "name": "Brand List",
+    "description": "Each object supports full create/delete options",
+    "renders": [
+        "application/json",
+        "text/html"
+    ],
+    "parses": [
+        "application/json",
+        "application/x-www-form-urlencoded",
+        "multipart/form-data"
+    ],
+    "actions": {
+        "POST": {
+            "url": {
+                "type": "string",
+                "required": false,
+                "read_only": true,
+                "label": "Url"
+            },
+            "brand_id": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Brand id"
+            },
+            "name": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Name",
+                "max_length": 200
+            }
         }
-    ]
+    }
 }
