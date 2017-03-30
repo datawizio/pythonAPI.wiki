@@ -20,16 +20,16 @@
 <td align="left"><code>url</code></td>
 <td align="left">URL</td>
 <td></td>
-<td>ні</td>
-<td>так</td>
+<td>нет</td>
+<td>да</td>
 <td>url этого объекта</td>
 </tr>
 <tr>
 <td align="left"><code>brand_id</code></td>
 <td align="left">строка</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
+<td>да</td>
+<td>нет</td>
 <td>идентификатор бренда</td>
 </tr>
 <tr>
