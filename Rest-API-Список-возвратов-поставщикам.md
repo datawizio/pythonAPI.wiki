@@ -3,16 +3,16 @@
 <li>С помощью ресурса <code>/supplier-refunds/</code> можно получить доступ к списку  возвратов поставщикам, а также добавлять новые возвраты.</li>
 </ul>
 <h3 id="271">27.1. Структура возврата</h3>
-<h4 id="2711-brands">27.1.1. Структура об'єкта <em>повернення</em> (<code>supplier-refunds</code>):</h4>
+<h4 id="2711-brands">27.1.1. Структура объекта <em>возврат</em> (<code>supplier-refunds</code>):</h4>
 <table>
 <thead>
 <tr>
-<th align="left">Назва поля</th>
+<th align="left">Название поля</th>
 <th align="left">Тип поля</th>
 <th>розмір</th>
-<th>Обов'язково</th>
-<th>Тільки читання</th>
-<th>Примітка</th>
+<th>Обязательно</th>
+<th>Только чтение</th>
+<th>Примечание</th>
 </tr>
 </thead>
 <tbody>
@@ -22,15 +22,15 @@
 <td></td>
 <td>ні</td>
 <td>так</td>
-<td>url цього об'єкта</td>
+<td>url этого объекта</td>
 </tr>
 <tr>
 <td align="left"><code>document_id</code></td>
-<td align="left">рядок</td>
+<td align="left">строка</td>
 <td></td>
 <td>так</td>
 <td>ні</td>
-<td>ідентифікатор повернення</td>
+<td>идентификатор повернення</td>
 </tr>
 <tr>
 <td align="left"><code>supplier_id</code></td>
@@ -38,76 +38,76 @@
 <td></td>
 <td>так</td>
 <td>ні</td>
-<td>ідентифікатор постачальника</td>
+<td>идентификатор поставщика</td>
 </tr>
 <tr>
 <td align="left"><code>supplier_url</code></td>
 <td align="left">URL</td>
 <td></td>
-<td>ні</td>
-<td>так</td>
-<td>посилання на постачальника</td>
+<td>нет</td>
+<td>да</td>
+<td>ссылка на поставщика</td>
 </tr>
 <tr>
 <td align="left"><code>shop_id</code></td>
-<td align="left">рядок</td>
+<td align="left">строка</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>ідентифікатор магазину</td>
+<td>да</td>
+<td>нет</td>
+<td>идентификатор магазина</td>
 </tr>
 <tr>
 <td align="left"><code>shop_url</code></td>
 <td align="left">URL</td>
 <td></td>
-<td>ні</td>
-<td>так</td>
-<td>посилання на магазин</td>
+<td>нет</td>
+<td>да</td>
+<td>ссылка на магазин</td>
 </tr>
 <tr>
 <td align="left"><code>date</code></td>
-<td align="left">рядок</td>
+<td align="left">строка</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>дата повернення</td>
+<td>да</td>
+<td>нет</td>
+<td>дата возврата</td>
 </tr>
 <tr>
 <td align="left"><code>responsible</code></td>
-<td align="left">рядок</td>
+<td align="left">строка</td>
 <td></td>
-<td>ні</td>
-<td>ні</td>
-<td>особа, відповідальна за оформлення повернення</td>
+<td>нет</td>
+<td>нет</td>
+<td>лицо, ответственное за оформление возврата</td>
 </tr>
 <tr>
 <td align="left"><code>description</code></td>
-<td align="left">рядок</td>
+<td align="left">строка</td>
 <td></td>
-<td>ні</td>
-<td>ні</td>
-<td>Додаткові нотатки</td>
+<td>нет</td>
+<td>нет</td>
+<td>Дополнительные заметки</td>
 </tr>
 <tr>
 <td align="left"><code>products</code></td>
 <td align="left">список</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>список повернутих продуктів</td>
+<td>де</td>
+<td>нет</td>
+<td>список возвращенных продуктов</td>
 </tr>
 </tbody>
 </table>
-<h4 id="2711-brands">27.1.2. Структура об'єкта <em>products</em>:</h4>
+<h4 id="2711-brands">27.1.2. Структура объекта <em>products</em>:</h4>
 <table>
 <thead>
 <tr>
-<th align="left">Назва поля</th>
+<th align="left">Название поля</th>
 <th align="left">Тип поля</th>
-<th>розмір</th>
-<th>Обов'язково</th>
-<th>Тільки читання</th>
-<th>Примітка</th>
+<th>размер</th>
+<th>Обязательно</th>
+<th>Только чтение</th>
+<th>Примечание</th>
 </tr>
 </thead>
 <tbody>
@@ -115,69 +115,69 @@
 <td align="left"><code>url</code></td>
 <td align="left">URL</td>
 <td></td>
-<td>ні</td>
-<td>так</td>
-<td>посилання на повернутий продукт</td>
+<td>нет</td>
+<td>да</td>
+<td>ссылка на возвращенный продукт</td>
 </tr>
 <tr>
 <td align="left"><code>product_id</code></td>
-<td align="left">рядок</td>
+<td align="left">строка</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>ідентифікатор продукта</td>
+<td>да</td>
+<td>нет</td>
+<td>идентификатор товара</td>
 </tr>
 <tr>
 <td align="left"><code>product_url</code></td>
 <td align="left">URL</td>
 <td></td>
-<td>ні</td>
-<td>так</td>
-<td>посилання на продукт</td>
+<td>нет</td>
+<td>да</td>
+<td>ссылка на товар</td>
 </tr>
 <tr>
 <td align="left"><code>receive_document_id</code></td>
-<td align="left">рядок</td>
+<td align="left">строка</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>Комплексний ідентифікатор документа отримання (<code>&lt;ідентифікатор-магазину&gt;_&lt;ідентифікатор-документа&gt;</code>)</td>
+<td>да</td>
+<td>нет</td>
+<td>Комплексный идентификатор документа получения (<code>&lt;идентификатор-магазина&gt;_&lt;идентификатор-документа&gt;</code>)</td>
 </tr>
 <tr>
 <td align="left"><code>receive_document_url</code></td>
 <td align="left">URL</td>
 <td></td>
-<td>ні</td>
-<td>так</td>
-<td>посилання на документ отримання</td>
+<td>нет</td>
+<td>да</td>
+<td>ссылка на документ получения</td>
 </tr>
 <tr>
 <td align="left"><code>qty</code></td>
 <td align="left">число</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>число одиниць товару</td>
+<td>да</td>
+<td>нет</td>
+<td>число единиц товара</td>
 </tr>
 <tr>
 <td align="left"><code>price</code></td>
 <td align="left">число</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>ціна товару</td>
+<td>да</td>
+<td>нет</td>
+<td>цена товара</td>
 </tr>
 <tr>
 <td align="left"><code>total_price</code></td>
 <td align="left">число</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>загальна вартість товару</td>
+<td>да</td>
+<td>нет</td>
+<td>общая стоимость товара</td>
 </tr>
 </tbody>
 </table>
-<h3 id="272">27.2. Доступні команди</h3>
+<h3 id="272">27.2. Доступные команды</h3>
 <p>З ресурсом <code>/supplier-refunds/</code> підтримуються наступні команди: 
 - <code>GET</code> - отримати одну сторінку колекції 
 - <code>POST</code> - додати новий документ повернення або список документів
