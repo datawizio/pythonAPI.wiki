@@ -178,31 +178,31 @@
 </tbody>
 </table>
 <h3 id="272">27.2. Доступные команды</h3>
-<p>З ресурсом <code>/supplier-refunds/</code> підтримуються наступні команди: 
-- <code>GET</code> - отримати одну сторінку колекції 
-- <code>POST</code> - додати новий документ повернення або список документів
-- <code>OPTIONS</code> - мета-інформація по структурі об'єкта 
-- <code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </p>
+<p>С ресурсом <code>/supplier-refunds/</code> поддерживаются следующие команды: 
+- <code>GET</code> - получить одну страницу коллекции 
+- <code>POST</code> - добавить новый документ возврата или список документов
+- <code>OPTIONS</code> - мета-информация по структуре объекта
+- <code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </p>
 
-<h4 id="2721-get-brands-">27.2.1. <code>GET /supplier-refunds/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/supplier-refunds/</code> </p>
+<h4 id="2721-get-brands-">27.2.1. <code>GET /supplier-refunds/</code> - получить одну страницу коллекции.</h4>
+<p>Вид команды: <code>GET http://api.datawiz.io/api/v1/supplier-refunds/</code> </p>
 <h5 id="">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
-<li><code>.api</code> - Отримати відповідь з сервера в форматі HTML (тестова платформа) 
+<li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
+<li><code>.api</code> - Получить ответ с сервера в формате HTML (тестовая платформа) 
 &nbsp;&nbsp;</li>
 </ul>
-<h5 id="_1">Параметри:</h5>
+<h5 id="_1">Параметры:</h5>
 <ul>
-<li><code>Format = json | api</code> - аналог вищевказаних суфіксів </li>
-<li><code>Page_size = nn</code> - встановити розмір сторінки рівний <code>nn</code> об'єктів </li>
-<li><code>Page = n</code> - завантажити сторінку <code>n</code> </li>
-<li><code>Ordering = url | date | order_id</code> - сортувати по полю в сторону зростання</li>
-<li><code>Ordering = -url | -date | order_id</code> - сортувати по полю в зворотному порядку </li>
+<li><code>Format = json | api</code> - аналог вышеуказанных суффиксов </li>
+<li><code>Page_size = nn</code> - установить размер страницы равен <code>nn</code> объектов </li>
+<li><code>Page = n</code> - загрузить страницу <code>n</code> </li>
+<li><code>Ordering = url | date | order_id</code> - сортировать по полю в сторону роста</li>
+<li><code>Ordering = -url | -date | order_id</code> - сортировать по полю в обратном порядке</li>
 </ul>
-<h5 id="_2">Відповідь з сервера:</h5>
-<p>Об'єкт "колекція" із чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
-<p>Приклад порожньої колекції, отриманої в результаті запиту: </p>
+<h5 id="_2">Ответ с сервера:</h5>
+<p>Объект "коллекция" из четырех полей (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
+<p>Пример пустой коллекции, полученной в результате запроса: </p>
 <p><code>GET http://api.datawiz.io/api/v1/supplier-refunds/</code> </p>
 <pre><code>{
 &nbsp;&nbsp;&nbsp;&nbsp; "count": 0, 
@@ -212,7 +212,7 @@
 } 
 </code></pre>
 
-<p>Приклад колекції із 2-х елементів: 
+<p>Пример коллекции из 2-х элементов: 
 <code>GET http://api.datawiz.io/api/v1/supplier-refunds/?format=json&amp;page_size=2</code>: </p>
 <pre><code>HTTP 200 OK
 Allow: GET, POST, DELETE, OPTIONS
@@ -272,8 +272,8 @@ Vary: Accept
 }
 </code></pre>
 
-<h5 id="_3">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записану в ключі <code>detail</code>: </p>
+<h5 id="_3">Сообщение об ошибке:</h5>
+<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщением об ошибке, записанную в ключе <code>detail</code>: </p>
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
@@ -284,22 +284,22 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="2622-post-supplier-refunds">27.2.2. <code>POST /supplier-refunds/</code> - додати новий документ повернення</h4>
-<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/supplier-refunds/?format=json</code> </p>
-<h5 id="_4">Суфікси:</h5>
+<h4 id="2622-post-supplier-refunds">27.2.2. <code>POST /supplier-refunds/</code> - добавить новый документ возврата</h4>
+<p>Вид команды: <code>POST http://api.datawiz.io/api/v1/supplier-refunds/?format=json</code> </p>
+<h5 id="_4">Суффиксы:</h5>
 <ul>
-<li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
-<li><code>.api</code> - Взаємодіяти з сервером в форматі HTML (тестова платформа)
+<li><code>.json</code> - Взаимодействовать с сервером в формате JSON </li>
+<li><code>.api</code> - Взаимодействовать с сервером в формате HTML (тестовая платформа)
 &nbsp;&nbsp;</li>
 </ul>
-<h5 id="_5">Параметри:</h5>
+<h5 id="_5">Параметры:</h5>
 <ul>
-<li><code>Format = json</code> - взаємодіяти з сервером в форматі JSON </li>
-<li><code>Format = api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа) </li>
+<li><code>Format = json</code> - Взаимодействовать с сервером в формате JSON </li>
+<li><code>Format = api</code> - Взаимодействовать с сервером в формате HTML (тестовая платформа) </li>
 </ul>
-<h5 id="_6">Дані запиту:</h5>
-<p>В запиті передається JSON-об'єкт, який описує повернення. </p>
-<p>Приклад коректних запитів на додавання нового документа: 
+<h5 id="_6">Данные запроса:</h5>
+<p>В запросе передается JSON-объект, который описывает возврат. </p>
+<p>Пример корректных запросов на добавление нового документа: 
 <code>POST http://api.datawiz.io/api/v1/supplier-refunds/.json</code>
 <pre><code>
 {
@@ -312,9 +312,9 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 </code></pre>
 
 
-<h5 id="_7">Відповідь сервера:</h5>
-<p>При коректній обробці запиту сервер повертає код статусу 201  статус створення об'єкта.</p>
-<p>Приклад відповіді сервера:</p>
+<h5 id="_7">Ответ сервера:</h5>
+<p>При корректной обработке запроса сервер возвращает код статуса 201 статус создания объекта.</p>
+<p>Пример ответа сервера:</p>
 <pre><code>HTTP 201 CREATED 
 Content-Type: application / json 
 Vary: Accept 
@@ -326,10 +326,10 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h5 id="_8">Повідомлення про помилку:</h5>
-<p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не визначеного поля, а всього об'єкту, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
-<p>ПРИМІТКА. Кожне повідомлення про помилку являє собою * колекцію * (<em> масив </em>) рядків символів. </p>
-<p>Приклад відповіді сервера при виникненні помилки (поле <code>brand_id</code> передано порожнім): </p>
+<h5 id="_8">Сообщение о ошибке:</h5>
+<p>В случае возникновения ошибки сервер возвращает ответ с соответствующим статусом, а также сообщениями об ошибке, записанными напротив имени поля, с которым эта ошибка связана. Если же ошибка касается не отдельного поля, а всего объекта, то сообщение об ошибке будет записано напротив ключа <code>non_field_errors</code>. </p>
+<p>ПРИМІТКА. ПРИМЕЧАНИЕ. Каждое сообщение об ошибке представляет собой * коллекцию * (<em> массив </em>) символьных строк. </p>
+<p>Пример ответа сервера при возникновении ошибки (поле <code>brand_id</code> передано пустым): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
@@ -341,8 +341,8 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h4 id="2623-options-reseipts-">27.2.3. <code>OPTIONS /supplier-refunds/</code> - мета-інформація по структурі об'єкта</h4>
-<p>При виконанні даної команди повертається така JSON-структура: </p>
+<h4 id="2623-options-reseipts-">27.2.3. <code>OPTIONS /supplier-refunds/</code> - мета-информация по структуре объекта</h4>
+<p>При выполнении данной команды возвращается такая JSON-структура: </p>
 <p><code>OPTIONS /api/v1/supplier-refunds/</code> </p>
 
 ````
