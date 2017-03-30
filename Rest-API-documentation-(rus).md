@@ -58,7 +58,7 @@
 [Список возвратов поставщикам](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%82%D0%BE%D0%B2-%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%B0%D0%BC)   
 Содержит документы возвратов товара поставщикам.
 
-[Список документов оплаты полученного товара]()   
+[Список документов оплаты полученного товара](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D1%8B-%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0)   
 Содержит документы о оплате полученного товара.
 
 [Загрузка данных на сервис](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service-(rus)) <br/>
