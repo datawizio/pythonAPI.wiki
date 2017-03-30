@@ -9,7 +9,7 @@
 <tr>
 <th align="left">Название поля</th>
 <th align="left">Тип поля</th>
-<th>розмір</th>
+<th>размер</th>
 <th>Обязательно</th>
 <th>Только чтение</th>
 <th>Примечание</th>
@@ -20,24 +20,24 @@
 <td align="left"><code>url</code></td>
 <td align="left">URL</td>
 <td></td>
-<td>ні</td>
-<td>так</td>
+<td>нет</td>
+<td>да</td>
 <td>url этого объекта</td>
 </tr>
 <tr>
 <td align="left"><code>document_id</code></td>
 <td align="left">строка</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
-<td>идентификатор повернення</td>
+<td>да</td>
+<td>нет</td>
+<td>идентификатор возврата</td>
 </tr>
 <tr>
 <td align="left"><code>supplier_id</code></td>
 <td align="left">рядок</td>
 <td></td>
-<td>так</td>
-<td>ні</td>
+<td>да</td>
+<td>нет</td>
 <td>идентификатор поставщика</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 
 <h4 id="2721-get-brands-">27.2.1. <code>GET /supplier-refunds/</code> - получить одну страницу коллекции.</h4>
 <p>Вид команды: <code>GET http://api.datawiz.io/api/v1/supplier-refunds/</code> </p>
-<h5 id="">Суфікси:</h5>
+<h5 id="">Суффиксы:</h5>
 <ul>
 <li><code>.json</code> - Получить ответ с сервера в формате JSON </li>
 <li><code>.api</code> - Получить ответ с сервера в формате HTML (тестовая платформа) 
