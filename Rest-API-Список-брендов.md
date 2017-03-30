@@ -115,7 +115,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="2622-post-brands-">26.2.2. <code>POST /brands/</code> - додавить новый бренд</h4>
+<h4 id="2622-post-brands-">26.2.2. <code>POST /brands/</code> - добавить новый бренд</h4>
 <p>Вид команды: <code>POST http://api.datawiz.io/api/v1/brands/?format=json</code> </p>
 <h5 id="_4">Суффиксы:</h5>
 <ul>
