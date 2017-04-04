@@ -21,6 +21,15 @@
 <td style="text-align:center">так</td>
 <td style="text-align:left">url цього об'єкта </td>
 </tr>
+<tr>
+<td><code>sale_id</code></td>
+<td>рядок</td>
+<td style="text-align:center">200</td>
+<td style="text-align:center">так</td>
+<td style="text-align:center">ні</td>
+<td style="text-align:left">ідентифікатор акції</td>
+</tr>
+<tr>
 <td><code>shops</code></td>
 <td>список</td>
 <td style="text-align:center"></td>
@@ -164,6 +173,7 @@ Allow: GET, HEAD, OPTIONS
                 "dd582d89-8889-11e5-a127-000c29883704",
                 "9856d0f5-0929-11e5-80d8-7054d2c57800"
             ],
+            "sale_id": "SALE-1",
             "name": "Тестова",
             "description": "",
             "date_from": "2016-02-22",
@@ -181,6 +191,7 @@ Allow: GET, HEAD, OPTIONS
                 "1ca1a667-c335-11e5-b11b-000c29883704",
                 "9856d0f5-0929-11e5-80d8-7054d2c57800"
             ],
+            "sale_id": "SALE-2",
             "name": "datawiz.io",
             "description": "gfdgdf",
             "date_from": "2016-02-01",
@@ -227,6 +238,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <code>POST http://api.datawiz.io/api/v1/sale/.json</code> </p>
 <pre><code>{
     &quot;shops&quot;: [&quot;Shop1&quot;, &quot;Shop2&quot;],
+    &quot;sale_id&quot;: &quot;SALE_1&quot;,
     &quot;name&quot;: &quot;Молоко&quot;, 
     &quot;description&quot;: &quot;Акція_по_молоку&quot;, 
     &quot;date_from&quot;: &quot;2-02-2015&quot;, 
@@ -311,6 +323,13 @@ Allow: GET, HEAD, OPTIONS
                 "read_only": false,
                 "label": "Name",
                 "max_length": 100
+            },
+            "sale_id": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "Sale id",
+                "max_length": 200
             },
             "description": {
                 "type": "string",
