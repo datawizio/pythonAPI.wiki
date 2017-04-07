@@ -13,13 +13,17 @@
 <p> If the interval <code> [date_from, date_to]</code> has not been set, last 30 client's days will be used for selection.</p>
 <p> If only one parameter has been set, then 30 client's days from selected parameter will be used for selection.</p>
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
-<p>     depending on the parameter, the results will be grouped by days, weeks, months or years.
+<p>     depending on the parameter, the results will be grouped by days, weeks, months or years.</p>
+<li> <code>window:</code> days qty that need to calculate turnover rate and availability.  {default: date_to - date_from (but not less than 30)}
 <li><code>by: str, list</li></code>
 <ul><p><code>{"turnover"</code>: turnover,</p>
 <p><code>"qty"</code>: quantity of sold products,</p>
 <p><code>"profit"</code>: profit,</p>
 <p><code>"sold_product_value"</code>: self cost of sold products,</p>
 <p><code>"receipts_qty"</code>: quantity of receipts,</p>
+<p><code>"turnover_rate"</code>: оборотність грошових одиниць,</p>
+<p><code>"availability_stock"</code>: доступність залишків,</p>
+<p><code>"availability_sale"</code>: доступність продажів,</p>
 <code>default:"turnover"}</code>: 
 <p>characteristics that will be used for receiving results of selection.</p>
 </ul>
