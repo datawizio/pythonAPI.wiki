@@ -12,14 +12,20 @@
 
 <p>Если промежуток<code> [date_from, date_to]</code> не задан, тогда выборка будет за последние 30 дней клиента.</p>
 <p>Если же задан только один с параметров, тогда выборка будет за 30 дней клиента от выбранного параметра.</p>
+
 <li> <code>interval: str,{"days","months","weeks","years", default: "days" }</code></br></li>
 <p>     в зависимости от параметра, результат будет сгруппированный по дням, неделям, месяцам или годам.</p>
+<li> <code>window:</code></br></li>
+<p>кол-во дней, когда нужно считать показатели оборачиваемости и доступности.  {default: date_to - date_from (но не менше 30)}</p>
 <li><code>by: str, list</li></code>
 <ul><p><code>{"turnover"</code>: оборот,</p>
 <p><code>"qty"</code>: количество проданных товаров,</p>
 <p><code>"profit"</code>: прибыль,</p>
 <p><code>"sold_product_value"</code>: себестоимость проданных товаров,</p>
 <p><code>"receipts_qty"</code>: количество чеков,</p>
+<p><code>"turnover_rate"</code>: оборотність грошових одиниць,</p>
+<p><code>"availability_stock"</code>: доступність залишків,</p>
+<p><code>"availability_sale"</code>: доступність продажів,</p>
 <code>default:"turnover"}</code>: 
 <p>поле или поля, по которым хотим получить результат выборки.</p>
 </ul>
