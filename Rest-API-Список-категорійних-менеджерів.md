@@ -91,7 +91,7 @@
 <li><code>page = n</code> - завантажити сторінку <code>n</code> </li>
 <li><code>search = text</code> - відображати тільки об'єкти, в полі <code>name</code> яких знайдено &quot;text&quot; </li>
 <li><code>ordering = name | identifier</code> - сортувати по полю в алфавітному порядку (від меншого - до більшого) </li>
-<li><code>ordering = -name | -identifier</code> - сортувати по полю в зворотньому порядку </li>
+<li><code>ordering = -name | -identifier</code> - сортувати по полю в зворотному порядку </li>
 </ul>
 <h5 id="-">Відповідь з серверу:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
