@@ -1,6 +1,6 @@
-</code></pre><h2 id="24-categorical-manager-">24. Ресурс <code>/categorical-managers/</code> (<em>Список категорійних менеджерів</em>, Колекція)</h2>
-<p><em>Список категорійних менеджерів</em> - це список категорійних менеджерів, які працюють у магазинах мережі клієнта і, відповідно, їх ідентифікатори. З допомогою ресурсу <code>/categorical-managers/</code> можна отримати доступ до списку категорійних менеджерів, а також додавати нових категорійних менеджерів. </p>
-<h3 id="24-1-categorical-manager-">24.1. Структура об'єкта Categorical-manager:</h3>
+</code></pre><h2 id="24-category-manager-">24. Ресурс <code>/category-managers/</code> (<em>Список категорійних менеджерів</em>, Колекція)</h2>
+<p><em>Список категорійних менеджерів</em> - це список категорійних менеджерів, які працюють у магазинах мережі клієнта і, відповідно, їх ідентифікатори. З допомогою ресурсу <code>/category-managers/</code> можна отримати доступ до списку категорійних менеджерів, а також додавати нових категорійних менеджерів. </p>
+<h3 id="24-1-category-manager-">24.1. Структура об'єкта Category-manager:</h3>
 <table>
 <thead>
 <tr>
@@ -71,14 +71,14 @@
 </tbody>
 </table>
 <h3 id="24-2-">24.2. Доступні команди</h3>
-<p>Для управління ресурсом <code>/categorical-managers/</code> підтримуються наступні команди: </p>
+<p>Для управління ресурсом <code>/category-managers/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - добавити нового категорійного менеджера</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 </ul>
-<h4 id="24-2-1-get-categorical-manager-">24.2.1. <code>GET /categorical-managers/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/categorical-managers</code></p>
+<h4 id="24-2-1-get-category-manager-">24.2.1. <code>GET /category-managers/</code> - отримати одну сторінку колекції.</h4>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/category-managers</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -96,7 +96,7 @@
 <h5 id="-">Відповідь з сервера:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
-<p><code>GET http://api.datawiz.io/api/v1/categorical-managesr/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/category-managers/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -104,19 +104,19 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Приклад колекції з 2-х елементів: 
-<code>GET http://api.datawiz.io/api/v1/categorical-managers/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/category-managers/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, OPTIONS
 {
     &quot;count&quot;: 3, 
-    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/categorical-managers/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/category-managers/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
-            "url": "http://api.datawiz.io/api/v1/categorical-managers/CATEGORICAL-ID-DPLD-2FQF-ZQSN/",
-            "manager_id": "CATEGORICAL-ID-DPLD-2FQF-ZQSN",
+            "url": "http://api.datawiz.io/api/v1/category-managers/CATEGORY-ID-DPLD-2FQF-ZQSN/",
+            "manager_id": "CATEGORY-ID-DPLD-2FQF-ZQSN",
             "shops": [
                 "9856d0f5-0929-11e5-80d8-7054d2c57800"
             ],
@@ -127,8 +127,8 @@ Allow: GET, OPTIONS
             "date_from": null
         },
         {
-            "url": "http://api.datawiz.io/api/v1/categorical-managers/CATEGORICAL-ID-PGEK-DZFY-4FU2/",
-            "manager_id": "CATEGORICAL-ID-PGEK-DZFY-4FU2",
+            "url": "http://api.datawiz.io/api/v1/category-managers/CATEGORY-ID-PGEK-DZFY-4FU2/",
+            "manager_id": "CATEGORY-ID-PGEK-DZFY-4FU2",
             "shops": [],
             "categories": [],
             "name": "Vasya",
@@ -147,8 +147,8 @@ Allow: GET, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="24-2-2">24.2.2 <code>POST /categorical-managers/</code> - додати одного чи декількох категорійних менеджерів</h4>
-<p>Вид команди: POST http://api.datawiz.io/api/v1/categorical-managers/?format=json</p>
+<h4 id="24-2-2">24.2.2 <code>POST /category-managers/</code> - додати одного чи декількох категорійних менеджерів</h4>
+<p>Вид команди: POST http://api.datawiz.io/api/v1/category-managers/?format=json</p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -162,7 +162,7 @@ Allow: GET, OPTIONS, PATCH
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нового категорійного менеджера. Важливі поля: <code>identifier</code>, <code>shops</code>, <code>categories</code>, <code>products</code>, <code>name</code> і <code>date_from</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на додавання нового категорійного менеджера: 
-<code>POST http://api.datawiz.io/api/v1/categorical-managers/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/category-managers/.json</code> </p>
 <pre><code>{
     &quot;identifier&quot;: &quot;124&quot;, 
     &quot;shops&quot;: [&quot;Shop1&quot;, &quot;Shop2&quot;],
@@ -176,7 +176,7 @@ Allow: GET, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/categorical-managers/124/
+Location: http://api.datawiz.io/api/v1/category-managers/124/
 Allow: GET, POST, OPTIONS
 
 {
@@ -207,9 +207,9 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="24-2-3-options-categorical-manager-">24.2.3. <code>OPTIONS /categorical-managers/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="24-2-3-options-category-manager-">24.2.3. <code>OPTIONS /category-managers/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/categorical-managers/</code> </p>
+<p><code>OPTIONS /api/v1/category-managers/</code> </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application/json 
 Vary: Accept 
