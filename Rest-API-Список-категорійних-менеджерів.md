@@ -81,8 +81,8 @@
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/category-managers</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
-<li><code>.api</code> -  Отримати відповідь з сервера в форматі HTML (тестова платформа) </li>
+<li><code>.json</code> - отримати відповідь з сервера в форматі JSON </li>
+<li><code>.api</code> -  отримати відповідь з сервера в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="-">Параметри:</h5>
 <ul>
@@ -151,8 +151,8 @@ Allow: GET, OPTIONS, PATCH
 <p>Вид команди: POST http://api.datawiz.io/api/v1/category-managers/?format=json</p>
 <h5 id="-">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
-<li><code>.api</code> - Отримати відповідь з сервера в форматі HTML (тестова платформа) </li>
+<li><code>.json</code> - отримати відповідь з сервера в форматі JSON </li>
+<li><code>.api</code> - отримати відповідь з сервера в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="-">Параметри:</h5>
 <ul>
