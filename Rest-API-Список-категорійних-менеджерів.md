@@ -1,5 +1,5 @@
-</code></pre><h2 id="24-categorical-manager-">24. Ресурс <code>/categorical-manager/</code> (<em>Список категорійних менеджерів</em>, Колекція, Тільки для читання)</h2>
-<p><em>Список категорійних менеджерів</em> - це список категорійних менеджерів, які працюють в магазинах мережі клієнта і відповідні до них ідентифікатори. З допомогою ресурсу <code>/categorical-manager/</code> можна отримати доступ &quot;тільки для читання&quot; до списку категорійних менеджерів. </p>
+</code></pre><h2 id="24-categorical-manager-">24. Ресурс <code>/categorical-managers/</code> (<em>Список категорійних менеджерів</em>, Колекція)</h2>
+<p><em>Список категорійних менеджерів</em> - це список категорійних менеджерів, які працюють в магазинах мережі клієнта і відповідні до них ідентифікатори. З допомогою ресурсу <code>/categorical-managers/</code> можна отримати доступ до списку категорійних менеджерів, а також додавати нових категорійних менеджерів. </p>
 <h3 id="24-1-categorical-manager-">24.1. Структура об'єкта Categorical-manager:</h3>
 <table>
 <thead>
@@ -22,7 +22,7 @@
 <td style="text-align:left">url цього об'єкта </td>
 </tr>
 <tr>
-<td><code>manager_id</code></td>
+<td><code>identifier</code></td>
 <td>рядок</td>
 <td style="text-align:center">200</td>
 <td style="text-align:center">так</td>
@@ -43,7 +43,14 @@
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">категорії, за які відповідальний категорійний менеджер</td>
+<td style="text-align:left" rowspan="2">категорії і продукти, за які відповідальний категорійний менеджер (одночасно можна задавати тільки категорії, або тільки продукти)</td>
+</tr>
+<tr>
+<td><code>products</code></td>
+<td>список</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">так</td>
+<td style="text-align:center">ні</td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -64,15 +71,14 @@
 </tbody>
 </table>
 <h3 id="24-2-">24.2. Доступні команди</h3>
-<p>Для управління ресурсом <code>/categorical-manager/</code> підтримуються наступні команди: </p>
+<p>Для управління ресурсом <code>/categorical-managers/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
 <li><code>POST</code> - добавити нового категорійного менеджера</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
-<li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="24-2-1-get-categorical-manager-">24.2.1. <code>GET /categorical-manager/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/categorical-manager</code></p>
+<h4 id="24-2-1-get-categorical-manager-">24.2.1. <code>GET /categorical-managers/</code> - отримати одну сторінку колекції.</h4>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/categorical-managers</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з серверу в форматі JSON </li>
@@ -90,7 +96,7 @@
 <h5 id="-">Відповідь з серверу:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
-<p><code>GET http://api.datawiz.io/api/v1/categorical-manager/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/categorical-managesr/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
@@ -98,18 +104,18 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Приклад колекції з 2-х елементів: 
-<code>GET http://api.datawiz.io/api/v1/categorical-manager/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/categorical-managers/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
-Allow: GET, HEAD, OPTIONS
+Allow: GET, OPTIONS
 {
     &quot;count&quot;: 3, 
-    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/categorical-manager/?page=2&amp;page_size=2&amp;format=api&quot;, 
+    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/categorical-managers/?page=2&amp;page_size=2&amp;format=api&quot;, 
     &quot;previous&quot;: null, 
     &quot;results&quot;: [
         {
-            "url": "http://api.datawiz.io/api/v1/categorical-manager/CATEGORICAL-ID-DPLD-2FQF-ZQSN/",
+            "url": "http://api.datawiz.io/api/v1/categorical-managers/CATEGORICAL-ID-DPLD-2FQF-ZQSN/",
             "manager_id": "CATEGORICAL-ID-DPLD-2FQF-ZQSN",
             "shops": [
                 "9856d0f5-0929-11e5-80d8-7054d2c57800"
@@ -121,7 +127,7 @@ Allow: GET, HEAD, OPTIONS
             "date_from": null
         },
         {
-            "url": "http://api.datawiz.io/api/v1/categorical-manager/CATEGORICAL-ID-PGEK-DZFY-4FU2/",
+            "url": "http://api.datawiz.io/api/v1/categorical-managers/CATEGORICAL-ID-PGEK-DZFY-4FU2/",
             "manager_id": "CATEGORICAL-ID-PGEK-DZFY-4FU2",
             "shops": [],
             "categories": [],
@@ -135,14 +141,14 @@ Allow: GET, HEAD, OPTIONS
 <pre><code>HTTP 404 NOT FOUND 
 Content-Type: application/json 
 Vary: Accept 
-Allow: GET, HEAD, OPTIONS, PATCH 
+Allow: GET, OPTIONS, PATCH 
 
 {
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="24-2-2">24.2.2 <code>POST /categorical-manager/</code> - додати одного чи декількох категорійних менеджерів</h4>
-<p>Вид команди: POST http://api.datawiz.io/api/v1/categorical-manager/?format=json</p>
+<h4 id="24-2-2">24.2.2 <code>POST /categorical-managers/</code> - додати одного чи декількох категорійних менеджерів</h4>
+<p>Вид команди: POST http://api.datawiz.io/api/v1/categorical-managers/?format=json</p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -154,14 +160,15 @@ Allow: GET, HEAD, OPTIONS, PATCH
 
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нового категорійного менеджера. Важливі поля: <code>manager_id</code>, <code>shops</code>, <code>categories</code> і <code>name</code>. Послідовність полів не принципова.</p>
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нового категорійного менеджера. Важливі поля: <code>identifier</code>, <code>shops</code>, <code>categories</code>, <code>products</code>, <code>name</code> і <code>date_from</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на додавання одного нового категорійного менеджера: 
-<code>POST http://api.datawiz.io/api/v1/categorical-manager/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/categorical-managers/.json</code> </p>
 <pre><code>{
-    &quot;manager_id&quot;: &quot;124&quot;, 
+    &quot;identifier&quot;: &quot;124&quot;, 
     &quot;shops&quot;: [&quot;Shop1&quot;, &quot;Shop2&quot;],
     &quot;categories&quot;: [&quot;Алкогольні_напої&quot;], 
     &quot;name&quot;: &quot;Олександр&quot;, 
+    &quot;date_from&quot;: &quot;2016-11-10&quot;, 
 }
 </code></pre><h5 id="-">Відповідь сервера:</h5>
 <p>При коректній обробці запиту сервер повертає код статусу 201 і статус створення об'єкта. </p>
@@ -169,8 +176,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/categorical-manager/124/
-Allow: GET, POST, HEAD, OPTIONS
+Location: http://api.datawiz.io/api/v1/categorical-managers/124/
+Allow: GET, POST, OPTIONS
 
 {
     &quot;updated&quot;: 0, 
@@ -180,6 +187,10 @@ Allow: GET, POST, HEAD, OPTIONS
 <ul>
 <li>Якщо об'єкт з ідентифікатором <code>manager_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
 <li>Поле <code>name</code> не може бути порожнім.</li>
+<li>Поле <code>identifier</code> не може бути порожнім.</li>
+<li>Поле <code>date_from</code> не може бути порожнім.</li>
+<li>Поле <code>shops</code> не може бути порожнім.</li>
+<li>Поля <code>categories</code> і <code>products</code> не можуть надсилатись одночасно.</li>
 </ul>
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
@@ -196,76 +207,130 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="24-2-3-options-categorical-manager-">24.2.3. <code>OPTIONS /categorical-manager/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="24-2-3-options-categorical-manager-">24.2.3. <code>OPTIONS /categorical-managers/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/categorical-manager/</code> </p>
+<p><code>OPTIONS /api/v1/categorical-managers/</code> </p>
 <pre><code>HTTP 200 OK 
 Content-Type: application/json 
 Vary: Accept 
 Allow: GET, HEAD, OPTIONS 
 
 {
-    "name": "Categorical Manager List",
-    "description": "",
-    "renders": [
-        "application/json",
-        "text/html"
-    ],
-    "parses": [
-        "application/json",
-        "application/x-www-form-urlencoded",
-        "multipart/form-data"
-    ],
-    "actions": {
-        "POST": {
-            "url": {
-                "type": "string",
-                "required": false,
-                "read_only": true,
-                "label": "Url"
-            },
-            "manager_id": {
-                "type": "string",
-                "required": true,
-                "read_only": false,
-                "label": "Manager id",
-                "max_length": 200
-            },
-            "shops": {
-                "type": "list",
-                "required": true,
-                "read_only": false,
-                "label": "Shops",
-                "child": {
-                    "type": "integer",
-                    "required": true,
-                    "read_only": false
-                }
-            },
-            "categories": {
-                "type": "list",
-                "required": true,
-                "read_only": false,
-                "label": "Categories",
-                "child": {
-                    "type": "integer",
-                    "required": true,
-                    "read_only": false
-                }
-            },
-            "name": {
-                "type": "string",
-                "required": true,
-                "read_only": false,
-                "label": "Name",
-                "max_length": 100
-            },
-            "date_from": {
-                "type": "date",
-                "required": false,
-                "read_only": false,
-                "label": "Date from"
-            }
+  "name": "Category Manager List",
+  "description": "",
+  "renders": [
+    "application/json",
+    "text/html"
+  ],
+  "parses": [
+    "application/json",
+    "application/x-www-form-urlencoded",
+    "multipart/form-data"
+  ],
+  "actions": {
+    "POST": {
+      "url": {
+        "type": "field",
+        "required": false,
+        "read_only": true,
+        "label": "Url"
+      },
+      "categories": {
+        "type": "list",
+        "required": false,
+        "read_only": false,
+        "label": "Categories",
+        "child": {
+          "type": "integer",
+          "required": true,
+          "read_only": false
         }
+      },
+      "products": {
+        "type": "list",
+        "required": false,
+        "read_only": false,
+        "label": "Products",
+        "child": {
+          "type": "string",
+          "required": true,
+          "read_only": false
+        }
+      },
+      "shops": {
+        "type": "list",
+        "required": true,
+        "read_only": false,
+        "label": "Shops",
+        "child": {
+          "type": "integer",
+          "required": true,
+          "read_only": false
+        }
+      },
+      "date_from": {
+        "type": "date",
+        "required": true,
+        "read_only": false,
+        "label": "Date from"
+      },
+      "identifier": {
+        "type": "string",
+        "required": true,
+        "read_only": false,
+        "label": "Identifier",
+        "max_length": 200
+      },
+      "name": {
+        "type": "string",
+        "required": true,
+        "read_only": false,
+        "label": "Name",
+        "max_length": 100
+      },
+      "categorymanageraccess": {
+        "type": "field",
+        "required": false,
+        "read_only": false,
+        "label": "Categorymanageraccess",
+        "child": {
+          "type": "nested object",
+          "required": false,
+          "read_only": false,
+          "children": {
+            "url": {
+              "type": "field",
+              "required": false,
+              "read_only": true,
+              "label": "Url"
+            },
+            "product_id": {
+              "type": "integer",
+              "required": true,
+              "read_only": false,
+              "label": "Product id"
+            },
+            "product_url": {
+              "type": "integer",
+              "required": false,
+              "read_only": true,
+              "label": "Product url"
+            },
+            "shop_id": {
+              "type": "integer",
+              "required": true,
+              "read_only": false,
+              "label": "Shop id"
+            },
+            "shop_url": {
+              "type": "integer",
+              "required": false,
+              "read_only": true,
+              "label": "Shop url"
+            }
+          }
+        }
+      }
     }
+  }
 }
