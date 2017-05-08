@@ -1,5 +1,5 @@
 </code></pre><h2 id="24-categorical-manager-">24. Ресурс <code>/categorical-managers/</code> (<em>Список категорійних менеджерів</em>, Колекція)</h2>
-<p><em>Список категорійних менеджерів</em> - це список категорійних менеджерів, які працюють в магазинах мережі клієнта і відповідні до них ідентифікатори. З допомогою ресурсу <code>/categorical-managers/</code> можна отримати доступ до списку категорійних менеджерів, а також додавати нових категорійних менеджерів. </p>
+<p><em>Список категорійних менеджерів</em> - це список категорійних менеджерів, які працюють у магазинах мережі клієнта і, відповідно, їх ідентифікатори. З допомогою ресурсу <code>/categorical-managers/</code> можна отримати доступ до списку категорійних менеджерів, а також додавати нових категорійних менеджерів. </p>
 <h3 id="24-1-categorical-manager-">24.1. Структура об'єкта Categorical-manager:</h3>
 <table>
 <thead>
@@ -43,7 +43,7 @@
 <td style="text-align:center"></td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left" rowspan="2">категорії і продукти, за які відповідальний категорійний менеджер (одночасно можна задавати тільки категорії, або тільки продукти)</td>
+<td style="text-align:left" rowspan="2">категорії і продукти, за які відповідальний категорійний менеджер (можна задавати тільки категорії, або тільки продукти)</td>
 </tr>
 <tr>
 <td><code>products</code></td>
@@ -81,8 +81,8 @@
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/categorical-managers</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
-<li><code>.json</code> - Отримати відповідь з серверу в форматі JSON </li>
-<li><code>.api</code> -  Отримати відповідь з серверу в форматі HTML (тестова платформа) </li>
+<li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
+<li><code>.api</code> -  Отримати відповідь з сервера в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="-">Параметри:</h5>
 <ul>
@@ -93,7 +93,7 @@
 <li><code>ordering = name | identifier</code> - сортувати по полю в алфавітному порядку (від меншого - до більшого) </li>
 <li><code>ordering = -name | -identifier</code> - сортувати по полю в зворотному порядку </li>
 </ul>
-<h5 id="-">Відповідь з серверу:</h5>
+<h5 id="-">Відповідь з сервера:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
 <p><code>GET http://api.datawiz.io/api/v1/categorical-managesr/.json/?search=unknown-string</code> </p>
@@ -161,7 +161,7 @@ Allow: GET, OPTIONS, PATCH
 
 <h5 id="-">Дані запиту:</h5>
 <p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує нового категорійного менеджера. Важливі поля: <code>identifier</code>, <code>shops</code>, <code>categories</code>, <code>products</code>, <code>name</code> і <code>date_from</code>. Послідовність полів не принципова.</p>
-<p>Приклад запиту на додавання одного нового категорійного менеджера: 
+<p>Приклад запиту на додавання нового категорійного менеджера: 
 <code>POST http://api.datawiz.io/api/v1/categorical-managers/.json</code> </p>
 <pre><code>{
     &quot;identifier&quot;: &quot;124&quot;, 
