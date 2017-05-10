@@ -1,4 +1,4 @@
-[Вступ](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Introduction)<br/>
+[Introduction](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Introduction)<br/>
 Загальний опис сервісу Datawiz BI. А також основних його команд, ресурсів та даних.
 
 [Аутентифікація користувача]() <br/>
