@@ -29,7 +29,7 @@ _List of shops_ - it is a list containing shop names of the client's network and
 <td style="text-align:center">50</td>
 <td style="text-align:center">no</td>
 <td style="text-align:center">yes</td>
-<td style="text-align:left">has to be unique and correspond to an id of the shop from a client's accounting application</td>
+<td style="text-align:left">has to be unique and correspond to an `id` of the shop from a client's accounting application</td>
 </tr>
 <tr>
 <td><code>name</code></td>
