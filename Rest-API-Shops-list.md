@@ -29,7 +29,7 @@ _List of shops_ - it is a list containing shop names of the client's network and
 <td style="text-align:center">50</td>
 <td style="text-align:center">no</td>
 <td style="text-align:center">yes</td>
-<td style="text-align:left">has to be unique and correspond to an `id` of the shop from a client's accounting application</td>
+<td style="text-align:left">has to be unique and correspond to an <code>id</code> of the shop from a client's accounting application</td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -81,7 +81,7 @@ To manage the `/shops/` resource, the following commands are used:
 
 * `GET` - to receive one page of a collection
 * `OPTIONS` - meta information about an object structure
-* `HEAD` - similar to GET, but you receive only a heading of an answer
+* `HEAD` - similar to `GET`, but you receive only a heading of an answer
 
 #### 1.2.1. `GET /shops/` - to receive one page of a collection.
 
@@ -94,9 +94,9 @@ Suffixes:
 
 Parameters:
 * `format = json | api` - similar to the stated above suffixes
-* `page_size = nn` - to establish a page size equal to nn objects
-* `page = n` - to load a page n
-* `search = text` - to show only the objects, which names contain "text"
+* `page_size = nn` - to establish a page size equal to `nn` objects
+* `page = n` - to load a page `n`
+* `search = text` - to show only the objects, which `names` contain "text"
 * `ordering = name | identifier` - to sort strings alphabetically (ascending)
 * `ordering = -name | -identifier` - to sort strings in the reverse order
 
@@ -116,7 +116,8 @@ Example of an empty collection returned to a request:
 }
 ```
 
-Example of a 2-element collection: `GET http://api.datawiz.io/api/v1/shops/?format=api&page_size=2:`
+Example of a 2-element collection: 
+`GET http://api.datawiz.io/api/v1/shops/?format=api&page_size=2:`
 
 ```
 HTTP 200 OK
@@ -187,6 +188,7 @@ Example of a request to add one new shop: `POST http://api.datawiz.io/api/v1/sho
 Server's response:
 
 At a particular request processing, the server returns  201 status code and a status of creation of the object.
+
 Example of a server's response:
 ```
 HTTP 201 CREATED
@@ -201,14 +203,15 @@ Allow: GET, POST, HEAD, OPTIONS
 ```
 
 Conditions and constraints:
-* `If an object with `shop_id` already exists on the server, the request will replace the object on server without notification.
+* If an object with `shop_id` already exists on the server, the request will replace the object on server without notification.
 * The `name` string can not be empty.
 
 Error report:
 
 In case of an error, server returns a response with a corresponding status and an error report next to the string, related to that error.  If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors`.
 
-Remark. Each error report is a _collection (array)_ of lowercase characters: 
+Remark. Each error report is a _collection (array)_ of lowercase characters.
+
 Example of server's response with an error (`name` string is empty):
 ```
 HTTP 400 BAD REQUEST 
@@ -276,7 +279,7 @@ Using `/shops/{id}` resource, one can download a `Shop` object from the _List of
 <td style="text-align:center">50</td>
 <td style="text-align:center">no</td>
 <td style="text-align:center">yes</td>
-<td style="text-align:left">has to be unique and correspond to an id of the shop from a client's accounting application</td>
+<td style="text-align:left">has to be unique and correspond to an `id` of the shop from a client's accounting application</td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -329,7 +332,7 @@ The following commands are used with the `/shops/{id}` resource:
 * `OPTIONS` - meta information about an object structure
 * `HEAD` - similar to `GET`, but you receive only a heading of an answer
 
-#### 2.2.1. GET - to get an object with `shop_id = {id}`
+#### 2.2.1. `GET` - to get an object with `shop_id = {id}`
 Command type: `GET http://api.datawiz.io/api/v1/shops/12345` - to receive an object with `shop_id = 12345`
 
 Suffixes:
@@ -359,7 +362,7 @@ Allow: GET, HEAD, OPTIONS
 ```
 
 Error report:
-In case of an error, server returns a response with a corresponding status and an error report in detail key and/or in `string http.response.content`:
+In case of an error, server returns a response with a corresponding status and an error report in `detail` key and/or in string `http.response.content`:
 ```
 HTTP 404 NOT FOUND 
 Content-Type: application/json 
