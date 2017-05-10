@@ -1,5 +1,5 @@
 ## 1. Resource `/shops/` (_List of shops, collection, read only_)
-_List of shops_ - it is a list containing shop names of the client's network and corresponding identifiers. With the help of  `/shops/` resource you can get read_only access to the list of shops.  You can not delete any shop using REST API. If you need to add or delete a shop at the service, please contact the service administrator.
+_List of shops_ - it is a list containing shop names of the client's network and corresponding identifiers. With the help of  `/shops/` resource you can get "read only" access to the list of shops.  You _can not delete_ any shop using REST API. If you need to add or delete a shop at the service, please contact the service administrator.
 
 ### 1.1. Shop object structure:
 
