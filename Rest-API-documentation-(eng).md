@@ -7,7 +7,7 @@
 [Shops list](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Shops-list) <br/>
 Це список назв магазинів мережі клієнта та їх ідентифікаторів. Дозволяє отримати доступ для читання до списку магазинів.
 
-[Список касових терміналів для кожного з магазинів]() <br/>
+[List of point of sale terminals for each shop](https://github.com/datawizio/pythonAPI/wiki/Rest-API.-List-of-point-of-sale-terminals-for-each-shop) <br/>
 Це список терміналів обслуговування покупців стосовно кожного магазину торгової мережі. Дозволяє отримати доступ до списку касових терміналів, а також додавати у довідник нові термінали.
 
 [Довідник категорій товарів]() <br/>
