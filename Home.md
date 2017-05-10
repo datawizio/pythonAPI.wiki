@@ -16,6 +16,6 @@ Datawiz BI API v.1 побудований з використанням техн
 
 [Rest API на русском](https://github.com/datawizio/pythonAPI/wiki/REST-API-documentation-(rus))
 
-[Rest API in English]()
+[Rest API in English](https://github.com/datawizio/pythonAPI/wiki/Rest-API-documentation-(eng))
 
 
