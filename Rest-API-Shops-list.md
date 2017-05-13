@@ -168,8 +168,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
 Command type: `POST http://api.datawiz.io/api/v1/shops/?format=json`
 
 Suffixes:
-* `.json` - to receive the answer from a server in JSON format
-* `.api` - to receive an answer from a server in HTML format (test platform)
+* `.json` - to receive a response from a server in JSON format
+* `.api` - to receive a response from a server in HTML format (test platform)
 
 Parameters:
 * `format = json | api` - similar to the stated above suffixes
@@ -187,7 +187,7 @@ Example of a request to add one new shop: `POST http://api.datawiz.io/api/v1/sho
 ```
 Server's response:
 
-At a particular request processing, the server returns  201 status code and a status of creation of the object.
+At a particular request processing, the server returns  201 status code and object creation details.
 
 Example of a server's response:
 ```
@@ -203,12 +203,12 @@ Allow: GET, POST, HEAD, OPTIONS
 ```
 
 Conditions and constraints:
-* If an object with `shop_id` already exists on the server, the request will replace the object on server without notification.
+* If an object with `shop_id` already exists on the server, the request will replace the object on the server without notification.
 * The `name` string can not be empty.
 
 Error report:
 
-In case of an error, server returns a response with a corresponding status and an error report next to the string, related to that error.  If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors`.
+In case of an error, the server returns a response with a corresponding status and an error report next to the string, related to that error.  If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors`.
 
 Remark. Each error report is a _collection (array)_ of lowercase characters.
 
@@ -250,7 +250,7 @@ Allow: GET, HEAD, OPTIONS
 ```
 ## 2. Resource `/shops/{id}` is a particular object form the List of Shops with an identifier `{id}`
 
-Using `/shops/{id}` resource, one can download a `Shop` object from the _List of Shops_ on server. To chose a particular object, one should change an  `{id}` in the resource URL into an identifier of existing object form `shop_id` string. The list of available objects and their identifiers can be received using  `GET /shops/` command (for more details see chapter 1). Resource `/shops/` (_list of shops, collection, read only_)")
+Using `/shops/{id}` resource, one can download a `Shop` object from the _List of Shops_ on a server. To chose a particular object, one should change an  `{id}` in the resource URL into an identifier of the existing object from `shop_id` string. The list of available objects and their identifiers can be received using  `GET /shops/` command (for more details see chapter 1). Resource `/shops/` (_list of shops, collection, read only_)")
 
 ### 2.1. Shop object structure
 <table>
@@ -336,13 +336,13 @@ The following commands are used with the `/shops/{id}` resource:
 Command type: `GET http://api.datawiz.io/api/v1/shops/12345` - to receive an object with `shop_id = 12345`
 
 Suffixes:
-* `.json` - to receive the answer from a server in JSON format
-* `.api` - to receive an answer from a server in HTML format (test platform)
+* `.json` - to receive a response from a server in JSON format
+* `.api` - to receive a response from a server in HTML format (test platform)
 
 Parameters:
 * `Format = json | api` - to set a data format. Similar to stated above suffixes
 
-Server's responce:
+Server's response:
 If one sends to server `GET /shops/{id}` command with an empty body, the server returns an object of a requested structure in JSON format or an error report.
 
 For example, `GET http://api.datawiz.io/api/v1/shops/1/.json:`
