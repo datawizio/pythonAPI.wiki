@@ -16,7 +16,7 @@
 <p>An example of a resource: <a href="http://api.datawiz.io/api/v1/">http://api.datawiz.io/api/v1/</a> - shows a root entry of REST API v.1 service [datawiz BI] (<a href="http://api.datawiz.io">http://api.datawiz.io</a>) </p>
 <p>As you see, the resource looks like a file system path, indicating an object inside. If you take a closer look you may notice:  root directory - <code>//</code>; first level - domen name (<code>api.datawiz.io</code>); then there is a root directory name (<code>api</code>) on the server, next level - its specification (<code>v1</code>) and so on...</p>
 <h3 id="-">Commands</h3>
-<p>Client - server interaction within HTTP protocol starts with a client's request to the server. The client sends a request header and body to the server, stating <code>command</code> and all other necessary parameters in the header and the body contains a level (in JSON format) that has to be added or replaced on the server. A result of the client - server interaction is a server's response (header and body) with HTTP-code of the answer and data (in JSON format). The cycle of client - server interaction repeats. </p>
+<p>Client - server interaction within HTTP protocol starts with a client's request to the server. The client sends a request header and body to the server, stating <code>command</code> and all other necessary parameters in the header and the body contains a level (in JSON format) that has to be added or replaced on the server. A result of the client - server interaction is a server's response (header and body) with HTTP-code of the response and data (in JSON format). The cycle of client - server interaction repeats. </p>
 <p>A standard set of HTTP protocol commands is used for the resource management: </p>
 <table>
 <thead>
