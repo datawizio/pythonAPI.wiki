@@ -57,18 +57,18 @@
 </tbody>
 </table>
 <h3 id="-">Data format</h3>
-<p>Objects in the request body are provided in a certain format. The most popular formats for structural information presentation REST API are [JSON] (<a href="http://uk.wikipedia.org/wiki/JSON">http://uk.wikipedia.org/wiki/JSON</a>), [XML] (<a href="http://uk.wikipedia.org/wiki/XML">http://uk.wikipedia.org/wiki/XML</a>), [HTML] (<a href="http://uk.wikipedia.org/wiki/HTML">http://uk.wikipedia.org/wiki/HTML</a>). Datawiz BI API v.1 uses JSON format for interaction between application and HTML for presentation of API  at the address: <a href="http://api.datawiz.io/api/">http://api.datawiz.io/api/</a>. </p>
-<p>Example of a server response in JSON format to a client request <code>GET http://api.datawiz.io/api/.json</code>: </p>
+<p>Objects in the request body are provided in a certain format. The most popular formats for structural information presentation in REST API are [JSON] (<a href="http://uk.wikipedia.org/wiki/JSON">http://uk.wikipedia.org/wiki/JSON</a>), [XML] (<a href="http://uk.wikipedia.org/wiki/XML">http://uk.wikipedia.org/wiki/XML</a>), [HTML] (<a href="http://uk.wikipedia.org/wiki/HTML">http://uk.wikipedia.org/wiki/HTML</a>). Datawiz BI API v.1 uses JSON format for interaction between application and HTML for presentation of API  at the address: <a href="http://api.datawiz.io/api/">http://api.datawiz.io/api/</a>. </p>
+<p>Example of a server's response in JSON format to a client request <code>GET http://api.datawiz.io/api/.json</code>: </p>
 <pre><code>{
      &quot;v1&quot;: &quot;http://api.datawiz.io/api/v1/&quot;, 
      &quot;v2&quot;: &quot;not available yet&quot; 
 }
-</code></pre><p>The client can choose a data format. It can be done in several ways (presented in the descending order of their priority): </p>
+</code></pre><p>Client can choose a data format. It can be done in several ways (presented in the descending order of their priority): </p>
 <ol>
 <li>Data format can be stated as URL suffix:  <code>.json</code> (JSON) чи <code>.api</code> (HTML). See previous example. </li>
 <li>Data format can be stated as additional parameter <code>format</code>:<code>?Format=json</code> чи <code>?Format=api</code>. When suffix and parameter are stated at the same time, the suffix has a priority. Example: <code>http://api.datawiz.io/api/?Format=api</code>. </li>
 <li>3.	Data format can be stated in the HTTP heading <code>Content-Type</code> indicating <code>application/json</code> or <code>application/html</code>. This method of selecting format works only in case when all other ways of stating a format are absent.</li>
-<li>4.	If none of the presented methods in not used, <code>JSON</code> format is chosen by  default. </li>
+<li>4.	If none of the presented methods is used, <code>JSON</code> format is chosen by  default. </li>
 </ol>
 <h2 id="-rest-api-">REST API RESOURCES:</h2>
 <p>There are 2 types of REST API resources: </p>
@@ -80,11 +80,11 @@
 <p>Collections- are object lists. Collections are represented as JSON arrays and used to send requests to server or to receive from server several objects at one request. <em>Endpoint</em> of the collection is always a <em>recourse </em> name. </p>
 <p>Examples of &quot;collection &quot;type endpoints: </p>
 <ul>
-<li><code>/Products/</code> - to receive the first 10 elements form a Catalog or to send to the server a certain amount of items indicated by a client.</li>
-<li><code>/Receipts/</code> - to receive form the server the first 10 receipts or to send to the server a certain amount of receipts indicated by a client.</li>
+<li><code>/Products/</code> - to receive the first 10 elements from a Catalog or to send to the server a certain amount of items indicated by a client.</li>
+<li><code>/Receipts/</code> - to receive from the server the first 10 receipts or to send to the server a certain amount of receipts indicated by a client.</li>
 <li><code>/Receipts/1-1_20141120195527_297/cartitems/</code> - to receive a list (collection) of all purchases on the receipt with id=1-1_20141120195527_297</li>
 </ul>
-<h4 id="-">Control parameters of collections received from server</h4>
+<h4 id="-">Management parameters of collections received from server</h4>
 <p>Collections can contain from zero to several dozens or hundreds thousands of elements.  Receiving all these elements at once may overload a server, network and client's software, thus there is a need to limit the  information coming from server. </p>
 <p>It can be done with the help  &quot;<em>pagination</em>&quot;  of collection (<em>pagenating</em>). &quot;<em>Pagination </em>&quot; means dividing collections into pages and loading only one page per one request. </p>
 <p>To manage collection &quot;pagination&quot; additional URL parameters are used: </p>
@@ -106,15 +106,15 @@
 </tr>
 </tbody>
 </table>
-<h4 id="-">Structure of the collection</h4>
-<p>For easy management of the collection (including &quot;<em>pagination </em>&quot;management) each collection returns a client JSON-dictionary with 4 parameters: </p>
+<h4 id="-">Structure of a collection</h4>
+<p>For easy management of collection (including &quot;<em>pagination </em>&quot;management) each collection returns a client JSON-dictionary with 4 parameters: </p>
 <ul>
 <li><code>Count</code> - overall number of objects in the collection </li>
 <li><code>Next</code> - indicator (url) to the next &quot;page&quot;  of the collection  </li>
 <li><code>Previous</code> - - indicator (url) to the previous &quot;page&quot; of the collection</li>
 <li><code>Results</code> - array of all obects on the page. Number of the elements in the array is always smaller or equal to  <code>page_size</code>. </li>
 </ul>
-<p>Example of server response to a request:  &quot;to return a collection of 2 items from Catalog in json&quot;:format  </p>
+<p>Example of server's response to a request:  &quot;to return a collection of 2 items from Catalog in json&quot;:format  </p>
 <p><code>GET http://api.datawiz.io/api/v1/products/?Format=json&amp;page_size=2</code>: </p>
 <pre><code>{
      &quot;count&quot;: 24880, 
@@ -134,16 +134,16 @@
      ] 
 }
 </code></pre><h4 id="-">Management of collections sent to the server</h4>
-<p>The client manages object collections sent to the server. He can also choose a way of transferring data to the server - as singe objects or as a list. The following has to be emphasized: transferring single objects is a slow process and it is used when one or two objects have to be added of changed, while transferring a list significantly speeds up the process but makes management of separate objects more complicated. Moreover, the server has a limitation of transfered data size (approximately 200 Kb ~ 2000 objects), thus sometimes data has to be transfered to the server in segments.</p>
+<p>Object collections sent to server are managed by client. He can also choose a way of transferring data to the server - as singe objects or as a list. The following has to be emphasized: transferring single objects is a slow process and it is used when one or two objects have to be added of changed, while transferring a list significantly speeds up the process but makes management of separate objects more complicated. Moreover, the server has a limitation of transfered data size (approximately 200 Kb ~ 2000 objects), thus sometimes data has to be transfered to the server in segments.</p>
 <h3 id="-">Objects</h3>
-<p>Objects  - are data structures in the form of JSON dictionaries where key words (keys) are strings, and data - values of strings. Strings may indicate included structures (dictionaries and arrays), buinding a complex structure of the object. To receive information about the structure of the object, you can send an OPTIONS request to the server.. The <code>endpoint</code> of the object is a resource <em>identifier</em> </p>
+<p>Objects  - are data structures in the form of JSON dictionaries where key words (keys) are strings, and data - values of strings. Strings may indicate included structures (dictionaries and arrays), buinding a complex structure of the object. To receive information about the structure of the object, you can send an OPTIONS request to the server. The <code>endpoint</code> of the object is a resource <em>identifier</em> </p>
 <p>Examples of &quot;object &quot;type resources: </p>
 <ul>
 <li><code>/Products/*12345*</code> - - to interact with a particular element from the Catalog with id = 12345 </li>
 <li><code>/Receipts/*12345*</code> - to get access to the receipt with id=12345 </li>
 <li><code>/Receipts/*12345*/cartitems/*1*</code> - - to read the first line in the receipt with id = 12345 </li>
 </ul>
-<p>Example of server response to the request: &quot;to return an article from the Catalog with id=77087-24316 in json&quot;format: 
+<p>Example of server's response to the request: &quot;to return an article from the Catalog with id=77087-24316 in json&quot;format: 
 <code>GET http://api.datawiz.io/api/v1/products/77087-24316/.json</code>: </p>
 <pre><code>{
     &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/77087-24316/&quot;, 
@@ -154,7 +154,7 @@
     &quot;unit_id&quot;: &quot;3-1-0&quot;, 
     &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/3-1-0/&quot;
 }
-</code></pre><p>If to state GET instead of OPTIONS to the same request, we will receive a description of the request structure: </p>
+</code></pre><p>If to state GET instead of OPTIONS to the same request, you will receive a description of the request structure: </p>
 <p><code>OPTIONS http://api.datawiz.io/api/v1/products/77087-24316/.json</code></p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
@@ -218,7 +218,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
     }
 }
 </code></pre><p>Description of the structure, received at <code>OPTIONS</code> request,helps to understand what data can be taken from the server and what data has to be prepared for alteration at the server. For example, when analyzing parameters <code>required</code> and <code>read_only</code> it is clear, what strings can be modified and which of then it is necessary to fill. </p>
-<p>From presented above result of <code>OPTIONS</code> <code>command</code> we can see that in order to register a new item in Catalog you need to fill only 4 required strings:  <code>product_id</code>, <code>name</code>, <code>category_id</code> і <code>unit_id</code>. It is easy to guess, that category_id та unit_id strings are are identifiers from Catalog of &quot;Categories of items&quot; and &quot;Measurement units&quot;.</p>
+<p>From presented above result of <code>OPTIONS</code> <code>command</code> we can see that in order to register a new item in Catalog you need to fill only 4 required strings:  <code>product_id</code>, <code>name</code>, <code>category_id</code> і <code>unit_id</code>. It is easy to guess, that category_id and unit_id strings are identifiers from Catalog of &quot;Categories of items&quot; and &quot;Measurement units&quot;.</p>
 <h3 id="-url-">Resource identifiers (<code>url</code> strings)</h3>
 <p>Resource identifiers are used for reliable resource identification and their linkage. Object identifier is URL written in <code>url</code> string. Sometimes to load data from a linked object it is enough to read the <code>url</code> string and to use it in a GET request.  <code>url</code> strings are &quot;read only&quot; strings, thus is it not necessary to fill them when transferring objects to the server. </p>
 <h3 id="-sandbox-">Test platform</h3>
@@ -250,11 +250,11 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 string, where an identifier of a parent category is written . There is one primary element of the hierarchy, where
 <code>parent_id</code> is not defined (empty) and contains a user's name in &quot;Category name&quot; string (the first level of hierarchy);
 categories of the second level are top hierarchy  categories  of items.</li>
-<li>Measurement units  (<code>Units</code>) can be whole (can be counted) (<code>pieces</code>) and fractional (can be divided into parts) (<code>kilos</code>).
+<li>Measurement units  (<code>Units</code>) can be whole (can be counted) (<code>pieces</code>) and decimal (can be divided into parts) (<code>kilos</code>).
 Packages can also be measurement units (<code>box 12 pieces</code>)</li>
-<li>List of items  (<code>Products</code>) contains product names. Each item is related (1:1 relation ) to a measurement unit (<code>Product-&gt;Unit</code>)
+<li>List of items  (<code>Products</code>) contains product names. Each item is related (1:1 relation) to a measurement unit (<code>Product-&gt;Unit</code>)
 and to a category (<code>Product-&gt;Category</code>) (1:1 relation).In both cases, the relations have to be defined.</li>
-<li>Loyalty program  (<code>Loyalty</code>) - is data about the client - participant of an loyalty program (identification card, name, birthday...)</li>
+<li>Loyalty program  (<code>Loyalty</code>) - is data about the client - participant of a loyalty program (identification card, name, birthday...)</li>
 <li>List of cashiers  (<code>Cashiers</code>) - - is a global list (not related to one particular shop) of all cashiers (identifier, name)</li>
 <li>Receipts . (<code>Receipts</code>) -- list of receipts. The central element of the structure. Each receipt is identified by a total of strings: 
 &quot;receipt date&quot; (<code>date</code>)  + &quot;point-of-sale terminal&quot; (<code>terminal</code>) + &quot;receipt id&quot; (<code>check_id</code>) and has the following relations:</li>
