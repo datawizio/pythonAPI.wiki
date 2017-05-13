@@ -172,7 +172,7 @@ Example of a request to add one new object to the list of point-of-sale terminal
 
 Server's response:
 
-At a particular request processing the server returns  201 status code and a status of creation of the object.
+At a particular request processing, the server returns  201 status code and an object creation status.
 
 Example of a server's response:
 
@@ -190,7 +190,7 @@ Allow: GET, POST, HEAD, OPTIONS
 
 Conditions and constraints:
 
-* If an object with `terminal_id` already exists on the server, the request will replace the object on server without notification.
+* If an object with `terminal_id` already exists on the server, the request will replace the object on the server without notification.
 * One can not add to server an object if there is no shop with an indicated `shop_id`
 * The `name` string can not be empty.
 * The `name` string has to be unique within one shop.
@@ -225,7 +225,7 @@ Parameters:
 * `format=api` - to interact with a server in HTML format (test platform)
 
 Request data:
-The request contains a JSON object of _list_ type with one or more objects describing new terminal. Sending list type objects to server increases the speed of work.
+The request contains a JSON object of _list_ type with one or more objects describing new terminal. Sending list type objects to the server increases the speed of work.
 
 Example of a request to add three new objects to the list of point-of-sale terminals: 
 `POST http://api.datawiz.io/api/v1/terminals/.json`
@@ -251,7 +251,7 @@ Example of a request to add three new objects to the list of point-of-sale termi
 ```
 
 Server's response:
-At a particular request processing the server returns  201 status code and statistics of added/altered objects.
+At a particular request processing, the server returns  201 status code and statistics of added/altered objects.
 
 Example of a server's response:
 
@@ -291,7 +291,7 @@ Allow: GET, POST, HEAD, OPTIONS
 {}
 ]
 ```
-As you can see, the error occurred in the second object in `shop_id` string  Here there is also an error cause.
+As you can see, the error occurred in the second object in `shop_id` string. There is also an error reason indicated.
 
 #### 3.2.4. `OPTIONS /terminals/` - meta information about an object structure
 
@@ -427,8 +427,8 @@ Command type: `GET http://api.datawiz.io/api/v1/terminals/CAT11` - to get an obj
 
 Suffixes:
 
-* `.json` - to receive the answer from a server in JSON format
-* `.api` - to receive an answer from a server in HTML format (test platform)
+* `.json` - to receive a response from a server in JSON format
+* `.api` - to receive a response from a server in HTML format (test platform)
 
 Parameters:
 
@@ -496,11 +496,11 @@ Example of a request to change an object in the _list of point-of-sale terminals
      "shop_id": "1"
 }
 ```
-Here the strings `terminal_id` and `name` have to be changed.  It should be stated that when changing the value of a key string (`identifier`, in this case - `terminal_id`) the  string will change everywhere and all relations will be saved.
+Here the strings `terminal_id` and `name` have to be changed.  It should be stated that when changing the value of a key string (`identifier`, in this case - `terminal_id`) the string will change everywhere and all relations will be saved.
 
 Server's response:
 
-At a particular request processing the server returns  200 status code and a changed object with filled `url` string.
+At a particular request processing, the server returns  200 status code and a changed object with filled `url` string.
 
 Remark. If the `terminal_id` string was changed, the `url` string will change as well.
 Example of a server's response:
@@ -540,9 +540,9 @@ Allow: GET, POST, HEAD, OPTIONS
 ```
 #### 4.2.3. `PATCH /terminals/{id}/` - to change the value of particular strings of an object
 
- `PATCH` command is used to change particular strings of an object  PATCH is similar to PUT, but here you can state not only an entire object, but only strings that have to be changed.
+ `PATCH` command is used to change particular strings of an object  PATCH is similar to PUT, but here you can state not only an entire object, but the strings that have to be changed.
 
-Command type: `PATCH http://api.datawiz.io/api/v1/terminals/1-100/.json` - to remove particular strings of the object with `terminal_id=1-100` на інші
+Command type: `PATCH http://api.datawiz.io/api/v1/terminals/1-100/.json` - to remove particular strings of the object with `terminal_id=1-100` into another
 
 Suffixes:
 * `.json` - to interact with a server in JSON format
@@ -595,7 +595,6 @@ Constraints:
 Error report:
 In case of an error, server returns a response with a corresponding status and an error report next to the string, related to that error. If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors`.
 
-Remark. Each error report is a collection (array) of lowercase characters.
 
 Example of server's response with an error ( `name` string is empty):
 
