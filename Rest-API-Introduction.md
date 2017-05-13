@@ -80,7 +80,7 @@
 <p>Collections- are object lists. Collections are represented as JSON arrays and used to send requests to server or to receive from server several objects at one request. <em>Endpoint</em> of the collection is always a <em>recourse </em> name. </p>
 <p>Examples of &quot;collection &quot;type endpoints: </p>
 <ul>
-<li><code>/Products/</code> - to receive the first 10 elements form an item master data or to send to the server a certain amount of items indicated by a client.</li>
+<li><code>/Products/</code> - to receive the first 10 elements form a Catalog or to send to the server a certain amount of items indicated by a client.</li>
 <li><code>/Receipts/</code> - to receive form the server the first 10 receipts or to send to the server a certain amount of receipts indicated by a client.</li>
 <li><code>/Receipts/1-1_20141120195527_297/cartitems/</code> - to receive a list (collection) of all purchases on the receipt with id=1-1_20141120195527_297</li>
 </ul>
@@ -114,7 +114,7 @@
 <li><code>Previous</code> - - indicator (url) to the previous &quot;page&quot; of the collection</li>
 <li><code>Results</code> - array of all obects on the page. Number of the elements in the array is always smaller or equal to  <code>page_size</code>. </li>
 </ul>
-<p>Example of server response to a request:  &quot;to return a collection of 2 items form master data in json&quot;:format  </p>
+<p>Example of server response to a request:  &quot;to return a collection of 2 items from Catalog in json&quot;:format  </p>
 <p><code>GET http://api.datawiz.io/api/v1/products/?Format=json&amp;page_size=2</code>: </p>
 <pre><code>{
      &quot;count&quot;: 24880, 
@@ -124,12 +124,12 @@
          {
              &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/17786/&quot;, 
              &quot;product_id&quot;: &quot;17786&quot;, 
-             &quot;name&quot;: &quot;\&quot; La Festa \ &quot;Капучіно GV 12,5 * 10 * 8шт (нат/розч) (вершки&quot; 
+             &quot;name&quot;: &quot;\&quot; La Festa \ &quot;Cappuccino GV 12,5 * 10 * 8psc (natural/instant) (cream&quot; 
          } 
          {
              &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/17785/&quot;, 
              &quot;product_id&quot;: &quot;17785&quot;, 
-             &quot;name&quot;: &quot;\&quot; La Festa \ &quot;Капучіно GV 12,5х10х8шт (нат/розч) горіх&quot; 
+             &quot;name&quot;: &quot;\&quot; La Festa \ &quot;Cappuccino GV 12,5х10х8psc (natura/instant) nut&quot; 
          } 
      ] 
 }
@@ -139,11 +139,11 @@
 <p>Objects  - are data structures in the form of JSON dictionaries where key words (keys) are strings, and data - values of strings. Strings may indicate included structures (dictionaries and arrays), buinding a complex structure of the object. To receive information about the structure of the object, you can send an OPTIONS request to the server.. The <code>endpoint</code> of the object is a resource <em>identifier</em> </p>
 <p>Examples of &quot;object &quot;type resources: </p>
 <ul>
-<li><code>/Products/*12345*</code> - - to interact with a particular element form item master data with id = 12345 </li>
+<li><code>/Products/*12345*</code> - - to interact with a particular element from the Catalog with id = 12345 </li>
 <li><code>/Receipts/*12345*</code> - to get access to the receipt with id=12345 </li>
 <li><code>/Receipts/*12345*/cartitems/*1*</code> - - to read the first line in the receipt with id = 12345 </li>
 </ul>
-<p>Example of server response to the request: &quot;to return an article form items master data with id=77087-24316 в форматі json&quot;: 
+<p>Example of server response to the request: &quot;to return an article from the Catalog with id=77087-24316 in json&quot;format: 
 <code>GET http://api.datawiz.io/api/v1/products/77087-24316/.json</code>: </p>
 <pre><code>{
     &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/77087-24316/&quot;, 
@@ -162,7 +162,7 @@ Vary: Accept
 Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
     &quot;name&quot;: &quot;Product Instance&quot;, 
-    &quot;description&quot;: &quot;Об'єкт &#39;Товар&#39; призначений для зберігання інформації про товар&quot;, 
+    &quot;description&quot;: &quot;Object &#39;Products&#39; stores information about products&quot;, 
     &quot;renders&quot;: [
         &quot;application/json&quot;, 
         &quot;text/html&quot;
@@ -218,7 +218,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
     }
 }
 </code></pre><p>Description of the structure, received at <code>OPTIONS</code> request,helps to understand what data can be taken from the server and what data has to be prepared for alteration at the server. For example, when analyzing parameters <code>required</code> and <code>read_only</code> it is clear, what strings can be modified and which of then it is necessary to fill. </p>
-<p>From presented above result of <code>OPTIONS</code> <code>command</code> we can see that in order to register a new item in master data you need to fill only 4 required strings:  <code>product_id</code>, <code>name</code>, <code>category_id</code> і <code>unit_id</code>. It is easy to guess, that category_id та unit_id strings are are identifiers form master data of &quot;Categories of items&quot; and &quot;Measurement units&quot;.</p>
+<p>From presented above result of <code>OPTIONS</code> <code>command</code> we can see that in order to register a new item in Catalog you need to fill only 4 required strings:  <code>product_id</code>, <code>name</code>, <code>category_id</code> і <code>unit_id</code>. It is easy to guess, that category_id та unit_id strings are are identifiers from Catalog of &quot;Categories of items&quot; and &quot;Measurement units&quot;.</p>
 <h3 id="-url-">Resource identifiers (<code>url</code> strings)</h3>
 <p>Resource identifiers are used for reliable resource identification and their linkage. Object identifier is URL written in <code>url</code> string. Sometimes to load data from a linked object it is enough to read the <code>url</code> string and to use it in a GET request.  <code>url</code> strings are &quot;read only&quot; strings, thus is it not necessary to fill them when transferring objects to the server. </p>
 <h3 id="-sandbox-">Test platform</h3>
@@ -241,7 +241,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li><code>Cashiers</code> - list of cashiers</li>
 <li><code>Receipts</code>/<code>Cartitems</code> - receipts</li>
 </ol>
-<p>Resources 1 - 7 are items master data and they are necessary for receiving correct information about point 8 Receipts.</p>
+<p>Resources 1 - 7 are Catalogs and they are necessary for receiving correct information about point 8 Receipts.</p>
 <p>All resources are related to each other. Here is a short description of relations:</p>
 <ol>
 <li>A service user  (<code>Client</code>) may change several shops (<code>Client-&gt;Shops</code>). But not less that one. &quot;One to many&quot; relation</li>
