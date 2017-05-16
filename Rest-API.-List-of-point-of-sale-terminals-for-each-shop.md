@@ -526,7 +526,7 @@ Error report:
 In case of an error, server returns a response with a corresponding status and an error report next to the field, related to that error. If an error is not only about one field, but the whole object, the report will appear next to the key `non_field_errors`.
 
 Remark. 
-Example of server's response with an error ( `name` string is empty):
+Example of server's response with an error ( `name` field is empty):
 ```
 HTTP 400 BAD REQUEST 
 Content-Type: application/json 
