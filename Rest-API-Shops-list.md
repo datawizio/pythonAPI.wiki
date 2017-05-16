@@ -6,8 +6,8 @@ _List of shops_ - it is a list containing shop names of the client's network and
 <table>
 <thead>
 <tr>
-<th>String name</th>
-<th>String type</th>
+<th>Field name</th>
+<th>Field type</th>
 <th>Size</th>
 <th>Mandatory</th>	
 <th>Read only</th>	
@@ -89,20 +89,20 @@ Command type: `GET http://api.datawiz.io/api/v1/shops`
 
 Suffixes:
 
-* `.json` - to receive an answer from a server in JSON format
-* `.api` - to receive an answer from a server in HTML format (test platform)
+* `.json` - to receive a response from a server in JSON format
+* `.api` - to receive a response from a server in HTML format (test platform)
 
 Parameters:
 * `format = json | api` - similar to the stated above suffixes
 * `page_size = nn` - to establish a page size equal to `nn` objects
 * `page = n` - to load a page `n`
 * `search = text` - to show only the objects, which `names` contain "text"
-* `ordering = name | identifier` - to sort strings alphabetically (ascending)
-* `ordering = -name | -identifier` - to sort strings in the reverse order
+* `ordering = name | identifier` - to sort fields alphabetically (ascending)
+* `ordering = -name | -identifier` - to sort fields in the reverse order
 
 Server's response:
 
-The "collection" object consists of four strings (`count`, `next`, `previous`, `results`).
+The "collection" object consists of four fields (`count`, `next`, `previous`, `results`).
 Example of an empty collection returned to a request:
 
 `GET http://api.datawiz.io/api/v1/shops/.json/?search=unknown-string`
@@ -151,7 +151,7 @@ Allow: GET, HEAD, OPTIONS
 
 Error report:
 
-In case of an error, server returns a response with a corresponding status and an error report in `detail` key and/or in `string http.response.content`:
+In case of an error, server returns a response with a corresponding status and an error report in `detail` key and/or in `field http.response.content`:
 
 ```
 HTTP 404 NOT FOUND 
@@ -175,7 +175,7 @@ Parameters:
 * `format = json | api` - similar to the stated above suffixes
 
 Request data:
-A request contains a JSON-object of dictionary type describing a new shop. Important strings: `shop_id` and `name`. The sequence of strings is not important.
+A request contains a JSON-object of dictionary type describing a new shop. Important fields: `shop_id` and `name`. The sequence of fields is not important.
 
 Example of a request to add one new shop: `POST http://api.datawiz.io/api/v1/shops/.json`
 ```
@@ -204,15 +204,14 @@ Allow: GET, POST, HEAD, OPTIONS
 
 Conditions and constraints:
 * If an object with `shop_id` already exists on the server, the request will replace the object on the server without notification.
-* The `name` string can not be empty.
+* The `name` field can not be empty.
 
 Error report:
 
-In case of an error, the server returns a response with a corresponding status and an error report next to the string, related to that error.  If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors`.
+In case of an error, the server returns a response with a corresponding status and an error report next to the field, related to that error.  If an error is not only about one field, but the whole object, the report will appear next to the key `non_field_errors`.
 
-Remark. Each error report is a _collection (array)_ of lowercase characters.
 
-Example of server's response with an error (`name` string is empty):
+Example of server's response with an error (`name` field is empty):
 ```
 HTTP 400 BAD REQUEST 
 Content-Type: application/json 
@@ -250,14 +249,14 @@ Allow: GET, HEAD, OPTIONS
 ```
 ## 2. Resource `/shops/{id}` is a particular object form the List of Shops with an identifier `{id}`
 
-Using `/shops/{id}` resource, one can download a `Shop` object from the _List of Shops_ on a server. To chose a particular object, one should change an  `{id}` in the resource URL into an identifier of the existing object from `shop_id` string. The list of available objects and their identifiers can be received using  `GET /shops/` command (for more details see chapter 1). Resource `/shops/` (_list of shops, collection, read only_)")
+Using `/shops/{id}` resource, one can download a `Shop` object from the _List of Shops_ on a server. To chose a particular object, one should change an `{id}` in the resource URL into an identifier of the existing object from `shop_id` field. The list of available objects and their identifiers can be received using  `GET /shops/` command (for more details see chapter 1). Resource `/shops/` (_list of shops, collection, read only_)")
 
 ### 2.1. Shop object structure
 <table>
 <thead>
 <tr>
-<th>String name</th>
-<th>String type</th>
+<th>Field name</th>
+<th>Field type</th>
 <th>Size</th>
 <th>Mandatory</th>
 <th>Read only</th>	
@@ -362,7 +361,7 @@ Allow: GET, HEAD, OPTIONS
 ```
 
 Error report:
-In case of an error, server returns a response with a corresponding status and an error report in `detail` key and/or in string `http.response.content`:
+In case of an error, server returns a response with a corresponding status and an error report in `detail` key and/or in `http.response.content` field:
 ```
 HTTP 404 NOT FOUND 
 Content-Type: application/json 
