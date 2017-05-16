@@ -65,8 +65,8 @@
 }
 </code></pre><p>Client can choose a data format. It can be done in several ways (presented in the descending order of their priority): </p>
 <ol>
-<li>Data format can be stated as URL suffix:  <code>.json</code> (JSON) чи <code>.api</code> (HTML). See previous example. </li>
-<li>Data format can be stated as additional parameter <code>format</code>:<code>?Format=json</code> чи <code>?Format=api</code>. When suffix and parameter are stated at the same time, the suffix has a priority. Example: <code>http://api.datawiz.io/api/?Format=api</code>. </li>
+<li>Data format can be stated as URL suffix:  <code>.json</code> (JSON) or <code>.api</code> (HTML). See previous example. </li>
+<li>Data format can be stated as additional parameter <code>format</code>:<code>?Format=json</code> or <code>?Format=api</code>. When suffix and parameter are stated at the same time, the suffix has a priority. Example: <code>http://api.datawiz.io/api/?Format=api</code>. </li>
 <li>3.	Data format can be stated in the HTTP heading <code>Content-Type</code> indicating <code>application/json</code> or <code>application/html</code>. This method of selecting format works only in case when all other ways of stating a format are absent.</li>
 <li>4.	If none of the presented methods is used, <code>JSON</code> format is chosen by  default. </li>
 </ol>
@@ -136,7 +136,7 @@
 </code></pre><h4 id="-">Management of collections sent to the server</h4>
 <p>Object collections sent to server are managed by client. He can also choose a way of transferring data to the server - as singe objects or as a list. The following has to be emphasized: transferring single objects is a slow process and it is used when one or two objects have to be added of changed, while transferring a list significantly speeds up the process but makes management of separate objects more complicated. Moreover, the server has a limitation of transfered data size (approximately 200 Kb ~ 2000 objects), thus sometimes data has to be transfered to the server in segments.</p>
 <h3 id="-">Objects</h3>
-<p>Objects  - are data structures in the form of JSON dictionaries where key words (keys) are strings, and data - values of strings. Strings may indicate included structures (dictionaries and arrays), buinding a complex structure of the object. To receive information about the structure of the object, you can send an OPTIONS request to the server. The <code>endpoint</code> of the object is a resource <em>identifier</em> </p>
+<p>Objects  - are data structures in the form of JSON dictionaries where key words (keys) are fields, and data - values of fields. Fields may indicate included structures (dictionaries and arrays), buinding a complex structure of the object. To receive information about the structure of the object, you can send an OPTIONS request to the server. The <code>endpoint</code> of the object is a resource <em>identifier</em> </p>
 <p>Examples of &quot;object &quot;type resources: </p>
 <ul>
 <li><code>/Products/*12345*</code> - - to interact with a particular element from the Catalog with id = 12345 </li>
@@ -148,7 +148,7 @@
 <pre><code>{
     &quot;url&quot;: &quot;http://api.datawiz.io/api/v1/products/77087-24316/&quot;, 
     &quot;product_id&quot;: &quot;77087-24316&quot;, 
-    &quot;name&quot;: &quot;. баликова н/к 1с. (ш/о/б) вак . (кг)&quot;, 
+    &quot;name&quot;: &quot;. 	smoked sausage. (kg)&quot;, 
     &quot;category_id&quot;: &quot;79&quot;, 
     &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/79/&quot;, 
     &quot;unit_id&quot;: &quot;3-1-0&quot;, 
@@ -217,10 +217,10 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
         }
     }
 }
-</code></pre><p>Description of the structure, received at <code>OPTIONS</code> request,helps to understand what data can be taken from the server and what data has to be prepared for alteration at the server. For example, when analyzing parameters <code>required</code> and <code>read_only</code> it is clear, what strings can be modified and which of then it is necessary to fill. </p>
-<p>From presented above result of <code>OPTIONS</code> <code>command</code> we can see that in order to register a new item in Catalog you need to fill only 4 required strings:  <code>product_id</code>, <code>name</code>, <code>category_id</code> і <code>unit_id</code>. It is easy to guess, that category_id and unit_id strings are identifiers from Catalog of &quot;Categories of items&quot; and &quot;Measurement units&quot;.</p>
+</code></pre><p>Description of the structure, received at <code>OPTIONS</code> request,helps to understand what data can be taken from the server and what data has to be prepared for alteration at the server. For example, when analyzing parameters <code>required</code> and <code>read_only</code> it is clear, what fields can be modified and which of then it is necessary to fill. </p>
+<p>From presented above result of <code>OPTIONS</code> <code>command</code> we can see that in order to register a new item in Catalog you need to fill only 4 required fields:  <code>product_id</code>, <code>name</code>, <code>category_id</code> and <code>unit_id</code>. It is easy to guess, that category_id and unit_id fields are identifiers from Catalog of &quot;Categories of items&quot; and &quot;Measurement units&quot;.</p>
 <h3 id="-url-">Resource identifiers (<code>url</code> strings)</h3>
-<p>Resource identifiers are used for reliable resource identification and their linkage. Object identifier is URL written in <code>url</code> string. Sometimes to load data from a linked object it is enough to read the <code>url</code> string and to use it in a GET request.  <code>url</code> strings are &quot;read only&quot; strings, thus is it not necessary to fill them when transferring objects to the server. </p>
+<p>Resource identifiers are used for reliable resource identification and their linkage. Object identifier is URL written in <code>url</code> string. Sometimes to load data from a related object it is enough to read the <code>url</code> string and to use it in a GET request.  <code>url</code> strings are &quot;read only&quot; strings, thus is it not necessary to fill them when transferring objects to the server. </p>
 <h3 id="-sandbox-">Test platform</h3>
 <p>To get a better insight into REST API structure and commands it provides, you can use our <em>test platform</em> at <a href="http://api.datawiz.io/api/">http://api.datawiz.io/api/</a>. To receive an access just  use the same client name and password  you use for login into the resource web-interface  <a href="http://api.datawiz.io">http://api.datawiz.io</a></p>
 <h3 id="-">Access authentication</h3>
