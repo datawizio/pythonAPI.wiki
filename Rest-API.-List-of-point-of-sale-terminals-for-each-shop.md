@@ -6,8 +6,8 @@ _List of point-of-sale terminals_ - is a list of cash registers of each shop of 
 <table>
 <thead>
 <tr>
-<th>String name</th>
-<th>String type</th>
+<th>Field name</th>
+<th>Field type</th>
 <th style="text-align:center">Size</th>
 <th style="text-align:center">Mandatory</th>
 <th>Read only</th>
@@ -70,8 +70,8 @@ The following commands are used with the `/terminals/` resource:
 Command type: `GET http://api.datawiz.io/api/v1/terminals/`
 
 Suffixes:
-* `.json` - to receive the answer from a server in JSON format
-* `.api` - to receive an answer from a server in HTML format (test platform)
+* `.json` - to receive a response from a server in JSON format
+* `.api` - to receive a response from a server in HTML format (test platform)
 
 Parameters:
 * `format = json | api` - similar to the stated above suffixes
@@ -79,13 +79,13 @@ Parameters:
 * `page={n}` - to load a page  `{n}`
 * `shop_id={n}` - to show the terminals in the shop with `id={n}`
 * `search = {substring}` - to show only the objects, which `name` contains "_{substring}_"
-* `ordering=name|identifier` - to sort strings alphabetically (ascending)
-* `ordering = -name | -identifier` - to sort strings in the reverse order
+* `ordering=name|identifier` - to sort fields alphabetically (ascending)
+* `ordering = -name | -identifier` - to sort fields in the reverse order
 
-Remark: `identifier` - to sort according to he string  `terminal_id`
+Remark: `identifier` - to sort according to the field`terminal_id`
 
 Server's response:
-The "collection" object consists of four strings (`count`, `next`, `previous`, `results`).
+The "collection" object consists of four fields (`count`, `next`, `previous`, `results`).
 
 An example of an empty collection returned to a request:
 
@@ -157,7 +157,7 @@ Parameters:
 * `format=api` - to interact with a server in HTML format (test platform)
 
 Request data:
-A request contains a JSON-object of dictionary type describing a new item. All three strings are important: `terminal_id`, `shop_id` and `name`. The sequence of strings is not important.
+A request contains a JSON-object of dictionary type describing a new item. All three fields are important: `terminal_id`, `shop_id` and `name`. The sequence of fields is not important.
 
 Example of a request to add one new object to the list of point-of-sale terminals: 
 `POST http://api.datawiz.io/api/v1/terminals/.json`
@@ -192,14 +192,14 @@ Conditions and constraints:
 
 * If an object with `terminal_id` already exists on the server, the request will replace the object on the server without notification.
 * One can not add to server an object if there is no shop with an indicated `shop_id`
-* The `name` string can not be empty.
-* The `name` string has to be unique within one shop.
+* The `name` field can not be empty.
+* The `name` field has to be unique within one shop.
 
 Error report:
-In case of an error, server returns a response with a corresponding status and an error report next to the string, related to that error. If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors.`
+In case of an error, server returns a response with a corresponding status and an error report next to the field, related to that error. If an error is not only about one field, but the whole object, the report will appear next to the key `non_field_errors.`
 
 Remark:
-Example of server's response with an error ( `name` string is empty):
+Example of server's response with an error ( `name` field is empty):
 
 ```
 HTTP 400 BAD REQUEST 
@@ -269,12 +269,12 @@ Allow: GET, POST, HEAD, OPTIONS
 Conditions and constraints:
 * If an object with `terminal_id` already exists on the server, the request will replace the object on server without notification.
 * One can not add to server an object if there is no shop with an indicated `shop_id`
-* The `name` string can not be empty.
-* The `name` string has to be unique within one shop.
-In case of an error, server returns a response with a corresponding status and an error report in the object next to the string, related to that error. If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors`.
+* The `name` field can not be empty.
+* The `name` field has to be unique within one shop.
+In case of an error, server returns a response with a corresponding status and an error report in the object next to the field, related to that error. If an error is not only about one field, but the whole object, the report will appear next to the key `non_field_errors`.
 
 Remark. 
-Example of server's response with an error ( `shop_id` string of the second object has a mistake):
+Example of server's response with an error ( `shop_id` field of the second object has a mistake):
 
 ```
 HTTP 400 BAD REQUEST
@@ -291,7 +291,7 @@ Allow: GET, POST, HEAD, OPTIONS
 {}
 ]
 ```
-As you can see, the error occurred in the second object in `shop_id` string. There is also an error reason indicated.
+As you can see, the error occurred in the second object in `shop_id` field. There is also an error reason indicated.
 
 #### 3.2.4. `OPTIONS /terminals/` - meta information about an object structure
 
@@ -351,15 +351,15 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 ```
 ## 4. Resource `terminals/{id}` - particular object from the _List of point-of-sale terminals_
-With the help of  `/terminals/{id}` resource you can get from server, fully or partially modify, or delete a particular object from the List of point-of-sale terminals. To chose a particular object, one should change an  `{id}` in the resource URL into an identifier of existing object form terminal_id  string. The _list of available objects and their identifiers can be received using_  GET `/terminals/` command (for more details see chapter 3).  _Resource `/terminals/` (List of point-of-sale terminals for each shop, Collection)_
+With the help of  `/terminals/{id}` resource you can get from server, fully or partially modify, or delete a particular object from the List of point-of-sale terminals. To chose a particular object, one should change an  `{id}` in the resource URL into an identifier of existing object form terminal_id  field. The _list of available objects and their identifiers can be received using_  GET `/terminals/` command (for more details see chapter 3).  _Resource `/terminals/` (List of point-of-sale terminals for each shop, Collection)_
 
 ### 4.1. Object structure:
 
 <table>
 <thead>
 <tr>
-<th>String name</th>
-<th>String type</th>
+<th>Field name</th>
+<th>Field type</th>
 <th style="text-align:center">Size</th>
 <th style="text-align:center">Mandatory</th>
 <th>Read only</th>
@@ -416,7 +416,7 @@ The following commands are used with the `/terminals/{id}` resource:
 
 * `GET` - to get an object with `terminal_id={id}`
 * `PUT` - to replace an object on server with a new object
-* `PATCH` - to change the value of particular strings of an object
+* `PATCH` - to change the value of particular field of an object
 * `DELETE` - to delete from the List of point-of-sale terminals an object with `terminal_id={id}`
 * `OPTIONS` - meta information about an object structure
 * `HEAD` - similar to `GET`, but you receive only a heading of an answer
@@ -483,7 +483,7 @@ Parameters:
 
 Request data:
 A request contains JSON object with a new object value
-All three strings are important: `terminal_id`, `shop_id` and `name`.
+All three fields are important: `terminal_id`, `shop_id` and `name`.
 
 Example of a request to change an object in the _list of point-of-sale terminals_:
 
@@ -496,13 +496,13 @@ Example of a request to change an object in the _list of point-of-sale terminals
      "shop_id": "1"
 }
 ```
-Here the strings `terminal_id` and `name` have to be changed.  It should be stated that when changing the value of a key string (`identifier`, in this case - `terminal_id`) the string will change everywhere and all relations will be saved.
+Here the fields `terminal_id` and `name` have to be changed.  It should be stated that when changing the value of a key field(`identifier`, in this case - `terminal_id`) the field will change everywhere and all relations will be saved.
 
 Server's response:
 
-At a particular request processing, the server returns  200 status code and a changed object with filled `url` string.
+At a particular request processing, the server returns  200 status code and a changed object with filled `url` field.
 
-Remark. If the `terminal_id` string was changed, the `url` string will change as well.
+Remark. If the `terminal_id` field was changed, the `url` field will change as well.
 Example of a server's response:
 ```
 HTTP 200 OK 
@@ -519,11 +519,11 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 ```
 Constraints:
 * During a remove you can not state another `terminal_id` if there already exists an object with the same `terminal_id`.
-* `shop_id` string has to contain a definite value form the List of shops (see p.1)
-* The `name` string can not be empty.
-* The name string has to be unique within one shop.
+* `shop_id` field has to contain a definite value form the List of shops (see p.1)
+* The `name` field can not be empty.
+* The `name` field has to be unique within one shop.
 Error report:
-In case of an error, server returns a response with a corresponding status and an error report next to the string, related to that error. If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors`.
+In case of an error, server returns a response with a corresponding status and an error report next to the field, related to that error. If an error is not only about one field, but the whole object, the report will appear next to the key `non_field_errors`.
 
 Remark. 
 Example of server's response with an error ( `name` string is empty):
@@ -538,11 +538,11 @@ Allow: GET, POST, HEAD, OPTIONS
      ] 
 }
 ```
-#### 4.2.3. `PATCH /terminals/{id}/` - to change the value of particular strings of an object
+#### 4.2.3. `PATCH /terminals/{id}/` - to change the value of particular fields of an object
 
- `PATCH` command is used to change particular strings of an object  PATCH is similar to PUT, but here you can state not only an entire object, but the strings that have to be changed.
+ `PATCH` command is used to change particular fields of an object.  PATCH is similar to PUT, but here you can state not only an entire object, but the fields that have to be changed.
 
-Command type: `PATCH http://api.datawiz.io/api/v1/terminals/1-100/.json` - to remove particular strings of the object with `terminal_id=1-100` into another
+Command type: `PATCH http://api.datawiz.io/api/v1/terminals/1-100/.json` - to remove particular fields of the object with `terminal_id=1-100` into another
 
 Suffixes:
 * `.json` - to interact with a server in JSON format
@@ -553,11 +553,11 @@ Parameters:
 * `format=api` - to interact with a server in HTML format (test platform)
 
 Request data:
-Request contains JSON object with new value of particular string of an object
+Request contains JSON object with new value of particular field of an object
 
-All three strings are important: `terminal_id`, `shop_id` and `name`.
+All three fields are important: `terminal_id`, `shop_id` and `name`.
 
-Example of a request to change the value of `name` string for an object with `terminal_id=1-100` in the _List of point-of-sale terminals_:
+Example of a request to change the value of `name` field for an object with `terminal_id=1-100` in the _List of point-of-sale terminals_:
 
 `PATCH http://api.datawiz.io/api/v1/terminals/1-100/.json`
 
@@ -567,9 +567,9 @@ Example of a request to change the value of `name` string for an object with `te
 }
 ```
 Server's response:
-At a particular request processing the server returns  200 status code and a changed object with filled `url` string.
+At a particular request processing the server returns  200 status code and a changed object with filled `url` field.
 
-Remark! If the `terminal_id` string was changed, the `url` string will change as well.
+Remark! If the `terminal_id` field was changed, the `url` field will change as well.
 
 Example of a server's response:
 
@@ -588,15 +588,15 @@ Allow: GET, POST, HEAD, OPTIONS
 ```
 Constraints:
 * During a remove you can not state another terminal_id if there already exists an object with the same `terminal_id`.
-* `shop_id` string has to contain a definite value form the List of shops (see p.1)
-* The `name` string can not be empty.
-* The name string has to be unique within one shop.
+* `shop_id` field has to contain a definite value form the List of shops (see p.1)
+* The `name` field can not be empty.
+* The name field has to be unique within one shop.
 
 Error report:
-In case of an error, server returns a response with a corresponding status and an error report next to the string, related to that error. If an error is not only about one string, but the whole object, the report will appear next to the key `non_field_errors`.
+In case of an error, server returns a response with a corresponding status and an error report next to the field, related to that error. If an error is not only about one field, but the whole object, the report will appear next to the key `non_field_errors`.
 
 
-Example of server's response with an error ( `name` string is empty):
+Example of server's response with an error ( `name` field is empty):
 
 ```
 HTTP 400 BAD REQUEST 
@@ -626,7 +626,7 @@ Parameters:
 Request data:
 The request doesn't have to contain anything.
 Server's response:
-At a particular request processing the server returns  204 NO CONTENT.
+At a particular request processing, the server returns  204 NO CONTENT.
 Example of a server's response:
 ```
 HTTP 204 NO CONTENT 
