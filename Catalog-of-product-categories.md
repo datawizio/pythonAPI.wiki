@@ -1,4 +1,4 @@
-<h2 id="5-categories-">5. Resourse <code>/categories/</code> (Catalog of product categories, Collection)</h2>
+<h2 id="5-categories-">5. Resource <code>/categories/</code> (Catalog of product categories, Collection)</h2>
 <p><em>Catalog of product categories</em> - is a hierarchic  (tree) list of product categories. With the help of  /categories/ resource one can get access to the list of product categories and can add new categories or delete not needed ones from the catalog. </p>
 <h3 id="5-1-">5.1. Object structure:</h3>
 <table>
