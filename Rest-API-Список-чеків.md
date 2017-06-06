@@ -112,6 +112,14 @@
 <td>ні</td>
 <td>масив об'єктів типу <em>список позицій</em> (<code>cartitems</code>)</td>
 </tr>
+<tr>
+<td align="left"><code>marker</code></td>
+<td align="left">список</td>
+<td></td>
+<td>ні</td>
+<td>ні</td>
+<td>список міток чека</td>
+</tr>
 </tbody>
 </table>
 <h4 id="1512-cartitems">15.1.2. Структура об'єкта <em>ПОЗИЦІЯ В ЧЕКУ</em> (<code>CARTITEMS</code>):</h4>
@@ -245,7 +253,8 @@ Allow: GET, POST, HEAD, OPTIONS
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "url": "http://api.datawiz.io/api/v1/receipts/1810894/", 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "date": "2013-04-04T00: 00: 00", 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "order_id": "5281KASSA3", 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "order_id": "5281KASSA3",
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "markers": [], 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "cartitems": [
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "url": "http://api.datawiz.io/api/v1/receipts/1810894/cartitems/9873504/", 
@@ -269,6 +278,7 @@ Allow: GET, POST, HEAD, OPTIONS
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "url": "http://api.datawiz.io/api/v1/receipts/1810895/", 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "date": "2013-04-04T00: 00: 00", 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "order_id": "5282KASSA3", 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "markers": ["оптовий"],
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "cartitems": [
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "url": "http://api.datawiz.io/api/v1/receipts/1810895/cartitems/9445051/", 
@@ -327,7 +337,9 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 </ul>
 <h5 id="_6">Дані запиту:</h5>
 <p>В запиті передається JSON-об'єкт, який описує чек. Важливі два поля: <code>date</code> i <code>order_id</code>. Поле <code>cartitems</code>, надає масив позицій не обов'язковий до заповнення (порожній чек). </p>
-<p>Одночасно, в чеку можуть бути присутніми одна чи більше позицій (<code>cartitems</code>), в цьому випадку в кожній позиції повинні бути заповнені обов'язкові поля: ідентифікатор товару (<code>product_id</code>) з <em>Довідника по товарах</em> (див.ресурс /products /), кількість (<code>qty</code>) та загальна вартість позиції (<code>total_price</code>). Поле "Ціна товару" - опційна та вираховується як <code>total_price</code>/<code>qty</code>. </p>
+<p>Одночасно, в чеку можуть бути присутніми одна чи більше позицій (<code>cartitems</code>), в цьому випадку в кожній позиції повинні бути заповнені обов'язкові поля: ідентифікатор товару (<code>product_id</code>) з <em>Довідника по товарах</em> (див.ресурс /products /), кількість (<code>qty</code>) та загальна вартість позиції (<code>total_price</code>). Поле "Ціна товару" - опційна та вираховується як <code>total_price</code>/<code>qty</code>. 
+Також, при неохідності, в чек можна додати одну або кілька міток (поле <code>marker</code>), які будуть використовуватися при аналітиці. Мітки створюються за допомогою ресурсу <a href="https://github.com/datawizio/pythonAPI/wiki/REST-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BC%D1%96%D1%82%D0%BE%D0%BA-%D1%87%D0%B5%D0%BA%D0%B0--receipt-markers-">Мітки чека</a>
+</p>
 <p>Приклад коректних запитів на додавання нового чека: 
 <code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - порожній чек (поле <code>cartitems</code> відсутнє) </p>
 <pre><code>{
@@ -339,15 +351,17 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <p><code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - порожній чек (поле <code>cartitems</code> присутній - порожній масив) </p>
 <pre><code>{
 &nbsp;&nbsp;&nbsp;&nbsp; "date": "2014-06-06T00:00:00", 
-&nbsp;&nbsp;&nbsp;&nbsp; "order_id": "1000", 
+&nbsp;&nbsp;&nbsp;&nbsp; "order_id": "1000",
+&nbsp;&nbsp;&nbsp;&nbsp; "marker": [], 
 &nbsp;&nbsp;&nbsp;&nbsp; "cartitems": [] 
 } 
 </code></pre>
 
-<p><code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - чек з двома позиціями </p>
+<p><code>POST http://api.datawiz.io/api/v1/receipts/.json</code> - чек з двома позиціями, помічений як оптовий </p>
 <pre><code>{
 &nbsp;&nbsp;&nbsp;&nbsp; "date": "2014-04-04T12:30:45", 
 &nbsp;&nbsp;&nbsp;&nbsp; "order_id": "KASSA3-2222", 
+&nbsp;&nbsp;&nbsp;&nbsp; "marker": ["bulk_marker_id"],
 &nbsp;&nbsp;&nbsp;&nbsp; "cartitems": [
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "product_id": "6316", 
@@ -472,7 +486,8 @@ Allow: GET, POST, HEAD, OPTIONS
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "required": true, 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "read_only": false, 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "max_length": 200 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; } 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; }
+ 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "cartitems": {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "url": {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "type": "field", 
@@ -622,6 +637,14 @@ Allow: GET, POST, HEAD, OPTIONS
 <td>url ідентифікатора касира</td>
 </tr>
 <tr>
+<td align="left"><code>marker</code></td>
+<td align="left">список</td>
+<td></td>
+<td>ні</td>
+<td>ні</td>
+<td>список міток чека</td>
+</tr>
+<tr>
 <td align="left"><code>cartitems</code></td>
 <td align="left">список</td>
 <td></td>
@@ -742,6 +765,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 &nbsp;&nbsp;&nbsp;&nbsp; "url": "http://api.datawiz.io/api/v1/receipts/1810900/", 
 &nbsp;&nbsp;&nbsp;&nbsp; "date": "2013-04-04T00: 00: 00", 
 &nbsp;&nbsp;&nbsp;&nbsp; "order_id": "5287KASSA3", 
+&nbsp;&nbsp;&nbsp;&nbsp; "markers": [],
 &nbsp;&nbsp;&nbsp;&nbsp; "cartitems": [
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "url": "http://api.datawiz.io/api/v1/receipts/1810900/cartitems/10209184/", 
@@ -836,7 +860,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 {
 &nbsp;&nbsp;&nbsp;&nbsp; "url": "http://api.datawiz.io/api/v1/receipts/1810900/", 
 &nbsp;&nbsp;&nbsp;&nbsp; "date": "2013-04-04T12: 30: 00", 
-&nbsp;&nbsp;&nbsp;&nbsp; "order_id": "KASSA3-12345", 
+&nbsp;&nbsp;&nbsp;&nbsp; "order_id": "KASSA3-12345",
+&nbsp;&nbsp;&nbsp;&nbsp; "markers": [],
 &nbsp;&nbsp;&nbsp;&nbsp; "cartitems": [
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "url": "http://api.datawiz.io/api/v1/receipts/1810900/cartitems/10209184/", 
@@ -1075,6 +1100,6 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; } 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; } 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; } 
-&nbsp;&nbsp;&nbsp;&nbsp; } 
+&nbsp;&nbsp;&nbsp;&nbsp; }
 } 
 </code></pre>
