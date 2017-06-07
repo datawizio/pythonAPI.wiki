@@ -33,7 +33,7 @@
 <td><code>name</code></td>
 <td>рядок</td>
 <td style="text-align:center">100</td>
-<td style="text-align:center">да</td>
+<td style="text-align:center">так</td>
 <td>ні</td>
 <td style="text-align:left">ПІП касира</td>
 </tr>
