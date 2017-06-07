@@ -16,10 +16,10 @@
 [Catalog of measurement units](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Catalog-of-measurement-units) <br/>
 Це список одиниць виміру товарів, з допомогою якого можна отримати доступ до списку одиниць виміру товарів, а також додавати в довідник нові од.виміру.
 
-[Довідник по товарах]() <br/>
+[Catalog of products](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Catalog-of-products) <br/>
 Це список назв товарів та їх ідентифікаторів. Дозволяє отримати доступ до списку товарів, а також додавати в довідник нові товари.
 
-[Список клієнтів, які беруть участь у програмі лояльності]() <br/>
+[List of clients taking part in loyalty program](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-clients-taking-part-in-loyalty-program) <br/>
 Це список покупців, які зареєструвались в програмі лояльності мережі магазинів. Дає можливість отримати доступ до списку клієнтів, які беруть участь у програмі лояльності, а також додавати в довідник нових учасників програми.
 
 [Catalog of cashiers](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Catalog-of-cashiers) <br/>
