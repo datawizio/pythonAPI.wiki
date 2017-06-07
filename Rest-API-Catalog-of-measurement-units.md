@@ -29,7 +29,7 @@ _Catalog of measurement units_ - is a list of measurement units of products (pie
 <td style="text-align:center">50</td>
 <td style="text-align:center">yes</td>
 <td>no</td>
-<td style="text-align:left">has to be unique and correspond to an `id` of the measurement units from a client's accounting application</td>
+<td style="text-align:left">has to be unique and correspond to an <code>id</code> of the measurement units from a client's accounting application</td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -362,7 +362,7 @@ With the help of  `/units/{id}` resource you can get from server, fully or parti
 <td style="text-align:center">50</td>
 <td style="text-align:center">yes</td>
 <td>no</td>
-<td style="text-align:left">has to be unique and correspond to an `id` of the measurement units from a client's accounting application</td>
+<td style="text-align:left">has to be unique and correspond to an <code>id</code> of the measurement units from a client's accounting application</td>
 </tr>
 <tr>
 <td><code>name</code></td>
