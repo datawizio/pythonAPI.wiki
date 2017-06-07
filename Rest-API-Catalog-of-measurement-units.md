@@ -44,7 +44,7 @@ _Catalog of measurement units_ - is a list of measurement units of products (pie
 	
 ### 7.2. Available commands
 
-The following commands are used with the `/units/` resource:`
+The following commands are used with the `/units/` resource:
 * `GET` - to receive one page on a collection
 * `POST` - to add a measurement unit or a list of measurement units to the _Catalog of measurement units_
 * `OPTIONS` - meta information about an object structure
@@ -55,13 +55,14 @@ Command type: `GET http://api.datawiz.io/api/v1/units/`
 Suffixes:
 
 * `.json` - to receive a response from a server in JSON format
-* ¬`.api` - to receive a response from a server in HTML format (test platform)
+* `.api` - to receive a response from a server in HTML format (test platform)
+
 Parameters:
 
 * `format = json | api` - similar to the stated above suffixes
 * `page_size = {nn} - to establish a page size equal to `{nn}` objects
 * `page = {n}` - to load a page `{n}`
-* `search = {substring}` - to show only the objects, which names contain _"{substring}"_
+* `search = {substring}` - to show only the objects, which `name` contain _"{substring}"_
 * `ordering=name|identifier` - to sort fields alphabetically (ascending)
 * `ordering = -name | -identifier` - to sort fields in the reverse order
 _Remark_: `identifier` - to sort according to the field  `units_id`
