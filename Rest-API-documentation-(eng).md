@@ -13,7 +13,7 @@
 [Catalog of product categories](https://github.com/datawizio/pythonAPI/wiki/Catalog-of-product-categories) <br/>
 Це ієрархічний список категорій товарів, який дозволяє отримати доступ до списку категорій товарів, а також додавати чи видаляти категорії із довідника.
 
-[Довідник одиниць виміру товарів]() <br/>
+[Catalog of measurement units](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Catalog-of-measurement-units) <br/>
 Це список одиниць виміру товарів, з допомогою якого можна отримати доступ до списку одиниць виміру товарів, а також додавати в довідник нові од.виміру.
 
 [Довідник по товарах]() <br/>
