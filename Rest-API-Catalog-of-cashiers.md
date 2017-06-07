@@ -45,11 +45,12 @@ The following commands are used with the `/cashiers/` resource:
 * `GET` - to receive one page on a collection
 * `POST` - to add a measurement unit or a list of measurement units to the _Catalog of Cashiers_
 * `OPTIONS` - meta information about an object structure
-* `HEAD` - similar to GET, but you receive only a heading of a response
+* `HEAD` - similar to `GET`, but you receive only a heading of a response
 ### 13.2.1. `GET /cashiers/` - to receive one page of a collection.
 Command type: `GET http://api.datawiz.io/api/v1/cashiers/`
 
 Suffixes:
+
 * `.json` - to receive  a response from a server in JSON format
 * `.api` - to receive a response from a server in HTML format (test platform)
 
@@ -123,18 +124,21 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 ```
 
 ### 13.2.2. `POST /cashiers/` - to add one object to the _Catalog of cashiers_
+
 Command type: `POST http://api.datawiz.io/api/v1/cashiers/?format=json`
 
 Suffixes:
-•	* `.json` - to interact with a server in JSON format
-•	* `.api` - to interact with a server in HTML format (test platform)
+* `.json` - to interact with a server in JSON format
+* `.api` - to interact with a server in HTML format (test platform)
 
 Parameters:
-•	* `format=json` - to interact with a server in JSON format
-•	* `format=api` - to interact with a server in HTML format (test platform)
+* `format=json` - to interact with a server in JSON format
+* `format=api` - to interact with a server in HTML format (test platform)
 
 Request data:
+
 A request contains a JSON-object of dictionary type describing a new item. All the fields are important: `cashier_id` і `name`. The order of fields is not important.
+
 Example of a request to add one new object to the _Catalog of cashiers_:
 
  `POST http://api.datawiz.io/api/v1/cashiers/.json`
@@ -172,7 +176,6 @@ Error report:
 
 In case of an error, server returns a response with a corresponding status and an error report next to the field, related to that error. If an error is not only about one field, but the whole object, the report will appear next to the key `non_field_errors`.
 
-Remark. 
 Example of server's response with an error ( `name` field is empty):
 
 ```
@@ -200,6 +203,7 @@ Parameters:
 * `format=api` - to interact with a server in HTML format (test platform)
 
 Request data:
+
 The request contains a JSON object of _list_ type with one or more objects (json-dictionary, see p.13.2.2), describing new measurement unit. Sending list type objects to server increases the speed of work.
 
 Example of a request to add three new objects to the _Catalog of cashiers_
@@ -272,8 +276,9 @@ As you can see, the error occurred in the second object in `name` field. An erro
 
 The following JSON structure returns at this command:
 
+`OPTIONS /api/v1/cashiers/`
+
 ```
-OPTIONS /api/v1/cashiers/
 HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
@@ -367,7 +372,7 @@ The following commands are used with the `/cashiers/{id}` resource:
 * `PATCH` - to change the value of particular fields of an object
 * `DELETE` - to delete from the _Catalog of cashiers_ an object with `cashier_id={id}`
 * `OPTIONS` - meta information about an object structure
-* `HEAD` - similar to GET, but you receive only a heading of a response
+* `HEAD` - similar to `GET`, but you receive only a heading of a response
 
 ### 14.2.1. `GET` - to get an object with `cashier_id={id}`
 
@@ -416,9 +421,9 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 
 This request works as two sequential requests: 
 
-1. to delete an object with old `cashier_id = {id}` (DELETE) 
+1. to delete an object with old `cashier_id = {id}` (`DELETE`) 
 
-2.  to create a new object with new `cashier_id` (POST)
+2.  to create a new object with new `cashier_id` (`POST`)
 
 Command type: `PUT http://api.datawiz.io/api/v1/cashiers/003/.json` - to replace the object with `cashier_id="003"` into another.
 
@@ -431,6 +436,7 @@ Parameters:
 * `format=api` - to interact with a server in HTML format (test platform)
 
 Request data:
+
 Request contains JSON object with new value of an object
 All the fields are important: `cashier_id` і `name`.
 
@@ -445,13 +451,13 @@ Example of a request to replace an object in the _Catalog of cashiers_.
 }
 ```
 
-Here, the name field is going to be changed. It should be stated that when changing the value of a key field (`identifier`, in this case - `cashier_id`) the field will change everywhere and all relations will be saved.
+Here, the `name` field is going to be changed. It should be stated that when changing the value of a key field (`identifier`, in this case - `cashier_id`) the field will change everywhere and all relations will be saved.
 
 Server's response:
 
-At a particular request processing the server returns  200 status code and a changed object with filled url field.
+At a particular request processing the server returns  200 status code and a changed object with filled `url` field.
 
-Remark. If the `cashier_id` field was changed, the url field will change as well.
+Remark. If the `cashier_id` field was changed, the `url` field will change as well.
 
 Example of a server's response:
 
@@ -491,7 +497,7 @@ Allow: GET, POST, HEAD, OPTIONS
 
 ### 14.2.3. `PATCH /cashiers/{id}/` - to change the value of particular fields of an object
 
-`PATCH` command is used to change particular fields of an object  PATCH is similar to `PUT`, but here you can state not only an entire object, but the fields that have to be changed.
+`PATCH` command is used to change particular fields of an object `PATCH` is similar to `PUT`, but here you can state not only an entire object, but the fields that have to be changed.
 
 Command type: `PATCH http://api.datawiz.io/api/v1/cashiers/5/.json` - to remove particular fields of the object with `cashier_id=5` into another
 
@@ -504,7 +510,9 @@ Parameters:
 * `format=api` - to interact with a server in HTML format (test platform)
 
 Request data:
+
 Request contains JSON object with new value of particular field of an object.
+
 All the fields are important: `cashier_id`, `name`, `packed`, `pack_capacity`.
 
 Example of a request to change the value of `name` fields for an object with `cashier_id=005` in the _Catalog of cashiers_:
@@ -519,9 +527,9 @@ Example of a request to change the value of `name` fields for an object with `ca
 
 Server's response:
 
-At a particular request processing the server returns  200 status code and a changed object with filled url field.
+At a particular request processing the server returns  200 status code and a changed object with filled `url` field.
 
-Remark! If the `cashier_id` field was changed, the url field will change as well.
+Remark! If the `cashier_id` field was changed, the `url` field will change as well.
 
 Example of a server's response:
 
@@ -545,7 +553,7 @@ Error report:
 
 In case of an error, server returns a response with a corresponding status and an error report next to the field, related to that error. If an error is not only about one field, but the whole object, the report will appear next to the key `non_field_errors`.
 
-Remark. Each error report is a collection (array) of lowercase characters:
+Remark. Each error report is a _collection (array)_ of lowercase characters:
 
 Example of server's response with an error (`name` field is empty):
 
@@ -577,11 +585,12 @@ Parameters:
 * `format=api` - to interact with a server in HTML format (test platform)
 
 Request data:
+
 The request doesn't have to contain anything.
 
 Server's response:
 
-At a particular request processing the server returns  204 NO CONTENT.
+At a particular request processing the server returns _204 NO CONTENT_.
 
 Example of a server's response:
 
@@ -593,7 +602,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 ```
 
 Constraints:
-* Impossible to delete an entry about a cashier used in receipts.
+* Impossible to delete an entry about a cashier used in _receipts_.
 
 Error report:
 
