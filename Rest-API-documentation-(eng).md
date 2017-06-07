@@ -10,7 +10,7 @@
 [List of point of sale terminals for each shop](https://github.com/datawizio/pythonAPI/wiki/Rest-API.-List-of-point-of-sale-terminals-for-each-shop) <br/>
 Це список терміналів обслуговування покупців стосовно кожного магазину торгової мережі. Дозволяє отримати доступ до списку касових терміналів, а також додавати у довідник нові термінали.
 
-[Довідник категорій товарів]() <br/>
+[Catalog of product categories](https://github.com/datawizio/pythonAPI/wiki/Catalog-of-product-categories) <br/>
 Це ієрархічний список категорій товарів, який дозволяє отримати доступ до списку категорій товарів, а також додавати чи видаляти категорії із довідника.
 
 [Довідник одиниць виміру товарів]() <br/>
