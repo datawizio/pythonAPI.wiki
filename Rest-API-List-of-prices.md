@@ -67,7 +67,7 @@ To manage the `/date-prices/` resource, the following commands are used:
 
 #### 17.2.1. `GET /date-prices/` - to receive one page of a collection.
 
-Command type: `GET http://api.datawiz.io/api/v1/date-prices
+Command type: `GET http://api.datawiz.io/api/v1/date-prices`
 
 
 Suffixes:
