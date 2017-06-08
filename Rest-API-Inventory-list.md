@@ -1,5 +1,5 @@
 ## 18. Resource `/product-inventory/` (Inventory list, Collection, Read only)
-Inventory list - is a list of all products remaining in client's shop network. With the help of  `/product-inventory/` you can get access to the list of inventory and to add information about inventory.
+_Inventory list_ - is a list of all products remaining in client's shop network. With the help of  `/product-inventory/` you can get access to the list of inventory and to add information about inventory.
 
 ### 18.1. Inventory object structure
 <table>
