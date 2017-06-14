@@ -1,7 +1,7 @@
 [Introduction](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Introduction)<br/>
 General description of the service Datawiz BI. Description of commands, resources and data.
 
-[Аутентифікація користувача]() <br/>
+[User authentication](https://github.com/datawizio/pythonAPI/wiki/Rest-API-User-authentication) <br/>
 Description of procedures and verify the identity of the user.
 
 [Shops list](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Shops-list) <br/>
