@@ -200,147 +200,15 @@ Allow: GET, POST, HEAD, OPTIONS
     &quot;updated&quot;: 1, 
     &quot;inserted&quot;: 0
 }
+</code></pre>
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
 <p>ПРИМІТКА. Кожне повідомлення про помилку являє собою <em>колекцію</em> (<em>масив</em>) рядкових символів. </p>
-<p>Приклад відповіді сервера при виникненні помилки (поле <code>product_id</code> передано порожнім): </p>
+<p>Приклад відповіді сервера при виникненні помилки (товар з ідентифікатором <code>a123sd-a34-shj4544</code> не знайдено): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
 Allow: GET, POST, HEAD, OPTIONS 
 {
-    "name": "Refund Document List",
-    "description": "this is my text. You can see this text on the REST-page",
-    "renders": [
-        "application/json",
-        "text/html"
-    ],
-    "parses": [
-        "application/json",
-        "application/x-www-form-urlencoded",
-        "multipart/form-data"
-    ],
-    "actions": {
-        "POST": {
-            "url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Url"
-            },
-            "date": {
-                "type": "datetime",
-                "required": true,
-                "read_only": false,
-                "label": "Date"
-            },
-            "order_id": {
-                "type": "string",
-                "required": true,
-                "read_only": false,
-                "label": "Order id",
-                "max_length": 200
-            },
-            "shop_id": {
-                "type": "string",
-                "required": true,
-                "read_only": false,
-                "label": "Shop id",
-                "max_length": 50
-            },
-            "shop_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Shop url"
-            },
-            "cashier_id": {
-                "type": "string",
-                "required": false,
-                "read_only": false,
-                "label": "Cashier id",
-                "max_length": 50
-            },
-            "cashier_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Cashier url"
-            },
-            "loyalty_id": {
-                "type": "string",
-                "required": false,
-                "read_only": false,
-                "label": "Loyalty id",
-                "max_length": 50
-            },
-            "loyalty_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Loyalty url"
-            },
-            "price_total": {
-                "type": "decimal",
-                "required": true,
-                "read_only": false,
-                "label": "Price total"
-            },
-            "items_qty": {
-                "type": "decimal",
-                "required": true,
-                "read_only": false,
-                "label": "Items qty"
-            },
-            "products": {
-                "type": "field",
-                "required": true,
-                "read_only": false,
-                "label": "Products",
-                "child": {
-                    "type": "nested object",
-                    "required": true,
-                    "read_only": false,
-                    "children": {
-                        "product_id": {
-                            "type": "string",
-                            "required": true,
-                            "read_only": false,
-                            "label": "Product id"
-                        },
-                        "product_url": {
-                            "type": "field",
-                            "required": false,
-                            "read_only": true,
-                            "label": "Product url"
-                        },
-                        "qty": {
-                            "type": "decimal",
-                            "required": true,
-                            "read_only": false,
-                            "label": "Qty"
-                        },
-                        "price": {
-                            "type": "decimal",
-                            "required": true,
-                            "read_only": false,
-                            "label": "Price"
-                        },
-                        "price_total": {
-                            "type": "decimal",
-                            "required": true,
-                            "read_only": false,
-                            "label": "Price total"
-                        },
-                        "discount": {
-                            "type": "decimal",
-                            "required": false,
-                            "read_only": false,
-                            "label": "Discount"
-                        }
-                    }
-                }
-            }
-        }
-    }
+    "product_id": "product with old_id a123sd-a34-shj4544 not found"
 }
