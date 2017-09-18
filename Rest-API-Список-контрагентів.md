@@ -19,7 +19,7 @@
 <td style="text-align:center">100</td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">ідентифікатор постачальника, повинен відповідати <code>id</code> постачальника товару</td>
+<td style="text-align:left">ідентифікатор контрагента, повинен відповідати <code>id</code> контрагента чеку</td>
 </tr>
 <tr>
 <td><code>name</code></td>
@@ -120,7 +120,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="19-2-2">19.2.2 <code>POST /contractors/</code> - додати інформацію по постачальниках</h4>
+<h4 id="19-2-2">19.2.2 <code>POST /contractors/</code> - додати інформацію по контрагентах</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/contractors/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -132,8 +132,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <li><code>format = json | api</code> - аналог вищевказаних суфіксів </li>
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує інформацію про постачальників. Важливі поля: <code>contractor_id</code>, <code>name</code>. Послідовність полів не принципова.</p>
-<p>Приклад запиту на завантаження інформації про постачальників товару: 
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує інформацію про контрагентів. Важливі поля: <code>contractor_id</code>, <code>name</code>. Послідовність полів не принципова.</p>
+<p>Приклад запиту на завантаження інформації про контрагента: 
 <code>POST http://api.datawiz.io/api/v1/contractors/.json</code> </p>
 <pre><code>{
     &quot;contractor_id&quot;: &quot;contractor-1&quot;,
