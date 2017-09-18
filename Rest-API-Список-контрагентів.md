@@ -14,7 +14,7 @@
 </thead>
 <tbody>
 <tr>
-<td><code>supplier_id</code></td>
+<td><code>contractor_id</code></td>
 <td>рядок</td>
 <td style="text-align:center">100</td>
 <td style="text-align:center">так</td>
@@ -24,18 +24,10 @@
 <tr>
 <td><code>name</code></td>
 <td>рядок</td>
-<td style="text-align:center">200</td>
+<td style="text-align:center">150</td>
 <td style="text-align:center">так</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">ім'я постачальника</td>
-</tr>
-<tr>
-<td><code>supplier_code</code></td>
-<td>рядок</td>
-<td style="text-align:center">50</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">ні</td>
-<td style="text-align:left">код постачальника</td>
+<td style="text-align:left">ім'я контрагента</td>
 </tr>
 <tr>
 <td><code>phone</code></td>
@@ -43,36 +35,28 @@
 <td style="text-align:center">25</td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">контактний номер телефону постачальника</td>
-</tr>
-<tr>
-<td><code>commodity_credit_days</code></td>
-<td>число</td>
-<td style="text-align:center"></td>
-<td style="text-align:center">ні</td>
-<td style="text-align:center">так</td>
-<td style="text-align:left">кількість днів відкладеного платежу</td>
+<td style="text-align:left">контактний номер телефону контрагента</td>
 </tr>
 <tr>
 <td><code>address</code></td>
 <td>рядок</td>
-<td style="text-align:center">50</td>
+<td style="text-align:center">200</td>
 <td style="text-align:center">ні</td>
 <td style="text-align:center">ні</td>
-<td style="text-align:left">Адреса постачальника</td>
+<td style="text-align:left">Адреса контрагента</td>
 </tr>
 </tbody>
 </table>
 <h3 id="19-2-">19.2. Доступні команди</h3>
-<p>Для управління ресурсом <code>/suppliers/</code> підтримуються наступні команди: </p>
+<p>Для управління ресурсом <code>/contractors/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
-<li><code>POST</code> - завантажити інформацію про постачальників</li>
+<li><code>POST</code> - завантажити інформацію про контрагентів</li>
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="19-2-1-get-suppliers">19.2.1. <code>GET /suppliers/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/suppliers</code></p>
+<h4 id="19-2-1-get-contractors">19.2.1. <code>GET /suppliers/</code> - отримати одну сторінку колекції.</h4>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/contractors/</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з серверу в форматі JSON </li>
@@ -90,7 +74,7 @@
 <h5 id="-">Відповідь сервера:</h5>
 <p>Об'єкт &quot;колекція&quot; складається з чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад пустої колекції, отриманої в результаті запиту: </p>
-<p><code>GET http://api.datawiz.io/api/v1/suppliers/.json/?search=unknown-string</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/contractors/.json/?search=unknown-string</code> </p>
 <pre><code>{
      &quot;count&quot;: 0,
      &quot;next&quot;: null,
