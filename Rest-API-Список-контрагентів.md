@@ -82,9 +82,8 @@
      &quot;results&quot;: [] 
 }
 </code></pre><p>Приклад колекції з 2-х елементів: 
-<code>GET http://api.datawiz.io/api/v1/suppliers/?format=api&amp;page_size=2</code>:</p>
+<code>GET http://api.datawiz.io/api/v1/contractors/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
-HTTP 200 OK
 Allow: GET, POST, DELETE, OPTIONS
 Content-Type: application/json
 Vary: Accept
@@ -121,8 +120,8 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="19-2-2">19.2.2 <code>POST /suppliers/</code> - додати інформацію по постачальниках</h4>
-<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/suppliers/?format=json</code></p>
+<h4 id="19-2-2">19.2.2 <code>POST /contractors/</code> - додати інформацію по постачальниках</h4>
+<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/contractors/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -133,15 +132,13 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <li><code>format = json | api</code> - аналог вищевказаних суфіксів </li>
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує інформацію про постачальників. Важливі поля: <code>supplier_id</code>, <code>name</code>. Послідовність полів не принципова.</p>
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує інформацію про постачальників. Важливі поля: <code>contractor_id</code>, <code>name</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на завантаження інформації про постачальників товару: 
-<code>POST http://api.datawiz.io/api/v1/suppliers/.json</code> </p>
+<code>POST http://api.datawiz.io/api/v1/contractors/.json</code> </p>
 <pre><code>{
-    &quot;supplier_id&quot;: &quot;supplier-1&quot;,
+    &quot;contractor_id&quot;: &quot;contractor-1&quot;,
     &quot;name&quot;: &quot;Vasya&quot;,
-    &quot;supplier_code&quot;: &quot;11111&quot;,
     &quot;phone&quot;: null,
-    &quot;commodity_credit_days&quot;: 0,
     &quot;address&quot;: null
 
 }
@@ -151,7 +148,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED
 Content-Type: application/json
 Vary: Accept
-Location: http://api.datawiz.io/api/v1/suppliers/124/
+Location: http://api.datawiz.io/api/v1/contractors/124/
 Allow: GET, POST, HEAD, OPTIONS
 
 {
@@ -160,8 +157,8 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre><h5 id="-constraints-">Умови та обмеження (Constraints):</h5>
 <ul>
-<li>Якщо об'єкт з ідентифікатором <code>supplier_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
-<li>Не можна додати на сервер об'єкт, якщо не існує товару з вказаним ідентифікатором <code>supplier_id</code> </li>
+<li>Якщо об'єкт з ідентифікатором <code>contractor_id</code> вже існує на сервері, то вказаний запит замінить об'єкт на сервері (replace) без попередження.</li>
+<li>Не можна додати на сервер об'єкт, якщо не існує товару з вказаним ідентифікатором <code>contractor_id</code> </li>
 </ul>
 <h5 id="-">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не окремого поля, а всього об'єкта, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
@@ -178,17 +175,17 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="19-2-3-options-purchase-documents">19.2.3. <code>OPTIONS /suppliers/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="19-2-3-options-purchase-documents">19.2.3. <code>OPTIONS /contractors/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/suppliers/</code> </p>
+<p><code>OPTIONS /api/v1/contractors/</code> </p>
 <pre><code>HTTP 200 OK
-Allow: GET, POST, HEAD, OPTIONS
+Allow: GET, POST, DELETE, OPTIONS
 Content-Type: application/json
 Vary: Accept
 
 {
-    "name": "Supplier List",
-    "description": "this is my text. You can see this text on the REST-page",
+    "name": "Contractor List",
+    "description": "",
     "renders": [
         "application/json",
         "text/html"
@@ -200,12 +197,17 @@ Vary: Accept
     ],
     "actions": {
         "POST": {
-            "supplier_id": {
+            "url": {
+                "type": "string",
+                "required": false,
+                "read_only": true,
+                "label": "Url"
+            },
+            "contractor_id": {
                 "type": "string",
                 "required": true,
                 "read_only": false,
-                "label": "Supplier id",
-                "max_length": 12
+                "label": "Contractor id"
             },
             "name": {
                 "type": "string",
@@ -214,13 +216,6 @@ Vary: Accept
                 "label": "Name",
                 "max_length": 200
             },
-            "supplier_code": {
-                "type": "string",
-                "required": false,
-                "read_only": false,
-                "label": "Supplier code",
-                "max_length": 50
-            },
             "phone": {
                 "type": "string",
                 "required": false,
@@ -228,18 +223,12 @@ Vary: Accept
                 "label": "Phone",
                 "max_length": 25
             },
-            "commodity_credit_days": {
-                "type": "integer",
-                "required": false,
-                "read_only": false,
-                "label": "Commodity credit days"
-            },
             "address": {
                 "type": "string",
                 "required": false,
                 "read_only": false,
                 "label": "Address",
-                "max_length": 50
+                "max_length": 200
             }
         }
     }
