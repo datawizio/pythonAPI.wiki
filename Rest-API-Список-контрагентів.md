@@ -55,7 +55,7 @@
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="19-2-1-get-contractors">19.2.1. <code>GET /suppliers/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="19-2-1-get-contractors">19.2.1. <code>GET /contractors/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/contractors/</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -84,29 +84,29 @@
 </code></pre><p>Приклад колекції з 2-х елементів: 
 <code>GET http://api.datawiz.io/api/v1/suppliers/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
+HTTP 200 OK
+Allow: GET, POST, DELETE, OPTIONS
 Content-Type: application/json
 Vary: Accept
-Allow: GET, HEAD, OPTIONS
+
 {
-    &quot;count&quot;: 11, 
-    &quot;next&quot;: &quot;http://api.datawiz.io/api/v1/suppliers/?page=2&amp;page_size=2&amp;format=api&quot;, 
-    &quot;previous&quot;: null, 
-    &quot;results&quot;: [
+    "count": 3,
+    "next": null,
+    "previous": null,
+    "results": [
         {
-            &quot;supplier_id&quot;: &quot;supplier-1&quot;,
-            &quot;name&quot;: &quot;Vasya&quot;,
-            &quot;supplier_code&quot;: &quot;11111&quot;,
-            &quot;phone&quot;: null,
-            &quot;commodity_credit_days&quot;: 2,
-            &quot;address&quot;: null
-        }, 
+            "url": "https://api.datawiz.io/api/v1/contractors/2/",
+            "contractor_id": "contractor-2",
+            "name": "Petro",
+            "phone": "9379992",
+            "address": ""
+        },
         {
-            &quot;supplier_id&quot;: &quot;supplier-2&quot;,
-            &quot;name&quot;: &quot;Roma&quot;,
-            &quot;supplier_code&quot;: &quot;12345&quot;,
-            &quot;phone&quot;: null,
-            &quot;commodity_credit_days&quot;: 0,
-            &quot;address&quot;: null
+            "url": "https://api.datawiz.io/api/v1/contractors/1/",
+            "contractor_id": "contractor-1",
+            "name": "Vasya",
+            "phone": "2353232",
+            "address": ""
         }
     ]
 }
