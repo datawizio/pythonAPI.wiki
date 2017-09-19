@@ -81,6 +81,14 @@
 <td>ідентифікатор програми лояльності</td>
 </tr>
 <tr>
+<td align="left"><code>contractor_id</code></td>
+<td align="left">рядок</td>
+<td>50</td>
+<td>ні</td>
+<td>ні</td>
+<td>ідентифікатор контрагента</td>
+</tr>
+<tr>
 <td align="left"><code>loyalty_url</code></td>
 <td align="left">URL</td>
 <td></td>
