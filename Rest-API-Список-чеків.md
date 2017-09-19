@@ -81,6 +81,14 @@
 <td>ідентифікатор програми лояльності</td>
 </tr>
 <tr>
+<td align="left"><code>loyalty_url</code></td>
+<td align="left">URL</td>
+<td></td>
+<td>ні</td>
+<td>так</td>
+<td>url ідентифікатора програми лояльності</td>
+</tr>
+<tr>
 <td align="left"><code>contractor_id</code></td>
 <td align="left">рядок</td>
 <td>50</td>
@@ -89,12 +97,12 @@
 <td>ідентифікатор контрагента</td>
 </tr>
 <tr>
-<td align="left"><code>loyalty_url</code></td>
+<td align="left"><code>contractor_url</code></td>
 <td align="left">URL</td>
 <td></td>
 <td>ні</td>
 <td>так</td>
-<td>url ідентифікатора програми лояльності</td>
+<td>url ідентифікатора контрагента</td>
 </tr>
 <tr>
 <td align="left"><code>cashier_id</code></td>
