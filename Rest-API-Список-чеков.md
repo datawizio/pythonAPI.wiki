@@ -89,6 +89,22 @@
 <td>url идентификатора программы лояльности</td>
 </tr>
 <tr>
+<td align="left"><code>contractor_id</code></td>
+<td align="left">строка</td>
+<td>50</td>
+<td>нет</td>
+<td>нет</td>
+<td>идентификатор контрагента</td>
+</tr>
+<tr>
+<td align="left"><code>contractor_url</code></td>
+<td align="left">URL</td>
+<td></td>
+<td>нет</td>
+<td>да</td>
+<td>url идентификатора контрагента</td>
+</tr>
+<tr>
 <td align="left"><code>cashier_id</code></td>
 <td align="left">строка</td>
 <td>50</td>
