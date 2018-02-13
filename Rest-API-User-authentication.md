@@ -6,19 +6,19 @@ OAuth 2.0 has a very simple scheme, that can be presented in 2 stages:
 
 * User authorization
 * Getting a security token for access to protected resources
-Each REST API command has to be signed up - which means that it has to provide information that REST API will use for its authentication. Here, this function is exercised by a special token received during the process of user authorization. OAuth 2.0 protocol provides several options of receiving the token. In this example we will use the simplest method where a user has to state his data. To get a token you should form a json-object with the following structure:
+Each REST API command has to be signed up - which means that it has to provide information that REST API will use for its authentication. Here, this function is exercised by a special token received during the process of user authorization. OAuth 2.0 protocol provides several options of receiving the token. In this example we will use the simplest method where a user has to state his data. To get a token you should form a object with the following structure:
 
 ```
-{
-        "client_id":"<client_id>", 
-        "client_secret":"<client_secret>",
-        "grant_type":"password",
-        "username":"<your username>",
-        "password":"<your password>"
-}
+
+        client_id:<client_id>
+        client_secret:<client_secret>
+        grant_type:password
+        username:<your username>
+        password:<your password>
+
 ```
 
-where  `client_id, client_secret` - is a special key and signature unique for each service used by REST API, `grant_type` - type of authorization (in this case using user's data), `username` - user's login, password - user's password. To receive the key please contact us at [info@datawiz.io](info@datawiz.io). A received object send as POST-request to `http://api.datawiz.io/api/o/token/`, stating the type of content in the heading (for example  `Content-Type: application/json`) 
+where  `client_id, client_secret` - is a special key and signature unique for each service used by REST API, `grant_type` - type of authorization (in this case using user's data), `username` - user's login, password - user's password. To receive the key please contact us at [info@datawiz.io](info@datawiz.io). A received object send as POST-request to `http://api.datawiz.io/api/o/token/`, stating the type of content in the heading (for example  `Content-Type: application/x-www-form-urlencoded`) 
 
 Server's responce in case of successful authorization:
 
