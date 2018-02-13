@@ -7,7 +7,7 @@
 <pre><code>
         client_id:&lt;client_id&gt; 
         client_secret:&lt;client_secret&gt;
-        grant_type:"password"
+        grant_type:password
         username:&lt;your username&gt;
         password:&lt;your password&gt;
 
