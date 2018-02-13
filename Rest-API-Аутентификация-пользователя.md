@@ -4,16 +4,16 @@
 
 <h3>OAuth 2.0 (рекомендуемый)</h3>
 <p>Протокол OAuth 2.0 работает по очень простой схеме, которую можно представить в два этапа:<ul><li>Авторизация пользователя</li><li>Получение токена для доступа к защищенным ресурсам</li></ul>Каждая команда REST API должна быть подписана – это значит что она должна иметь информацию при помощи которой REST API аутентифицирует её. В даном случае эту функцию выполняет специальный токен, полученый в процессе авторизации пользователя. Протокол OAuth 2.0 представляет несколько возможностей для получения этого токена, в даном примере мы будем использовать самый простой метод, который предполагает явное указание данных пользователя. Для получения токена, необходимо сформировать правильный json-обьект, со структурой:</p>    
-<pre><code>{
-        "client_id":"&lt;client_id&gt;", 
-        "client_secret":"&lt;client_secret&gt;",
-        "grant_type":"password",
-        "username":"&lt;your username&gt;",
-        "password":"&lt;your password&gt;"
-}
+<pre><code>
+        client_id:"&lt;client_id&gt;", 
+        client_secret:"&lt;client_secret&gt;",
+        grant_type:"password",
+        username:"&lt;your username&gt;",
+        password:"&lt;your password&gt;"
+
 </code></pre>
 <p>где <code>client_id, client_secret</code> - специальный ключ и подпись, уникальные для каждого сервиса, использующего REST API, <code>grant_type</code> - тип авторизации (в даном случае по даным пользователя), <code>username</code> - логин пользователя, <code>password</code> - пароль пользователя. Для получения ключа пишите на <a href="mailto:info@datawiz.io">info@datawiz.io</a>.
-Полученный обьект отправляем POST-запросом на <code>http://api.datawiz.io/api/o/token/</code>, явно указывая в заголовках тип содержимого (напр. <code>Content-Type: application/json</code>)
+Полученный обьект отправляем POST-запросом на <code>http://api.datawiz.io/api/o/token/</code>, явно указывая в заголовках тип содержимого (напр. <code>Content-Type: application/x-www-form-urlencoded</code>)
 Ответ сервера при успешной авторизации:
 </p>
 <pre><code>{
