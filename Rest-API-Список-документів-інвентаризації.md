@@ -257,7 +257,7 @@ Vary: Accept
 Allow: GET, POST, HEAD, OPTIONS 
 {
     "name": "Stock Taking Document List",
-    "description": "this is my text. You can see this text on the REST-page",
+    "description": "",
     "renders": [
         "application/json",
         "text/html"
@@ -275,12 +275,6 @@ Allow: GET, POST, HEAD, OPTIONS
                 "read_only": true,
                 "label": "Url"
             },
-            "date": {
-                "type": "datetime",
-                "required": true,
-                "read_only": false,
-                "label": "Date"
-            },
             "document_id": {
                 "type": "string",
                 "required": true,
@@ -288,31 +282,35 @@ Allow: GET, POST, HEAD, OPTIONS
                 "label": "Document id",
                 "max_length": 200
             },
-            "shop_id": {
-                "type": "string",
+            "stuff_id": {
+                "type": "integer",
                 "required": true,
                 "read_only": false,
-                "label": "Shop id",
-                "max_length": 50
+                "label": "Stuff id"
+            },
+            "stuff_url": {
+                "type": "integer",
+                "required": false,
+                "read_only": true,
+                "label": "Stuff url"
+            },
+            "shop_id": {
+                "type": "integer",
+                "required": true,
+                "read_only": false,
+                "label": "Shop id"
             },
             "shop_url": {
-                "type": "field",
+                "type": "integer",
                 "required": false,
                 "read_only": true,
                 "label": "Shop url"
             },
-            "stuff_id": {
-                "type": "string",
-                "required": false,
+            "date": {
+                "type": "datetime",
+                "required": true,
                 "read_only": false,
-                "label": "Stuff id",
-                "max_length": 50
-            },
-            "stuff_url": {
-                "type": "field",
-                "required": false,
-                "read_only": true,
-                "label": "Stuff url"
+                "label": "Date"
             },
             "products": {
                 "type": "field",
@@ -324,14 +322,20 @@ Allow: GET, POST, HEAD, OPTIONS
                     "required": true,
                     "read_only": false,
                     "children": {
+                        "url": {
+                            "type": "field",
+                            "required": false,
+                            "read_only": true,
+                            "label": "Url"
+                        },
                         "product_id": {
-                            "type": "string",
+                            "type": "integer",
                             "required": true,
                             "read_only": false,
                             "label": "Product id"
                         },
                         "product_url": {
-                            "type": "field",
+                            "type": "integer",
                             "required": false,
                             "read_only": true,
                             "label": "Product url"
