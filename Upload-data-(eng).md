@@ -35,6 +35,19 @@ Uploads information about units of measurement to the server.
 
 [Up_DW.upload_to_service](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_to_service-(eng))
 Starts the process of data transfer on the server.
+
+[Up_DW.upload_stock_taking_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_stock_taking_documents-(eng))
+Uploads information about inventory documents.
+
+[Up_DW.upload_incoming_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_incoming_documents-(eng))
+Uploads information about posting documents.
+
+[Up_DW.upload_loss_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loss_documents-(eng))
+Uploads information about write-offs.
+
+[Up_DW.upload_loss_types](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loss_types-(eng))
+Uploads information about types of write-offs.
+
 ### Manage server
 
 [Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_DW.cache-(eng))
