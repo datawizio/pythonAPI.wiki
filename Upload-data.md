@@ -47,6 +47,18 @@
 [Up_DW.upload_relocate_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_relocate_doc)
 Завантажує на сервер документи переміщення товарів.
 
+[Up_DW.upload_stock_taking_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_stock_taking_documents)
+Завантажує на сервер документи інвентаризації.
+
+[Up_DW.upload_incoming_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_incoming_documents)
+Завантажує на сервер документи оприходування (внаслідок інвентаризації).
+
+[Up_DW.upload_loss_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loss_documents)
+Завантажує на сервер документи списань.
+
+[Up_DW.upload_loss_types](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loss_types)
+Завантажує на сервер словник типів списань.
+
 ### Manage server
 [Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache)
 Запускає на сервері процес кешування даних.
