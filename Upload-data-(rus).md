@@ -48,6 +48,18 @@
 [Up_DW.upload_relocate_doc](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_relocate_doc-(rus))
 Загружает на сервер документы на перемещение товаров.
 
+[Up_DW.upload_stock_taking_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_stock_taking_documents)
+Загружает на сервер документы инвентаризации.
+
+[Up_DW.upload_incoming_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_incoming_documents)
+Загружает на сервер документы оприходования (в результате инвентаризации).
+
+[Up_DW.upload_loss_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loss_documents)
+Загружает на сервер документы списаний.
+
+[Up_DW.upload_loss_types](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loss_types)
+Загружает на сервер словарь типов списаний.
+
 ### Manage server
 [Up_DW.cache](https://github.com/datawizio/pythonAPI/wiki/Up_Dw.cache-(rus))
 Запускает на сервере процесс кеширования данных.
