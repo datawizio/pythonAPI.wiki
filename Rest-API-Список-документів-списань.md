@@ -235,7 +235,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="33-2-2">33.2.2 <code>POST /loss-documents/</code> - додати інформацію по документу інвентаризації</h4>
+<h4 id="33-2-2">33.2.2 <code>POST /loss-documents/</code> - додати інформацію по документу списання</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/loss-documents/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
