@@ -45,10 +45,15 @@
 
 <h3 id="342">34.2. Доступні команди</h3>
 <p>З ресурсом <code>/loss-types/</code> підтримуються наступні команди: 
+
 - <code>GET</code> - отримати одну сторінку колекції 
+
 - <code>POST</code> - додати новий тип списання
+
 - <code>OPTIONS</code> - мета-інформація по структурі об'єкта 
+
 - <code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </p>
+
 
 <h4 id="3421-get-loss-types-">34.2.1. <code>GET /loss-types/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/loss-types/</code> </p>
