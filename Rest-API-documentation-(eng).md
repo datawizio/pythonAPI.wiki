@@ -70,6 +70,9 @@ It is a list of markers used for a certain types of sales.
 [List of inventory documents](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-inventory-documents)
 Contains the list of stocktaking documents.
 
+[List of posting documents](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-posting-documents)
+Contains the list of posting documents.
+
 [Upload data to service](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service-(eng)) <br/>
 Functions of data uploading management to service.
 
