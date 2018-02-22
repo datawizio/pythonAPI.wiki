@@ -1,6 +1,6 @@
-</code></pre><h2 id="31-stock-taking-documents">31. Ресурс <code>/stock-taking-documents/</code> (<em>Документ инвентаризации</em>, Коллекция, только для чтения)</h2>
+</code></pre><h2 id="29-stock-taking-documents">29. Ресурс <code>/stock-taking-documents/</code> (<em>Документ инвентаризации</em>, Коллекция, только для чтения)</h2>
 <p><em>Документ инвентаризации</em>. С помощью ресурса <code>/stock-taking-documents/</code> можно получить доступ к списку документов инвентаризации. А также добавлять в справочник новые документы.</p>
-<h3 id="31-1-stock-taking-documents-">31.1. Структура объекта Stock Taking documents:</h3>
+<h3 id="29-1-stock-taking-documents-">29.1. Структура объекта Stock Taking documents:</h3>
 <table>
 <thead>
 <tr>
@@ -79,7 +79,7 @@
 </tr>
 </tbody>
 </table>
-<h4 id="3112-products">31.1.2. Структура объекта <em>ТОВАРЫ</em> (<code>PRODUCTS</code>):</h4>
+<h4 id="2912-products">29.1.2. Структура объекта <em>ТОВАРЫ</em> (<code>PRODUCTS</code>):</h4>
 <p>Каждый товар содержит в себе некие характеристики, которые можно представить в следующей структуре:</p>
 <table>
 <thead>
@@ -128,7 +128,7 @@
 </tbody>
 </table>
 
-<h3 id="31-2-">31.2. Доступные команды</h3>
+<h3 id="29-2-">29.2. Доступные команды</h3>
 <p>Для управления ресурсом <code>/stock-taking-documents/</code> поддерживаются следующие команды: </p>
 <ul>
 <li><code>GET</code> - получить одну страницу коллекции </li>
@@ -136,7 +136,7 @@
 <li><code>OPTIONS</code> - мета-информация по структуре объекта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа</li>
 </ul>
-<h4 id="31-2-1-get-stock-taking-documents">31.2.1. <code>GET /stock-taking-documents/</code> - получить одну страницу коллекции.</h4>
+<h4 id="29-2-1-get-stock-taking-documents">29.2.1. <code>GET /stock-taking-documents/</code> - получить одну страницу коллекции.</h4>
 <p>Вид команды: <code>GET http://api.datawiz.io/api/v1/stock-taking-documents</code></p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
@@ -200,7 +200,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="31-2-2">31.2.2 <code>POST /stock-taking-documents/</code> - добавить информацию по документу на получение продукта</h4>
+<h4 id="29-2-2">29.2.2 <code>POST /stock-taking-documents/</code> - добавить информацию по документу на получение продукта</h4>
 <p>Вид команды: <code>POST http://api.datawiz.io/api/v1/stock-taking-documents/?format=json</code></p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
@@ -267,7 +267,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="31-2-3-options-stock-taking-documents">31.2.3. <code>OPTIONS /stock-taking-documents/</code> - мета-информация по структуре объекта</h4>
+</code></pre><h4 id="29-2-3-options-stock-taking-documents">29.2.3. <code>OPTIONS /stock-taking-documents/</code> - мета-информация по структуре объекта</h4>
 <p>При выполнении данной команды возвращается такая JSON-структура: </p>
 <p><code>OPTIONS /api/v1/stock-taking-documents/</code> </p>
 <pre><code>HTTP 200 OK
