@@ -73,6 +73,9 @@
 [Список документов списаний](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B9)   
 Содержит документы списаний.
 
+[Список типов списаний](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B9)
+Содержит словарь типов списаний.
+
 [Загрузка данных на сервис](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service-(rus)) <br/>
 Это функции для управления загрузкой данных на сервис.
 
