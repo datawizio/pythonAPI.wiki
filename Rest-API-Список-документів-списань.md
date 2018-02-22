@@ -193,7 +193,7 @@
      &quot;previous&quot;: null,
      &quot;results&quot;: [] 
 }
-</code></pre><p>Приклад колекції з 2-х елементів: 
+</code></pre><p>Приклад колекції: 
 <code>GET http://api.datawiz.io/api/v1/loss-documents/?format=api&amp;page_size=2</code>:</p>
 <pre><code>HTTP 200 OK
 Content-Type: application/json
