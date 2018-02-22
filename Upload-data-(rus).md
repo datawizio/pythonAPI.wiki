@@ -52,7 +52,7 @@
 Загружает на сервер документы инвентаризации.
 
 [Up_DW.upload_incoming_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_incoming_documents-(rus))
-Загружает на сервер документы оприходования (в результате инвентаризации).
+Загружает на сервер документы оприходований (в результате инвентаризации).
 
 [Up_DW.upload_loss_documents](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loss_documents-(rus))
 Загружает на сервер документы списаний.
