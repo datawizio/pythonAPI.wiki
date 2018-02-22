@@ -1,9 +1,9 @@
-<h2 id="26-loss-types">26. Ресурс <code>/loss-types/</code> (Список типов списаний, Коллекция)</h2>
+<h2 id="32-loss-types">32. Ресурс <code>/loss-types/</code> (Список типов списаний, Коллекция)</h2>
 <ul>
 <li>Список типов списаний (<code>loss-types</code>) - это список типов списаний, которые присутствуют в сети. С помощью ресурса <code>/loss-types/</code> можно получить доступ к списку типов списаний, а также добавлять новые.</li>
 </ul>
-<h3 id="261">26.1. Структура типа списания</h3>
-<h4 id="2611-loss-types">26.1.1. Структура объекта <em>тип списания</em> (<code>loss-types</code>):</h4>
+<h3 id="321">32.1. Структура типа списания</h3>
+<h4 id="3211-loss-types">32.1.1. Структура объекта <em>тип списания</em> (<code>loss-types</code>):</h4>
 <table>
 <thead>
 <tr>
@@ -43,7 +43,7 @@
 </tbody>
 </table>
 
-<h3 id="262">26.2. Доступные команды</h3>
+<h3 id="322">32.2. Доступные команды</h3>
 <p>С ресурсом <code>/loss-types/</code> поддерживаются следующие команды: 
 
 - <code>GET</code> - получить одну страницу коллекции 
@@ -51,7 +51,7 @@
 - <code>OPTIONS</code> - мета-информация по структуре объекта
 - <code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа </p>
 
-<h4 id="2621-get-loss-types-">26.2.1. <code>GET /loss-types/</code> - получить одну страницу коллекции.</h4>
+<h4 id="3221-get-loss-types-">32.2.1. <code>GET /loss-types/</code> - получить одну страницу коллекции.</h4>
 <p>Вид команды: <code>GET http://api.datawiz.io/api/v1/loss-types/</code> </p>
 <h5 id="">Суффиксы:</h5>
 <ul>
@@ -115,7 +115,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="2622-post-loss-types-">26.2.2. <code>POST /loss-types/</code> - добавить новый тип списания</h4>
+<h4 id="3222-post-loss-types-">32.2.2. <code>POST /loss-types/</code> - добавить новый тип списания</h4>
 <p>Вид команды: <code>POST http://api.datawiz.io/api/v1/loss-types/?format=json</code> </p>
 <h5 id="_4">Суффиксы:</h5>
 <ul>
@@ -171,7 +171,7 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h4 id="2623-options-reseipts-">26.2.3. <code>OPTIONS /loss-types/</code> - мета-информация по структуре объекта</h4>
+<h4 id="3223-options-reseipts-">32.2.3. <code>OPTIONS /loss-types/</code> - мета-информация по структуре объекта</h4>
 <p>При выполнении данной команды возвращается такая JSON-структура: </p>
 <p><code>OPTIONS /api/v1/loss-types/</code> </p>
 
