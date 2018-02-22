@@ -76,6 +76,9 @@ Contains the list of posting documents.
 [List of write-offs](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-write-offs)
 Contains the list of write-offs.
 
+[List of write-off types](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-write-off-types)
+Contains the list of write-off types.
+
 [Upload data to service](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service-(eng)) <br/>
 Functions of data uploading management to service.
 
