@@ -132,7 +132,7 @@
 <p>Для управления ресурсом <code>/stock-taking-documents/</code> поддерживаются следующие команды: </p>
 <ul>
 <li><code>GET</code> - получить одну страницу коллекции </li>
-<li><code>POST</code> - загрузить документы на получение продукта</li>
+<li><code>POST</code> - загрузить документы</li>
 <li><code>OPTIONS</code> - мета-информация по структуре объекта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, но возвращается только заголовок ответа</li>
 </ul>
@@ -200,7 +200,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="29-2-2">29.2.2 <code>POST /stock-taking-documents/</code> - добавить информацию по документу на получение продукта</h4>
+<h4 id="29-2-2">29.2.2 <code>POST /stock-taking-documents/</code> - добавить информацию по документу.</h4>
 <p>Вид команды: <code>POST http://api.datawiz.io/api/v1/stock-taking-documents/?format=json</code></p>
 <h5 id="-">Суффиксы:</h5>
 <ul>
@@ -212,7 +212,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <li><code>format = json | api</code> - аналог вышеуказанных суффиксов </li>
 
 <h5 id="-">Данные запроса:</h5>
-<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает документ на получение продукта. Важные поля: <code>document_id</code>, <code>shop_id</code>, <code>document_date</code>, <code>product_id</code>, <code>stock_qty</code>, <code>fact_qty</code>. Последовательность полей не принципиальна.</p>
+<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает документ. Важные поля: <code>document_id</code>, <code>shop_id</code>, <code>document_date</code>, <code>product_id</code>, <code>stock_qty</code>, <code>fact_qty</code>. Последовательность полей не принципиальна.</p>
 <p>Пример запроса на загрузку документа на заказ продукта: 
 <code>POST http://api.datawiz.io/api/v1/stock-taking-documents/.json</code> </p>
 <pre><code>{
