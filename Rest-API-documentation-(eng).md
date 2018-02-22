@@ -67,6 +67,9 @@ Contains the list of payments for received goods and add new pay orders.
 [List of receipt markers](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-receipt-markers)
 It is a list of markers used for a certain types of sales.
 
+[List of inventory documents](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-receipt-markers)
+Contains the list of stocktaking documents.
+
 [Upload data to service](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service-(eng)) <br/>
 Functions of data uploading management to service.
 
