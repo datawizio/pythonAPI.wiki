@@ -73,6 +73,9 @@ Contains the list of stocktaking documents.
 [List of posting documents](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-posting-documents)
 Contains the list of posting documents.
 
+[List of write-offs](https://github.com/datawizio/pythonAPI/wiki/Rest-API-List-of-write-offs)
+Contains the list of write-offs.
+
 [Upload data to service](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service-(eng)) <br/>
 Functions of data uploading management to service.
 
