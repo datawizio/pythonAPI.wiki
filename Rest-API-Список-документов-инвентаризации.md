@@ -168,7 +168,8 @@
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
-{
+[
+       {
             "url": "http://api.datawiz.io/api/v1/stock-taking-documents/cb2084aa-4644-11e5-80d8-a01d4897e530/",
             "document_id": "cb2084aa-4644-11e5-80d8-a01d4897e530",
             "date": "2015-01-01T00:00:00",
@@ -184,7 +185,8 @@ Allow: GET, HEAD, OPTIONS
                     "fact_qty": "10.0000"
                 }
             ]
-        }
+        },
+        . . .
     ]
 }
 </code></pre><h5 id="-">Сообщение об ошибке:</h5>
