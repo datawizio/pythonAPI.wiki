@@ -220,7 +220,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
 <li><code>format = json | api</code> - аналог вищевказаних суфіксів </li>
 
 <h5 id="-">Дані запиту:</h5>
-<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ на отримання продукту. Важливі поля: <code>date</code>, <code>document_id</code>, <code>shop_id</code>, <code>products</code>, <code>product_id</code>, <code>qty</code>, <code>price</code>, <code>total_price</code>. Послідовність полів не принципова.</p>
+<p>У запиті передається JSON-об'єкт типу <em>словник (dictionary)</em>, який описує документ. Важливі поля: <code>date</code>, <code>document_id</code>, <code>shop_id</code>, <code>products</code>, <code>product_id</code>, <code>qty</code>, <code>price</code>, <code>total_price</code>. Послідовність полів не принципова.</p>
 <p>Приклад запиту на завантаження документу на переміщення товару: 
 <code>POST http://api.datawiz.io/api/v1/incoming-documents/.json</code> </p>
 <pre><code>{
