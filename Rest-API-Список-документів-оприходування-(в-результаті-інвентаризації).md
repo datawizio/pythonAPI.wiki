@@ -176,6 +176,7 @@ Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
 {
+      [
             "url": "http://api.datawiz.io/api/v1/incoming-documents/cb2084aa-4644-11e5-80d8-a01d4897e530/",
             "document_id": "cb2084aa-4644-11e5-80d8-a01d4897e530",
             "date": "2015-01-01T00:00:00",
@@ -192,7 +193,8 @@ Allow: GET, HEAD, OPTIONS
                     "total_price": "20.0000"
                 }
             ]
-        }
+        },
+        . . .
     ]
 }
 </code></pre><h5 id="-">Повідомлення про помилку:</h5>
