@@ -46,7 +46,7 @@
 <h3 id="342">34.2. Доступні команди</h3>
 <p>З ресурсом <code>/loss-types/</code> підтримуються наступні команди: 
 - <code>GET</code> - отримати одну сторінку колекції 
-- <code>POST</code> - додати новий бренд або список брендів
+- <code>POST</code> - додати новий тип списання
 - <code>OPTIONS</code> - мета-інформація по структурі об'єкта 
 - <code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </p>
 
@@ -114,7 +114,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="3422-post-loss-types-">34.2.2. <code>POST /loss-types/</code> - додати новий бренд</h4>
+<h4 id="3422-post-loss-types-">34.2.2. <code>POST /loss-types/</code> - додати новий тип списання</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/loss-types/?format=json</code> </p>
 <h5 id="_4">Суфікси:</h5>
 <ul>
@@ -128,8 +128,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li><code>Format = api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="_6">Дані запиту:</h5>
-<p>В запиті передається JSON-об'єкт, який описує бренд. Важливі два поля: <code>loss_type_id</code>, <code>name</code>. </p>
-<p>Приклад коректних запитів на додавання нового бренду: 
+<p>В запиті передається JSON-об'єкт, який описує тип списання. Важливі два поля: <code>loss_type_id</code>, <code>name</code>. </p>
+<p>Приклад коректних запитів на додавання нового типу списання: 
 <code>POST http://api.datawiz.io/api/v1/loss-types/.json</code>
 <pre><code>{
             "loss_type_id": "0fa9d963-62b9-11e5-81c6-001b21a1ef75",
