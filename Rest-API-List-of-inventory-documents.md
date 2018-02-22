@@ -369,18 +369,6 @@ Vary: Accept
                 "read_only": false,
                 "label": "Date"
             },
-            "api_updated": {
-                "type": "datetime",
-                "required": false,
-                "read_only": true,
-                "label": "Api updated"
-            },
-            "api_changed": {
-                "type": "boolean",
-                "required": false,
-                "read_only": false,
-                "label": "Api changed"
-            },
             "products": {
                 "type": "field",
                 "required": true,
