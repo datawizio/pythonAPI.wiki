@@ -208,7 +208,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="32-2-2">32.2.2 <code>POST /incoming-documents/</code> - додати інформацію по документу інвентаризації</h4>
+<h4 id="32-2-2">32.2.2 <code>POST /incoming-documents/</code> - додати інформацію по документу оприходування</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/incoming-documents/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
