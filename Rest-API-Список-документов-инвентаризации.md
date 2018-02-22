@@ -63,7 +63,7 @@
 </tr>
 <tr>
 <td><code>stuff_url</code></td>
-<td>рядок</td>
+<td>строка</td>
 <td style="text-align:center"></td>
 <td style="text-align:center">нет</td>
 <td style="text-align:center">да</td>
