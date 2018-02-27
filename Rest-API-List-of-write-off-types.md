@@ -1,6 +1,8 @@
 ## 33. Resource `/loss-types/` (List of write-off types, Collection)
 _List of write-off types_. With the help of `/loss-types/` resource one can get access to the list of write-off types and add new.
+
 ### 33.1. Write-off type structure
+
 #### 33.1.1. Write-off type object structure
 <table>
 <thead>
@@ -40,6 +42,7 @@ _List of write-off types_. With the help of `/loss-types/` resource one can get 
 </tr>
 </tbody>
 </table>
+
 ### 33.2. Available commands
 
 The following commands are used with the `/loss-types/` resource: 
