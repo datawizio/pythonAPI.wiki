@@ -195,7 +195,7 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 ```
 
-33.2.3. `OPTIONS /loss-types/` - meta information about an object structure
+#### 33.2.3. `OPTIONS /loss-types/` - meta information about an object structure
 
 The following JSON structure returns at this command:
 
