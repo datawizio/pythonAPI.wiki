@@ -1,5 +1,5 @@
-</code></pre><h2 id="32-incoming-documents">32. Ресурс <code>/incoming-documents/</code> (<em>Документ оприходування</em>, Колекція, Тільки для читання)</h2>
-<p><em>Документ оприходування</em>. За допомогою ресурсу <code>/incoming-documents/</code> можна отримати доступ до списку документів оприходування. А також додавати в довідник нові документи.</p>
+</code></pre><h2 id="32-incoming-documents">32. Ресурс <code>/incoming-documents/</code> (<em>Документ оприбуткування</em>, Колекція, Тільки для читання)</h2>
+<p><em>Документ оприбуткування</em>. За допомогою ресурсу <code>/incoming-documents/</code> можна отримати доступ до списку документів оприбуткування. А також додавати в довідник нові документи.</p>
 <h3 id="32-1-incoming-documents-">32. Структура об'єкта Incoming documents:</h3>
 <table>
 <thead>
@@ -208,7 +208,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="32-2-2">32.2.2 <code>POST /incoming-documents/</code> - додати інформацію по документу оприходування</h4>
+<h4 id="32-2-2">32.2.2 <code>POST /incoming-documents/</code> - додати інформацію по документу оприбуткування</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/incoming-documents/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
