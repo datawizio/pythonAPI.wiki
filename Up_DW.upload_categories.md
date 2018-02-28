@@ -10,6 +10,7 @@ _Відправляє на сервер інформацію про катего
                    'category_id': <category_id>,
                    'name': <name>,
                    'parent_id': <parent_id>,
+                   'hidden': <hidden>,
             }
             ...
         ]
@@ -18,7 +19,7 @@ _Відправляє на сервер інформацію про катего
 
 <p><b>Parameters:</b></p>
 <ul>
-<li><code>columns: list, default: ['category_id', 'name', 'parent_id']</code><p>Упорядкований список колонок таблиці в файлі *.csv.</p></li>
+<li><code>columns: list, default: ['category_id', 'name', 'parent_id', 'hidden']</code><p>Упорядкований список колонок таблиці в файлі *.csv.</p></li>
 <li><code>splitter: str, default: ";"</code><p>даних в файлі *.csv.</p></li>
 <li><code>skip_chunks: int, default: 0</code><p>Кількість блоків даних, які необхідно пропустити.</p></li>
 </ul>
