@@ -122,61 +122,61 @@
 <td><code>turnover</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Оборот категории по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Оборот категории</td>
 </tr>
 <tr>
 <td><code>qty</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Кол-во продаж категории по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Кол-во продаж категории</td>
 </tr>
 <tr>
 <td><code>profit</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Прибыль категории по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Прибыль категории</td>
 </tr>
 <tr>
 <td><code>sold_product_value</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Себестоимость проданных товаров категории по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Себестоимость проданных товаров категории</td>
 </tr>
 <tr>
 <td><code>receipts_qty</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Кол-во чеков, в которых встречается категория по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Кол-во чеков, в которых встречается категория</td>
 </tr>
 <tr>
 <td><code>avg_receipt</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Средний чек категории по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Средний чек категории</td>
 </tr>
 <tr>
 <td><code>stock_value</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Себестоимость товаров категории на остатке по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Себестоимость товаров категории на остатке</td>
 </tr>
 <tr>
 <td><code>turnover_rate</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Оборачиваемость ден. ед. категории по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Оборачиваемость ден. ед.</td>
 </tr>
 <tr>
 <td><code>availability_sale</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Доступность продаж категории по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Доступность продаж категории</td>
 </tr>
 <tr>
 <td><code>availability_stock</code></td>
 <td>число</td>
 <td>нет</td>
-<td style="text-align:left">Доступность остатков категории по выбранным магазинам за определенный период времени</td>
+<td style="text-align:left">Доступность остатков категории</td>
 </tr>
 </tbody>
 </table>
