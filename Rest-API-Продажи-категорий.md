@@ -182,7 +182,7 @@
 </table>
 
 <h3 id="31-2-">31.2. Пример работы с ресурсом</h3>
-<p>Команда: <code>POST http://api.datawiz.io/api/v1/get_categories_sale</code></p>
+<p>Команда: <code>POST http://api.datawiz.io/api/v1/get_categories_sale/</code></p>
 <h5 id="-">Суффиксы (аналог параметра <code>format</code>):</h5>
 <ul>
 <li><code>.json</code> - получить ответ с сервера в формате JSON </li>
