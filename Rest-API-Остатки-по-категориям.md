@@ -120,58 +120,59 @@ HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
-[
-  {
-    "date": "2018-01-01",
-    "category": 68498,
-    "name": "SNACKS",
-    "stock_qty": 38.00
-  },
-  {
-    "date": "2018-01-01",
-    "category": 65391,
-    "name": "GROCERY",
-    "stock_qty": 219.04
-  },
-  {
-    "date": "2018-01-02",
-    "category": 68498,
-    "name": "SNACKS",
-    "stock_qty": 34.34
-  },
-  {
-    "date": "2018-01-02",
-    "category": 65391,
-    "name": "GROCERY",
-    "stock_qty": 13.30
-  },
-  ...
-  {
-    "date": "2018-01-14",
-    "category": 68498,
-    "name": "SNACKS",
-    "stock_qty": 16.00
-  },
-  {
-    "date": "2018-01-14",
-    "category": 65391,
-    "availability_sale": 29.79,
-    "name": "GROCERY",
-    "stock_qty": 18.45
-  },
-  {
-    "date": "2018-01-15",
-    "category": 68498,
-    "name": "SNACKS",
-    "stock_qty": 18.34
-  },
-  {
-    "date": "2018-01-15",
-    "category": 65391,
-    "name": "GROCERY",
-    "stock_qty": 19.02
-  }
-]</code></pre>
+{
+  "result": [
+    {
+      "date": "2018-01-01",
+      "category": 68498,
+      "name": "SNACKS",
+      "stock_qty": 38
+    },
+    {
+      "date": "2018-01-01",
+      "category": 65391,
+      "name": "GROCERY",
+      "stock_qty": 219.04
+    },
+    {
+      "date": "2018-01-02",
+      "category": 68498,
+      "name": "SNACKS",
+      "stock_qty": 34.34
+    },
+    {
+      "date": "2018-01-02",
+      "category": 65391,
+      "name": "GROCERY",
+      "stock_qty": 13.3
+    },
+    {
+      "date": "2018-01-14",
+      "category": 68498,
+      "name": "SNACKS",
+      "stock_qty": 16
+    },
+    {
+      "date": "2018-01-14",
+      "category": 65391,
+      "availability_sale": 29.79,
+      "name": "GROCERY",
+      "stock_qty": 18.45
+    },
+    {
+      "date": "2018-01-15",
+      "category": 68498,
+      "name": "SNACKS",
+      "stock_qty": 18.34
+    },
+    {
+      "date": "2018-01-15",
+      "category": 65391,
+      "name": "GROCERY",
+      "stock_qty": 19.02
+    }
+  ]
+}</code></pre>
 <h5 id="-">Пример POST-параметров:</h5>
 <pre><code>{
   "categories": [68498],
@@ -186,11 +187,13 @@ HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
-[
-  {
-    "category": 68498,
-    "name": "SNACKS",
-    "date": "2018-01-01",
-    "stock_qty": 590.84
-  }
-]</code></pre>
+{
+  "result": [
+    {
+      "category": 68498,
+      "name": "SNACKS",
+      "date": "2018-01-01",
+      "stock_qty": 590.84
+    }
+  ]
+}</code></pre>
