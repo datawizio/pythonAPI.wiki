@@ -1,6 +1,6 @@
-</code></pre><h2 id="33-categories-stock">33. Ресурс <code>/categories-stock/ POST</code></h2>
+</code></pre><h2 id="33-categories-stock">34. Ресурс <code>/categories-stock/ POST</code></h2>
 <p><em>Остатки по категориям</em>. С помощью ресурса <code>/categories-stock/</code> можно получить данные по остаткам, отфильтровать по дате, магазинам и категориям.</p>
-<h3 id="33-1-categories-stock-">33.1. POST-параметры:</h3>
+<h3 id="33-1-categories-stock-">34.1. POST-параметры:</h3>
 <table>
 <thead>
 <tr>
@@ -56,7 +56,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="3112-products">33.1.2. Параметры ответа:</h3>
+<h3 id="3112-products">34.1.2. Параметры ответа:</h3>
 <table>
 <thead>
 <tr>
@@ -100,7 +100,7 @@
 </tbody>
 </table>
 
-<h3 id="31-2-">33.2. Пример работы с ресурсом</h3>
+<h3 id="31-2-">34.2. Пример работы с ресурсом</h3>
 <p>Команда: <code>POST http://api.datawiz.io/api/v1/categories-stock/</code></p>
 <h5 id="-">Суффиксы (аналог параметра <code>format</code>):</h5>
 <ul>
