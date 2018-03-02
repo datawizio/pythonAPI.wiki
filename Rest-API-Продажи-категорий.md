@@ -247,14 +247,14 @@ Allow: GET, HEAD, OPTIONS
     "turnover_rate": 18.14
   },
   {
-    "date": "2015-01-15",
+    "date": "2018-01-15",
     "category": 68498,
     "availability_sale": 34.13,
     "name": "SNACKS",
     "turnover_rate": 18.34
   },
   {
-    "date": "2015-01-15",
+    "date": "2018-01-15",
     "category": 65391,
     "availability_sale": 31.79,
     "name": "GROCERY",
