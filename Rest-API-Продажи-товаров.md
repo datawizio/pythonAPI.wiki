@@ -181,13 +181,13 @@ Allow: GET, HEAD, OPTIONS
   },
   ...
   {
-    "date": "2018-01-01",
+    "date": "2018-01-15",
     "product": 2364568,
     "name": "Sunflower San Sanych Sunflower Seeds Roasted 15g",
     "profit": 13.53
   },
   {
-    "date": "2018-01-01",
+    "date": "2018-01-15",
     "product": 2834578,
     "name": "Peanuts are moderately salty with the bacon 60g",
     "profit": 334.56
