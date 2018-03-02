@@ -202,78 +202,74 @@ HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
-[
-  {
-    "date": "2018-01-01",
-    "category": 68498,
-    "availability_sale": 37.79,
-    "name": "SNACKS",
-    "turnover_rate": 18.02
-  },
-  {
-    "date": "2018-01-01",
-    "category": 65391,
-    "availability_sale": 21.19,
-    "name": "GROCERY",
-    "turnover_rate": 19.03
-  },
-  {
-    "date": "2018-01-02",
-    "category": 68498,
-    "availability_sale": 27.76,
-    "name": "SNACKS",
-    "turnover_rate": 23.12
-  },
-  {
-    "date": "2018-01-02",
-    "category": 65391,
-    "availability_sale": 23.73,
-    "name": "GROCERY",
-    "turnover_rate": 21.43
-  },
-  ...
-  {
-    "date": "2018-01-14",
-    "category": 68498,
-    "availability_sale": 23.86,
-    "name": "SNACKS",
-    "turnover_rate": 16.45
-  },
-  {
-    "date": "2018-01-14",
-    "category": 65391,
-    "availability_sale": 29.79,
-    "name": "GROCERY",
-    "turnover_rate": 18.14
-  },
-  {
-    "date": "2018-01-15",
-    "category": 68498,
-    "availability_sale": 34.13,
-    "name": "SNACKS",
-    "turnover_rate": 18.34
-  },
-  {
-    "date": "2018-01-15",
-    "category": 65391,
-    "availability_sale": 31.79,
-    "name": "GROCERY",
-    "turnover_rate": 19.02
-  }
-]</code></pre>
-<h5 id="-">Пример POST-параметров:</h5>
-<pre><code>
 {
   "results": [
     {
-      "categories": [68498],
-      "shops": [674, 541],
-      "date_from": "2018-01-01",
-      "date_to": "2018-01-01",
-      "select": "turnover",
-      "per_shop": true
+      "date": "2018-01-01",
+      "category": 68498,
+      "availability_sale": 37.79,
+      "name": "SNACKS",
+      "turnover_rate": 18.02
+    },
+    {
+      "date": "2018-01-01",
+      "category": 65391,
+      "availability_sale": 21.19,
+      "name": "GROCERY",
+      "turnover_rate": 19.03
+    },
+    {
+      "date": "2018-01-02",
+      "category": 68498,
+      "availability_sale": 27.76,
+      "name": "SNACKS",
+      "turnover_rate": 23.12
+    },
+    {
+      "date": "2018-01-02",
+      "category": 65391,
+      "availability_sale": 23.73,
+      "name": "GROCERY",
+      "turnover_rate": 21.43
+    },
+    {
+      "date": "2018-01-14",
+      "category": 68498,
+      "availability_sale": 23.86,
+      "name": "SNACKS",
+      "turnover_rate": 16.45
+    },
+    {
+      "date": "2018-01-14",
+      "category": 65391,
+      "availability_sale": 29.79,
+      "name": "GROCERY",
+      "turnover_rate": 18.14
+    },
+    {
+      "date": "2018-01-15",
+      "category": 68498,
+      "availability_sale": 34.13,
+      "name": "SNACKS",
+      "turnover_rate": 18.34
+    },
+    {
+      "date": "2018-01-15",
+      "category": 65391,
+      "availability_sale": 31.79,
+      "name": "GROCERY",
+      "turnover_rate": 19.02
     }
   ]
+}</code></pre>
+<h5 id="-">Пример POST-параметров:</h5>
+<pre><code>{
+  "categories": [68498],
+  "shops": [674, 541],
+  "date_from": "2018-01-01",
+  "date_to": "2018-01-01",
+  "select": "turnover",
+  "per_shop": true
 }</code></pre>
 <h5 id="-">Ответ сервера:</h5>
 <pre><code>
