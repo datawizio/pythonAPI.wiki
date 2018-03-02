@@ -1,6 +1,6 @@
-</code></pre><h2 id="33-get_products_sale">31. Ресурс <code>/get_products_sale/</code></h2>
+</code></pre><h2 id="34-get_products_sale">34. Ресурс <code>/get_products_sale/</code></h2>
 <p><em>Продажи категорий</em>. С помощью ресурса <code>/get_products_sale/</code> можно получить данные по продажам товаров, сгруппировать результат по дням (неделям, месяцам) и отфильтровать по дате, магазинам и категориям.</p>
-<h3 id="33-1-get_categories_sale-">33.1. POST-параметры:</h3>
+<h3 id="34-1-get_categories_sale-">34.1. POST-параметры:</h3>
 <table>
 <thead>
 <tr>
@@ -77,7 +77,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="3112-products">31.1.2. Параметры ответа:</h3>
+<h3 id="3112-products">34.1.2. Параметры ответа:</h3>
 <table>
 <thead>
 <tr>
@@ -146,7 +146,7 @@
 </tbody>
 </table>
 
-<h3 id="31-2-">31.2. Пример работы с ресурсом</h3>
+<h3 id="31-2-">34.2. Пример работы с ресурсом</h3>
 <p>Команда: <code>POST http://api.datawiz.io/api/v1/get_products_sale/</code></p>
 <h5 id="-">Суффиксы (аналог параметра <code>format</code>):</h5>
 <ul>
