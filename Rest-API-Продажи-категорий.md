@@ -1,4 +1,4 @@
-</code></pre><h2 id="33-get_categories_sale">33. Ресурс <code>/get_categories_sale/</code></h2>
+</code></pre><h2 id="33-get_categories_sale">33. Ресурс <code>/get_categories_sale/ POST</code></h2>
 <p><em>Продажи категорий</em>. С помощью ресурса <code>/get_categories_sale/</code> можно получить данные по продажам категорий, сгруппировать результат по дням (неделям, месяцам) и отфильтровать по дате, магазинам и категориям.</p>
 <h3 id="33-1-get_categories_sale-">33.1. POST-параметры:</h3>
 <table>
