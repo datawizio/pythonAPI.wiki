@@ -262,13 +262,18 @@ Allow: GET, HEAD, OPTIONS
   }
 ]</code></pre>
 <h5 id="-">Пример POST-параметров:</h5>
-<pre><code>{
-  "categories": [68498],
-  "shops": [674, 541],
-  "date_from": "2018-01-01",
-  "date_to": "2018-01-01",
-  "select": "turnover",
-  "per_shop": true
+<pre><code>
+{
+  "results": [
+    {
+      "categories": [68498],
+      "shops": [674, 541],
+      "date_from": "2018-01-01",
+      "date_to": "2018-01-01",
+      "select": "turnover",
+      "per_shop": true
+    }
+  ]
 }</code></pre>
 <h5 id="-">Ответ сервера:</h5>
 <pre><code>
@@ -276,37 +281,39 @@ HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
-[
-  {
-    "category": 68498,
-    "shop": 674,
-    "name": "SNACKS",
-    "shop_name": "Shop #1",
-    "date": "2018-01-01",
-    "turnover": 590.84
-  },
-  {
-    "category": 68498,
-    "shop": 541,
-    "name": "ICE CREAM",
-    "shop_name": "Shop #2",
-    "date": "2018-01-01",
-    "turnover": 152.74
-  },
-  {
-    "category": 68498,
-    "shop": 674,
-    "name": "SNACKS",
-    "shop_name": "Shop #1",
-    "date": "2018-01-01",
-    "turnover": 608.95
-  },
-  {
-    "category": 68498,
-    "shop": 541,
-    "name": "ICE CREAM",
-    "shop_name": "Shop #2",
-    "date": "2018-01-01",
-    "turnover": 162.31
-  }
-]</code></pre>
+{
+  "results": [
+    {
+      "category": 68498,
+      "shop": 674,
+      "name": "SNACKS",
+      "shop_name": "Shop #1",
+      "date": "2018-01-01",
+      "turnover": 590.84
+    },
+    {
+      "category": 68498,
+      "shop": 541,
+      "name": "ICE CREAM",
+      "shop_name": "Shop #2",
+      "date": "2018-01-01",
+      "turnover": 152.74
+    },
+    {
+      "category": 68498,
+      "shop": 674,
+      "name": "SNACKS",
+      "shop_name": "Shop #1",
+      "date": "2018-01-01",
+      "turnover": 608.95
+    },
+    {
+      "category": 68498,
+      "shop": 541,
+      "name": "ICE CREAM",
+      "shop_name": "Shop #2",
+      "date": "2018-01-01",
+      "turnover": 162.31
+    }
+  ]
+}</code></pre>
