@@ -107,6 +107,18 @@
 <td style="text-align:left">Название категории, по которой осуществлялась выборка</td>
 </tr>
 <tr>
+<td><code>shop</code></td>
+<td>число</td>
+<td>нет</td>
+<td style="text-align:left">Идентификатор магазина, по которому осуществлялась выборка</td>
+</tr>
+<tr>
+<td><code>shop_name</code></td>
+<td>строка</td>
+<td>нет</td>
+<td style="text-align:left">Название магазина, по которому осуществлялась выборка</td>
+</tr>
+<tr>
 <td><code>turnover</code></td>
 <td>число</td>
 <td>нет</td>
