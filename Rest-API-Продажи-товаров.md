@@ -166,33 +166,34 @@ HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
-[
-  {
-    "date": "2018-01-01",
-    "product": 2837768,
-    "name": "Sunflower seeds Chumak Sunflower Seeds Roasted 150g",
-    "profit": 28.78
-  },
-  {
-    "date": "2018-01-01",
-    "product": 2867868,
-    "name": "Flint crackers wheat-rye with sour Cream and Herbs 130g",
-    "profit": 56.34
-  },
-  ...
-  {
-    "date": "2018-01-15",
-    "product": 2364568,
-    "name": "Sunflower San Sanych Sunflower Seeds Roasted 15g",
-    "profit": 13.53
-  },
-  {
-    "date": "2018-01-15",
-    "product": 2834578,
-    "name": "Peanuts are moderately salty with the bacon 60g",
-    "profit": 334.56
-  }
-]</code></pre>
+{
+  "results": [
+    {
+      "date": "2018-01-01",
+      "product": 2837768,
+      "name": "Sunflower seeds Chumak Sunflower Seeds Roasted 150g",
+      "profit": 28.78
+    },
+    {
+      "date": "2018-01-01",
+      "product": 2867868,
+      "name": "Flint crackers wheat-rye with sour Cream and Herbs 130g",
+      "profit": 56.34
+    },
+    {
+      "date": "2018-01-15",
+      "product": 2364568,
+      "name": "Sunflower San Sanych Sunflower Seeds Roasted 15g",
+      "profit": 13.53
+    },
+    {
+      "date": "2018-01-15",
+      "product": 2834578,
+      "name": "Peanuts are moderately salty with the bacon 60g",
+      "profit": 334.56
+    }
+  ]
+}</code></pre>
 <h5 id="-">Пример POST-параметров:</h5>
 <pre><code>{
   "products": [2345737],
@@ -207,12 +208,14 @@ HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
-[
-  {
-    "product": 2345737,
-    "name": "Sunflower seeds Chumak Sunflower Seeds Roasted 150g",
-    "date": "2018-01-01",
-    "turnover": 590.84,
-    "qty": 8.00
-  }
-]</code></pre>
+{
+  "results": [
+    {
+      "product": 2345737,
+      "name": "Sunflower seeds Chumak Sunflower Seeds Roasted 150g",
+      "date": "2018-01-01",
+      "turnover": 590.84,
+      "qty": 8
+    }
+  ]
+}</code></pre>
