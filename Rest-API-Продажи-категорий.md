@@ -16,7 +16,7 @@
 <td><code>format</code></td>
 <td>строка</td>
 <td>"json", "api"</td>
-<td>"api"</td>
+<td>"json"</td>
 <td style="text-align:center">Формат ответа сервера</td>
 </tr>
 <tr>
