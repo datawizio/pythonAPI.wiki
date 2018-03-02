@@ -1,4 +1,4 @@
-</code></pre><h2 id="34-get_products_sale">34. Ресурс <code>/get_products_sale/</code></h2>
+</code></pre><h2 id="34-get_products_sale">34. Ресурс <code>/get_products_sale/ POST</code></h2>
 <p><em>Продажи категорий</em>. С помощью ресурса <code>/get_products_sale/</code> можно получить данные по продажам товаров, сгруппировать результат по дням (неделям, месяцам) и отфильтровать по дате, магазинам и категориям.</p>
 <h3 id="34-1-get_categories_sale-">34.1. POST-параметры:</h3>
 <table>
