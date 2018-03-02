@@ -127,30 +127,31 @@ HTTP 200 OK
 Content-Type: application/json
 Vary: Accept
 Allow: GET, HEAD, OPTIONS
-[
-  {
-    "date": "2018-01-01",
-    "product": 68498,
-    "name": "STC Orelsky tin 700g",
-    "stock_qty": 38.00
-  },
-  {
-    "date": "2018-01-02",
-    "category": 68498,
-    "name": "STC Orelsky tin 700g",
-    "stock_qty": 34.34
-  },
-  ...
-  {
-    "date": "2018-01-14",
-    "category": 68498,
-    "name": "STC Orelsky tin 700g",
-    "stock_qty": 16.00
-  },
-  {
-    "date": "2018-01-15",
-    "category": 68498,
-    "name": "STC Orelsky tin 700g",
-    "stock_qty": 18.34
-  }
-]</code></pre>
+{
+  "result": [
+    {
+      "date": "2018-01-01",
+      "product": 68498,
+      "name": "STC Orelsky tin 700g",
+      "stock_qty": 38
+    },
+    {
+      "date": "2018-01-02",
+      "category": 68498,
+      "name": "STC Orelsky tin 700g",
+      "stock_qty": 34.34
+    },
+    {
+      "date": "2018-01-14",
+      "category": 68498,
+      "name": "STC Orelsky tin 700g",
+      "stock_qty": 16
+    },
+    {
+      "date": "2018-01-15",
+      "category": 68498,
+      "name": "STC Orelsky tin 700g",
+      "stock_qty": 18.34
+    }
+  ]
+}</code></pre>
