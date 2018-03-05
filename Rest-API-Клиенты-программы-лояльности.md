@@ -82,7 +82,7 @@
 <tr>
 <td><code>name</code></td>
 <td>строка</td>
-<td>да</td>
+<td>нет</td>
 <td style="text-align:left">Имя клиента программы лояльности</td>
 </tr>
 <tr>
@@ -95,7 +95,13 @@
 <td><code>number_visits</code></td>
 <td>число</td>
 <td>да</td>
-<td style="text-align:left">Общее кол-во посещений</td>
+<td style="text-align:left">Общее кол-во посещений клиента программы лояльности</td>
+</tr>
+<tr>
+<td><code>spend</code></td>
+<td>число</td>
+<td>да</td>
+<td style="text-align:left">Общий оборот клиента программы лояльности</td>
 </tr>
 <tr>
 <td><code>Магазин №1</code></td>
@@ -103,11 +109,13 @@
 <td>да</td>
 <td style="text-align:left">Оборот клиента программы лояльности по магазину "Магазин №1"</td>
 </tr>
+<tr>
 <td><code>Магазин №...</code></td>
 <td>число</td>
 <td>нет</td>
 <td style="text-align:left">Оборот клиента программы лояльности по магазину "Магазин №..."</td>
 </tr>
+<tr>
 <td><code>Магазин №N</code></td>
 <td>число</td>
 <td>нет</td>
