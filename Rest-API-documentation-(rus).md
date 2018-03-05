@@ -103,6 +103,9 @@
 [Динамика акций](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D0%BA%D0%B0-%D0%B0%D0%BA%D1%86%D0%B8%D0%B9)
 Содержит данные о динамике акций
 
+[Анализ корзин](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD)
+Содержит типичные корзины покупателей в торговой сети
+
 [Загрузка данных на сервис](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service-(rus)) <br/>
 Это функции для управления загрузкой данных на сервис.
 
