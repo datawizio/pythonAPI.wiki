@@ -38,9 +38,6 @@
 [Auth.generate_secret](https://github.com/datawizio/pythonAPI/wiki/Auth.generate_secret-(eng)) 
 Generates signature used to get access the API    
 
-[Auth.register_user](https://github.com/datawizio/pythonAPI/wiki/Auth.register_user-(eng)) 
-Register a new client   
- 
 ## Utils
 [DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs-(eng)) Returns pairs for categories and products, credibility and support for every pair.
 
