@@ -38,9 +38,6 @@
 [Auth.generate_secret](https://github.com/datawizio/pythonAPI/wiki/Auth.generate_secret(rus)) 
 Генерирует для указанного пользователя подпись для доступа до API    
 
-[Auth.register_user](https://github.com/datawizio/pythonAPI/wiki/Auth.register_user-(rus)) 
-Выполняет регистрацию нового пользователя    
-
 ## Utils
 [DW.get_pairs](https://github.com/datawizio/pythonAPI/wiki/DW.get_pairs-(rus)) Возвращает пары категорий и товаров, достоверность и поддержку каждой пары.
 
