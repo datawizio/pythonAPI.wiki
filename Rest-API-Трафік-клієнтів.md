@@ -25,20 +25,28 @@
 <td>url цього об'єкта</td>
 </tr>
 <tr>
-<td align="left"><code>loss_type_id</code></td>
+<td align="left"><code>traffic_id</code></td>
 <td align="left">рядок</td>
 <td></td>
 <td>так</td>
 <td>ні</td>
-<td>ідентифікатор типу списання</td>
+<td>ідентифікатор трафіку клієнтів</td>
 </tr>
 <tr>
-<td align="left"><code>name</code></td>
+<td align="left"><code>shop_id</code></td>
 <td align="left">рядок</td>
 <td></td>
+<td>так</td>
 <td>ні</td>
+<td>ідентифікатор магазину</td>
+</tr>
+<tr>
+<td align="left"><code>date</code></td>
+<td align="left">рядок</td>
+<td></td>
+<td>так</td>
 <td>ні</td>
-<td>назва типу списання</td>
+<td>дата та час відвідування магазину</td>
 </tr>
 </tbody>
 </table>
