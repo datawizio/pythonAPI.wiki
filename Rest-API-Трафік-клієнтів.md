@@ -101,20 +101,33 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "count": 1650,
+    "count": 3,
     "next": null,
-    "previous": "http://api.datawiz.io/api/v1/loss-types/?page=164",
+    "previous": null,
     "results": [
         {
-            "url": "http://api.datawiz.io/api/v1/loss-types/0fa9d963-62b9-11e5-81c6-001b21a1ef75/",
-            "loss_type_id": "0fa9d963-62b9-11e5-81c6-001b21a1ef75",
-            "name": "Списання №1"
+            "url": "https://api.datawiz.io/api/v1/people-traffic/123/",
+            "traffic_id": "123",
+            "shop_id": "157",
+            "shop_url": "https://api.datawiz.io/api/v1/shops/157/",
+            "date": "2018-04-11T01:00:00"
         },
         {
-            "url": "http://api.datawiz.io/api/v1/loss-types/61ff1de8-b8e0-11e3-b1b7-001b21a1ef75/",
-            "loss_type_id": "61ff1de8-b8e0-11e3-b1b7-001b21a1ef75",
-            "name": "Списання №2"
+            "url": "https://api.datawiz.io/api/v1/people-traffic/124/",
+            "traffic_id": "124",
+            "shop_id": "157",
+            "shop_url": "https://api.datawiz.io/api/v1/shops/157/",
+            "date": "2018-04-11T01:00:00"
+        },
+        {
+            "url": "https://api.datawiz.io/api/v1/people-traffic/125/",
+            "traffic_id": "125",
+            "shop_id": "157",
+            "shop_url": "https://api.datawiz.io/api/v1/shops/157/",
+            "date": "2018-04-11T01:00:00"
         }
+    ]
+}
 </code></pre>
 
 <h5 id="_3">Повідомлення про помилку:</h5>
@@ -129,8 +142,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="3422-post-loss-types-">34.2.2. <code>POST /loss-types/</code> - додати новий тип списання</h4>
-<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/loss-types/?format=json</code> </p>
+<h4 id="3522-post-loss-types-">35.2.2. <code>POST /people-traffic/</code> - додати новий трафік</h4>
+<p>Вид команди: <code>POST http://api.datawiz.io/api/v1/people-traffic/?format=json</code> </p>
 <h5 id="_4">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Взаємодіяти з сервером в форматі JSON </li>
@@ -143,13 +156,14 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li><code>Format = api</code> - взаємодіяти з сервером в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="_6">Дані запиту:</h5>
-<p>В запиті передається JSON-об'єкт, який описує тип списання. Важливі два поля: <code>loss_type_id</code>, <code>name</code>. </p>
-<p>Приклад коректних запитів на додавання нового типу списання: 
-<code>POST http://api.datawiz.io/api/v1/loss-types/.json</code>
+<p>В запиті передається JSON-об'єкт, який описує трафік. Важливі три поля: <code>traffic_id</code>, <code>shop_id</code>,<code>date</code>. </p>
+<p>Приклад коректних запитів на додавання нового трафіку: 
+<code>POST http://api.datawiz.io/api/v1/people-traffic/?format=json</code>
 <pre><code>{
-            "loss_type_id": "0fa9d963-62b9-11e5-81c6-001b21a1ef75",
-            "name": "Списання №9"
-} 
+    "traffic_id": "124",
+    "shop_id": "157",
+    "date": "2018-04-11T01:00:00"
+}
 </code></pre>
 
 
@@ -159,7 +173,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <pre><code>HTTP 201 CREATED 
 Content-Type: application / json 
 Vary: Accept 
-Location: http://api.datawiz.io/api/v1/loss-types/
+Location: http://api.datawiz.io/api/v1/people-traffic/
 Allow: GET, POST, HEAD, OPTIONS 
 {
 "created": 1,
@@ -168,35 +182,36 @@ Allow: GET, POST, HEAD, OPTIONS
 </code></pre>
 
 <h5 id="constraints">Обмеження (Constraints):</h5>
-<p>Не можна додати на сервер тип списання, якщо він вже існує з таким ідентифікатором <code>loss_type_id</code></p>
+<p>Не можна додати на сервер такий трафік, якщо він вже існує з таким ідентифікатором <code>traffic_id</code>, 
+ і магазином <code>shop_id</code></p>
 
 <h5 id="_8">Повідомлення про помилку:</h5>
 <p>У випадку виникнення помилки сервер повертає відповідь із відповідним статусом, а також повідомленням про помилку, записаним навпроти імені поля, з яким ця помилка пов'язана. Якщо помилка стосується не визначеного поля, а всього об'єкту, то повідомлення про помилку буде записано навпроти ключа <code>non_field_errors</code>. </p>
 <p>ПРИМІТКА. Кожне повідомлення про помилку являє собою * колекцію * (<em> масив </em>) рядків символів. </p>
-<p>Приклад відповіді сервера при виникненні помилки (поле <code>loss_type_id</code> передано порожнім): </p>
+<p>Приклад відповіді сервера при виникненні помилки (поле <code>traffic_id</code> передано порожнім): </p>
 <pre><code>HTTP 400 BAD REQUEST 
 Content-Type: application/json 
 Vary: Accept 
 Allow: GET, POST, HEAD, OPTIONS 
 {
-&nbsp;&nbsp;&nbsp;&nbsp; "loss_type_id": [
+&nbsp;&nbsp;&nbsp;&nbsp; "traffic_id": [
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; "This field is required." 
 &nbsp;&nbsp;&nbsp;&nbsp; ] 
 } 
 </code></pre>
 
-<h4 id="3423-options-reseipts-">34.2.3. <code>OPTIONS /loss-types/</code> - мета-інформація по структурі об'єкта</h4>
+<h4 id="3523-options-reseipts-">35.2.3. <code>OPTIONS /people-traffic/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
-<p><code>OPTIONS /api/v1/loss-types/</code> </p>
+<p><code>OPTIONS /api/v1/people-traffic/</code> </p>
 
 ````
 HTTP 200 OK
-Allow: GET, POST, DELETE, OPTIONS
+Allow: GET, PUT, PATCH, DELETE, OPTIONS
 Content-Type: application/json
 Vary: Accept
 
 {
-    "name": "Loss Type List",
+    "name": "People Traffic Instance",
     "description": "",
     "renders": [
         "application/json",
@@ -208,25 +223,36 @@ Vary: Accept
         "multipart/form-data"
     ],
     "actions": {
-        "POST": {
+        "PUT": {
             "url": {
                 "type": "string",
                 "required": false,
                 "read_only": true,
                 "label": "Url"
             },
-            "loss_type_id": {
+            "traffic_id": {
                 "type": "string",
                 "required": true,
                 "read_only": false,
-                "label": "Loss type id"
+                "label": "Traffic id"
             },
-            "name": {
-                "type": "string",
+            "shop_id": {
+                "type": "integer",
                 "required": true,
                 "read_only": false,
-                "label": "Name",
-                "max_length": 200
+                "label": "Shop id"
+            },
+            "shop_url": {
+                "type": "integer",
+                "required": false,
+                "read_only": true,
+                "label": "Shop url"
+            },
+            "date": {
+                "type": "datetime",
+                "required": true,
+                "read_only": false,
+                "label": "Date"
             }
         }
     }
