@@ -58,6 +58,7 @@
 
 [Up_DW.upload_loss_types](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_loss_types)
 Завантажує на сервер словник типів списань.
+
 [Up_DW.upload_people_traffic](https://github.com/datawizio/pythonAPI/wiki/Up_DW.upload_people_traffic)
 Завантажує на сервер трафік клієнтів.
 
