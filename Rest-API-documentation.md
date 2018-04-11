@@ -87,7 +87,7 @@
 Містить список типів списань
 
 [Трафік клієнтів](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A2%D1%80%D0%B0%D1%84%D1%96%D0%BA-%D0%BA%D0%BB%D1%96%D1%94%D0%BD%D1%82%D1%96%D0%B2)
-Містить трафік клієнтів
+Містить трафік клієнтів по магазинам
 
 [Завантаження даних на сервіс](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service) <br/>
 Це функції для управління завантаженням даних на сервіс.
