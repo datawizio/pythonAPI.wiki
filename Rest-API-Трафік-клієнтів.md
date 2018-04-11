@@ -27,7 +27,7 @@
 <tr>
 <td align="left"><code>traffic_id</code></td>
 <td align="left">рядок</td>
-<td></td>
+<td>100</td>
 <td>так</td>
 <td>ні</td>
 <td>ідентифікатор трафіку клієнтів</td>
@@ -35,7 +35,7 @@
 <tr>
 <td align="left"><code>shop_id</code></td>
 <td align="left">рядок</td>
-<td></td>
+<td>100</td>
 <td>так</td>
 <td>ні</td>
 <td>ідентифікатор магазину</td>
