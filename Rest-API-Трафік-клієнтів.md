@@ -1,9 +1,9 @@
-<h2 id="34-loss-types">34. Ресурс <code>/people-traffic/</code> (Трафік клієнтів, Колекція)</h2>
+<h2 id="35-people-traffic">35. Ресурс <code>/people-traffic/</code> (Трафік клієнтів, Колекція)</h2>
 <ul>
 <li>Трафік клієнтів. За допомогою ресурсу <code>/people-traffic/</code> можна отримати доступ до трафіку клієнтів в магазині, а також додавати новий трафік.</li>
 </ul>
-<h3 id="341">34.1. Структура трафіку клієнтів</h3>
-<h4 id="3411-loss-types">34.1.1. Структура об'єкта <em>Loss Type</em> (<code>people-traffic</code>):</h4>
+<h3 id="351">35.1. Структура трафіку клієнтів</h3>
+<h4 id="3511-people-traffic">35.1.1. Структура об'єкта <em>Loss Type</em> (<code>people-traffic</code>):</h4>
 <table>
 <thead>
 <tr>
@@ -51,7 +51,7 @@
 </tbody>
 </table>
 
-<h3 id="342">34.2. Доступні команди</h3>
+<h3 id="352">35.2. Доступні команди</h3>
 <p>З ресурсом <code>/people-traffic/</code> підтримуються наступні команди: 
 
 - <code>GET</code> - отримати одну сторінку колекції 
@@ -65,8 +65,8 @@
 - <code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </p>
 
 
-<h4 id="3421-get-loss-types-">34.2.1. <code>GET /loss-types/</code> - отримати одну сторінку колекції.</h4>
-<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/loss-types/</code> </p>
+<h4 id="3521-get-people-traffic-">35.2.1. <code>GET /loss-types/</code> - отримати одну сторінку колекції.</h4>
+<p>Вид команди: <code>GET http://api.datawiz.io/api/v1/people-traffic/</code> </p>
 <h5 id="">Суфікси:</h5>
 <ul>
 <li><code>.json</code> - Отримати відповідь з сервера в форматі JSON </li>
@@ -84,17 +84,17 @@
 <h5 id="_2">Відповідь з сервера:</h5>
 <p>Об'єкт "колекція" із чотирьох полів (<code>count</code>, <code>next</code>, <code>previous</code>, <code>results</code>). </p>
 <p>Приклад порожньої колекції, отриманої в результаті запиту: </p>
-<p><code>GET http://api.datawiz.io/api/v1/loss-types/?max_date=0000-00-00</code> </p>
+<p><code>GET http://api.datawiz.io/api/v1/people-traffic/</code> </p>
 <pre><code>{
-&nbsp;&nbsp;&nbsp;&nbsp; "count": 0, 
-&nbsp;&nbsp;&nbsp;&nbsp; "next": null, 
-&nbsp;&nbsp;&nbsp;&nbsp; "previous": null, 
-&nbsp;&nbsp;&nbsp;&nbsp; "results": [] 
-} 
+&nbsp;&nbsp;&nbsp;&nbsp; "count": 0,
+&nbsp;&nbsp;&nbsp;&nbsp; "next": null,
+&nbsp;&nbsp;&nbsp;&nbsp; "previous": null,
+&nbsp;&nbsp;&nbsp;&nbsp; "results": []
+}
 </code></pre>
 
 <p>Приклад колекції із 2-х елементів: 
-<code>GET http://api.datawiz.io/api/v1/loss-types/?format=json&amp;page_size=2</code>: </p>
+<code>GET http://api.datawiz.io/api/v1/people-traffic/?format=json&amp;page_size=2</code>: </p>
 <pre><code>HTTP 200 OK
 Allow: GET, POST, DELETE, OPTIONS
 Content-Type: application/json
