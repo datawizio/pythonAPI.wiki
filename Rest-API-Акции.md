@@ -1,6 +1,6 @@
-</code></pre><h2 id="33-categories-stock">38. Ресурс <code>/sales/ POST</code></h2>
+</code></pre><h2 id="38-categories-stock">38. Ресурс <code>/sales/ POST</code></h2>
 <p><em>Акции</em>. С помощью ресурса <code>/sales/</code> можно получить агрегированные данные по акциям, отфильтровать по дате, магазинам и т.д.</p>
-<h3 id="33-1-categories-stock-">38.1. POST-параметры:</h3>
+<h3 id="38-1-categories-stock-">38.1. POST-параметры:</h3>
 <table>
 <thead>
 <tr>
@@ -166,7 +166,7 @@
 </tbody>
 </table>
 
-<h3 id="31-2-">38.2. Пример работы с ресурсом</h3>
+<h3 id="38-2-">38.2. Пример работы с ресурсом</h3>
 <p>Команда: <code>POST http://api.datawiz.io/api/v1/sales/</code></p>
 <h5 id="-">Суффиксы (аналог параметра <code>format</code>):</h5>
 <ul>
