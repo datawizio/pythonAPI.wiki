@@ -34,9 +34,6 @@
 [Список остатков](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%BA%D0%BE%D0%B2)<br/>
 Это перечень остатков товаров магазинов сети клиента. С помощью которого можно получить доступ к списку остатков товаров. А также добавлять информацию об остатках.
 
-[Справочник контрагентов](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2) <br/>
-Это Справочник всех контрагентов, с которыми были или ведутся торговые отношения. 
-
 [Список поставщиков товара](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%89%D0%B8%D0%BA%D0%BE%D0%B2-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0) <br/>
 Это список всех поставщиков, с которыми были или ведутся торговые отношения. 
 
@@ -48,6 +45,9 @@
 
 [Список документов на перемещение товара](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0) <br/>
 Это документ с указанными деталями по поводу перемещения товара между складами и магазинами.
+
+[Справочник контрагентов](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%B8%D0%BA-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D0%BE%D0%B2) <br/>
+Это Справочник всех контрагентов, с которыми были или ведутся торговые отношения. 
 
 [Список категорийных менеджеров](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BA%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D0%B9%D0%BD%D1%8B%D1%85-%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%B5%D1%80%D0%BE%D0%B2) <br/>
 Это список категорийных менеджеров, которые работают в магазинах сети клиента.
