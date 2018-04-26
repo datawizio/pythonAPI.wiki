@@ -77,7 +77,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="3112-products">33.1.2. Параметры ответа:</h3>
+<h3 id="3312-products">33.1.2. Параметры ответа:</h3>
 <table>
 <thead>
 <tr>
@@ -181,7 +181,7 @@
 </tbody>
 </table>
 
-<h3 id="31-2-">33.2. Пример работы с ресурсом</h3>
+<h3 id="33-2-">33.2. Пример работы с ресурсом</h3>
 <p>Команда: <code>POST http://api.datawiz.io/api/v1/get_categories_sale/</code></p>
 <h5 id="-">Суффиксы (аналог параметра <code>format</code>):</h5>
 <ul>
