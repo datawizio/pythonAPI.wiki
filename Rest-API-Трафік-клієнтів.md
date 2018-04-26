@@ -1,9 +1,9 @@
-<h2 id="35-people-traffic">35. Ресурс <code>/people-traffic/</code> (Трафік клієнтів, Колекція)</h2>
+<h2 id="42-people-traffic">42. Ресурс <code>/people-traffic/</code> (Трафік клієнтів, Колекція)</h2>
 <ul>
 <li>Трафік клієнтів. За допомогою ресурсу <code>/people-traffic/</code> можна отримати доступ до трафіку клієнтів в магазині, а також додавати новий трафік.</li>
 </ul>
-<h3 id="351">35.1. Структура трафіку клієнтів</h3>
-<h4 id="3511-people-traffic">35.1.1. Структура об'єкта <em>Loss Type</em> (<code>people-traffic</code>):</h4>
+<h3 id="421">42.1. Структура трафіку клієнтів</h3>
+<h4 id="4211-people-traffic">42.1.1. Структура об'єкта <em>Loss Type</em> (<code>people-traffic</code>):</h4>
 <table>
 <thead>
 <tr>
@@ -51,7 +51,7 @@
 </tbody>
 </table>
 
-<h3 id="352">35.2. Доступні команди</h3>
+<h3 id="422">42.2. Доступні команди</h3>
 <p>З ресурсом <code>/people-traffic/</code> підтримуються наступні команди: 
 
 - <code>GET</code> - отримати одну сторінку колекції 
@@ -65,7 +65,7 @@
 - <code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді </p>
 
 
-<h4 id="3521-get-people-traffic-">35.2.1. <code>GET /loss-types/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="4221-get-people-traffic-">42.2.1. <code>GET /loss-types/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/people-traffic/</code> </p>
 <h5 id="">Суфікси:</h5>
 <ul>
@@ -142,7 +142,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 } 
 </code></pre>
 
-<h4 id="3522-post-loss-types-">35.2.2. <code>POST /people-traffic/</code> - додати новий трафік</h4>
+<h4 id="4222-post-loss-types-">42.2.2. <code>POST /people-traffic/</code> - додати новий трафік</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/people-traffic/?format=json</code> </p>
 <h5 id="_4">Суфікси:</h5>
 <ul>
@@ -200,7 +200,7 @@ Allow: GET, POST, HEAD, OPTIONS
 } 
 </code></pre>
 
-<h4 id="3523-options-reseipts-">35.2.3. <code>OPTIONS /people-traffic/</code> - мета-інформація по структурі об'єкта</h4>
+<h4 id="4223-options-reseipts-">42.2.3. <code>OPTIONS /people-traffic/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/people-traffic/</code> </p>
 
