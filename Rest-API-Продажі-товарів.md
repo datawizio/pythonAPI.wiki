@@ -4,7 +4,7 @@
 <table>
 <thead>
 <tr>
-<th>Назван поля</th>
+<th>Назва поля</th>
 <th>Тип поля</th>
 <th>Доступні значення</th>
 <th>Значення за замовчуванням</th>
@@ -17,7 +17,7 @@
 <td>рядок</td>
 <td>"json", "api"</td>
 <td>"json"</td>
-<td style="text-align:center">Формат відповіді серверу</td>
+<td style="text-align:center">Формат відповіді сервера</td>
 </tr>
 <tr>
 <td><code>products</code></td>
@@ -31,7 +31,7 @@
 <td>число, список</td>
 <td>-</td>
 <td>Всі категорії</td>
-<td style="text-align:center">Ідентифікатор чи список ідентифікаторів категорій, по яким здійснюється вибірка</td>
+<td style="text-align:center">Ідентифікатор чи список ідентифікаторів категорій, по яких здійснюється вибірка</td>
 </tr>
 <tr>
 <td><code>shops</code></td>
@@ -44,7 +44,7 @@
 <td><code>weekday</code></td>
 <td>число</td>
 <td>0, 1, 2, 3, 4, 5, 6</td>
-<td>Всі дни тижня</td>
+<td>Всі дні тижня</td>
 <td style="text-align:left">День тижня, по якому здійснюється вибірка (Понеділок - 0, Неділя - 6)</td>
 </tr>
 <tr>
@@ -150,8 +150,8 @@
 <p>Команда: <code>POST http://api.datawiz.io/api/v1/get_products_sale/</code></p>
 <h5 id="-">Суфікси (аналог параметру <code>format</code>):</h5>
 <ul>
-<li><code>.json</code> - отримати відповідь з серверу в форматі JSON </li>
-<li><code>.api</code> -  отримати відповідь з серверу в форматі HTML (тестова платформа) </li>
+<li><code>.json</code> - отримати відповідь з сервера в форматі JSON </li>
+<li><code>.api</code> -  отримати відповідь з сервера в форматі HTML (тестова платформа) </li>
 </ul>
 <h5 id="-">Приклад POST-параметрів:</h5>
 <pre><code>{
