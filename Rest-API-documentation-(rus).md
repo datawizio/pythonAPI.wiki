@@ -106,8 +106,8 @@
 [Анализ корзин](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD)
 Содержит типичные корзины покупателей в торговой сети
 
-[Трафик клиентов](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A2%D1%80%D0%B0%D1%84%D1%96%D0%BA-%D0%BA%D0%BB%D1%96%D1%94%D0%BD%D1%82%D1%96%D0%B2)
-Содержит трафик клиентов в магазине, а также добавлять новый трафик
+[Трафик клиентов](https://github.com/datawizio/pythonAPI/wiki/Rest-API-%D0%A2%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D0%BE%D0%B2)
+Содержит данные о трафике клиентов в магазине, а также добавлять новый трафик
 
 [Загрузка данных на сервис](https://github.com/datawizio/pythonAPI/wiki/Rest-API-Upload-to-service-(rus)) <br/>
 Это функции для управления загрузкой данных на сервис.
