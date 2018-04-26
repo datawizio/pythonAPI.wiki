@@ -1,6 +1,6 @@
-</code></pre><h2 id="33-loyalty-sales">36. Ресурс <code>/loyalty-sales/ POST</code></h2>
+</code></pre><h2 id="36-loyalty-sales">36. Ресурс <code>/loyalty-sales/ POST</code></h2>
 <p><em>Продажи программы лояльности</em>. С помощью ресурса <code>/loyalty-sales/</code> можно получить данные по продажам программы лояльности.</p>
-<h3 id="33-1-get_categories_sale-">36.1. POST-параметры:</h3>
+<h3 id="36-1-get_categories_sale-">36.1. POST-параметры:</h3>
 <table>
 <thead>
 <tr>
@@ -42,7 +42,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="3112-products">36.1.2. Параметры ответа:</h3>
+<h3 id="3612-products">36.1.2. Параметры ответа:</h3>
 <table>
 <thead>
 <tr>
@@ -98,7 +98,7 @@
 </tbody>
 </table>
 
-<h3 id="31-2-">36.2. Пример работы с ресурсом</h3>
+<h3 id="36-2-">36.2. Пример работы с ресурсом</h3>
 <p>Команда: <code>POST http://api.datawiz.io/api/v1/loyalty-sales/</code></p>
 <h5 id="-">Суффиксы (аналог параметра <code>format</code>):</h5>
 <ul>
