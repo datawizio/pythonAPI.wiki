@@ -77,7 +77,7 @@
 <td><code>cardno</code></td>
 <td>строка</td>
 <td>нет</td>
-<td style="text-align:left">Номер карты клиента программа лояльности</td>
+<td style="text-align:left">Номер карты клиента программы лояльности</td>
 </tr>
 <tr>
 <td><code>name</code></td>
