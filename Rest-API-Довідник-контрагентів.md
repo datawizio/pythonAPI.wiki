@@ -1,6 +1,6 @@
-</code></pre><h2 id="19-contractors">19. Ресурс <code>/contractors/</code> (<em>Контрагенти</em>, Колекція, Тільки для читання)</h2>
+</code></pre><h2 id="23-contractors">23. Ресурс <code>/contractors/</code> (<em>Контрагенти</em>, Колекція, Тільки для читання)</h2>
 <p><em>Контрагенти</em> - це список всіх Контрагентів, з якими були чи ведуться торгові відносини. З допомогою ресурсу <code>/contractors/</code> можна отримати доступ до списку контрагентів. А також додавати в довідник нових контрагентів</p>
-<h3 id="19-1-contractors">19.1. Структура об'єкта Сontractors:</h3>
+<h3 id="23-1-contractors">23.1. Структура об'єкта Сontractors:</h3>
 <table>
 <thead>
 <tr>
@@ -47,7 +47,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="19-2-">19.2. Доступні команди</h3>
+<h3 id="23-2-">23.2. Доступні команди</h3>
 <p>Для управління ресурсом <code>/contractors/</code> підтримуються наступні команди: </p>
 <ul>
 <li><code>GET</code> - отримати одну сторінку колекції </li>
@@ -55,7 +55,7 @@
 <li><code>OPTIONS</code> - мета-інформація по структурі об'єкта </li>
 <li><code>HEAD</code> - аналог <code>GET</code>, але повертається тільки заголовок відповіді</li>
 </ul>
-<h4 id="19-2-1-get-contractors">19.2.1. <code>GET /contractors/</code> - отримати одну сторінку колекції.</h4>
+<h4 id="23-2-1-get-contractors">23.2.1. <code>GET /contractors/</code> - отримати одну сторінку колекції.</h4>
 <p>Вид команди: <code>GET http://api.datawiz.io/api/v1/contractors/</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -120,7 +120,7 @@ Allow: GET, HEAD, OPTIONS, PATCH
      &quot;detail&quot;: &quot;Not found&quot; 
 }
 </code></pre>
-<h4 id="19-2-2">19.2.2 <code>POST /contractors/</code> - додати інформацію по контрагентах</h4>
+<h4 id="23-2-2">23.2.2 <code>POST /contractors/</code> - додати інформацію по контрагентах</h4>
 <p>Вид команди: <code>POST http://api.datawiz.io/api/v1/contractors/?format=json</code></p>
 <h5 id="-">Суфікси:</h5>
 <ul>
@@ -174,7 +174,7 @@ Allow: GET, POST, HEAD, OPTIONS
 }
 </code></pre>
 
-</code></pre><h4 id="19-2-3-options-purchase-documents">19.2.3. <code>OPTIONS /contractors/</code> - мета-інформація по структурі об'єкта</h4>
+</code></pre><h4 id="23-2-3-options-purchase-documents">23.2.3. <code>OPTIONS /contractors/</code> - мета-інформація по структурі об'єкта</h4>
 <p>При виконанні даної команди повертається така JSON-структура: </p>
 <p><code>OPTIONS /api/v1/contractors/</code> </p>
 <pre><code>HTTP 200 OK
