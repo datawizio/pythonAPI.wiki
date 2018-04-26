@@ -1,6 +1,6 @@
-</code></pre><h2 id="33-categories-stock">41. Ресурс <code>/pairs/ POST</code></h2>
+</code></pre><h2 id="41-categories-stock">41. Ресурс <code>/pairs/ POST</code></h2>
 <p><em>Анализ корзин</em>. С помощью ресурса <code>/pairs/</code> можно определить типичные корзины покупателей в торговой сети в разное время, разной стоимости и размера.</p>
-<h3 id="33-1-categories-stock-">41.1. POST-параметры:</h3>
+<h3 id="41-1-categories-stock-">41.1. POST-параметры:</h3>
 <table>
 <thead>
 <tr>
@@ -98,7 +98,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="3112-products">41.1.2. Параметры ответа:</h3>
+<h3 id="4112-products">41.1.2. Параметры ответа:</h3>
 <table>
 <thead>
 <tr>
@@ -192,7 +192,7 @@
 </tbody>
 </table>
 
-<h3 id="31-2-">41.2. Пример работы с ресурсом</h3>
+<h3 id="41-2-">41.2. Пример работы с ресурсом</h3>
 <p>Команда: <code>POST http://api.datawiz.io/api/v1/pairs/</code></p>
 <h5 id="-">Суффиксы (аналог параметра <code>format</code>):</h5>
 <ul>
