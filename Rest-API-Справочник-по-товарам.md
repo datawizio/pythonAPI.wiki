@@ -62,6 +62,22 @@
 <td style="text-align:left">url категории товара</td>
 </tr>
 <tr>
+<td><code>brand_id</code></td>
+<td>строка</td>
+<td style="text-align:center">50</td>
+<td style="text-align:center">да</td>
+<td>нет</td>
+<td style="text-align:left">идентификатор бренда. Должен соответствовать <code>brand_id</code> из <em>Список брендов</em> (см.п.26)</td>
+</tr>
+<tr>
+<td><code>brand_url</code></td>
+<td>URL</td>
+<td style="text-align:center"></td>
+<td style="text-align:center">нет</td>
+<td>да</td>
+<td style="text-align:left">url бренда</td>
+</tr>
+<tr>
 <td><code>unit_id</code></td>
 <td>строка</td>
 <td style="text-align:center">50</td>
