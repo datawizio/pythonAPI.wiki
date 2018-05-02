@@ -157,6 +157,8 @@ Allow: GET, POST, HEAD, OPTIONS
             &quot;name&quot;: &quot;\&quot;La Festa\&quot; Капучино GV 12,5*10*8шт (нап/раств) (сливки&quot;, 
             &quot;category_id&quot;: &quot;2&quot;, 
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
+&quot;unit_id&quot;: &quot;2&quot;, 
+            &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
             &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;}
