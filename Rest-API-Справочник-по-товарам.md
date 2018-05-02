@@ -65,7 +65,7 @@
 <td><code>brand_id</code></td>
 <td>строка</td>
 <td style="text-align:center">50</td>
-<td style="text-align:center">да</td>
+<td style="text-align:center">нет</td>
 <td>нет</td>
 <td style="text-align:left">идентификатор бренда. Должен соответствовать <code>brand_id</code> из <em>Список брендов</em> (см.п.26)</td>
 </tr>
