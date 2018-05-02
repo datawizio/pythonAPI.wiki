@@ -157,8 +157,8 @@ Allow: GET, POST, HEAD, OPTIONS
             &quot;name&quot;: &quot;\&quot;La Festa\&quot; Капучино GV 12,5*10*8шт (нап/раств) (сливки&quot;, 
             &quot;category_id&quot;: &quot;2&quot;, 
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
-&quot;unit_id&quot;: &quot;2&quot;, 
-            &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
+            &quot;brand_id&quot;: &quot;132&quot;, 
+            &quot;brand_url&quot;: &quot;http://api.datawiz.io/api/v1/brands/132/&quot;
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
             &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;}
@@ -170,6 +170,8 @@ Allow: GET, POST, HEAD, OPTIONS
             &quot;name&quot;: &quot;\&quot;La Festa\&quot; Капучино GV 12,5х10х8шт (нап/раств) орех&quot; 
             &quot;category_id&quot;: &quot;2&quot;, 
             &quot;category_url&quot;: &quot;http://api.datawiz.io/api/v1/categories/2/&quot;, 
+            &quot;brand_id&quot;: &quot;432&quot;, 
+            &quot;brand_url&quot;: &quot;http://api.datawiz.io/api/v1/brands/432/&quot;
             &quot;unit_id&quot;: &quot;2&quot;, 
             &quot;unit_url&quot;: &quot;http://api.datawiz.io/api/v1/units/2/&quot;
             &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;2 inch&quot;}
@@ -199,7 +201,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <li>`format=api - взаимодействовать с сервером в формате HTML (тестовая площадка) </li>
 </ul>
 <h5 id="-">Данные запроса:</h5>
-<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает новый товар. Важны все поля: <code>product_id</code>, <code>category_id</code>, <code>name</code>, <code>unit_id</code>. Поле <code>unit_id</code> может принимать значение null. Порядок следования полей не принципиален.</p>
+<p>В запросе передается JSON-объект типа <em>словарь (dictionary)</em>, который описывает новый товар. Важны все поля: <code>product_id</code>, <code>category_id</code>, <code>name</code>, <code>unit_id</code>, <code>brand_id</code>. Поля <code>unit_id</code>, <code>brand_id</code> могут принимать значение null. Порядок следования полей не принципиален.</p>
 <p>Пример запроса на добавление нового товара в <em>Справочник по товарам</em>: 
 <code>POST http://api.datawiz.io/api/v1/products/.json</code> </p>
 <pre><code>{
@@ -208,6 +210,7 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
      &quot;name&quot;: &quot;New Product&quot;,
      &quot;category_id&quot;: &quot;232&quot;,
      &quot;unit_id&quot;: &quot;2&quot;
+     &quot;brand_id&quot;: &quot;45&quot;
      &quot;markers&quot;: {&quot;power&quot;: &quot;50W&quot;}
 }
 </code></pre><h5 id="-">Ответ сервера:</h5>
@@ -228,6 +231,7 @@ Allow: GET, POST, HEAD, OPTIONS
 <li>Если объект с идентификатором <code>product_id</code> уже существует на сервере, то указанный запрос заменит объект на сервере (replace) без предупреждения.</li>
 <li>Нельзя добавить на сервер объект, если не существует категории с указанным идентификатором <code>category_id</code></li>
 <li>Нельзя добавить на сервер объект, если не существует единицы измерения с указанным идентификатором <code>unit_id</code></li>
+<li>Нельзя добавить на сервер объект, если не существует бренда с указанным идентификатором <code>brand_id</code></li>
 <li>Поле <code>name</code> не может быть пустым.</li>
 </ul>
 <h5 id="-">Сообщение об ошибке:</h5>
@@ -265,6 +269,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;barcode&quot;: &quot;null&quot;, 
         &quot;name&quot;: &quot;Батон обычный&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
+        &quot;brand_id&quot;: &quot;46&quot;,
         &quot;unit_id&quot;: &quot;2&quot;
         &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;6 inch&quot;}
     },
@@ -273,6 +278,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;barcode&quot;: &quot;null&quot;, 
         &quot;name&quot;: &quot;Молоко 3.2%&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
+        &quot;brand_id&quot;: &quot;null&quot;,
         &quot;unit_id&quot;: &quot;2&quot;
         &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;1 inch&quot;}
     },
@@ -281,6 +287,7 @@ Allow: GET, POST, HEAD, OPTIONS
         &quot;barcode&quot;: &quot;null&quot;, 
         &quot;name&quot;: &quot;Хлеб 1сорт&quot;, 
         &quot;category_id&quot;: &quot;2&quot;, 
+        &quot;brand_id&quot;: &quot;123&quot;
         &quot;unit_id&quot;: &quot;2&quot;
         &quot;markers&quot;: {&quot;color&quot;: &quot;red&quot;,  &quot;size&quot;:&quot;4 inch&quot;}
     }
