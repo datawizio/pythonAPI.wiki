@@ -14,7 +14,7 @@
 </thead>
 <tbody>
 <tr>
-<td><code>supplier_id</code></td>
+<td><code>contractor_id</code></td>
 <td>строка</td>
 <td style="text-align:center">100</td>
 <td style="text-align:center">да</td>
