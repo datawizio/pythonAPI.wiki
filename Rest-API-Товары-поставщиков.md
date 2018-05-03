@@ -56,6 +56,22 @@
 <td>нет</td>
 <td>отсрочка</td>
 </tr>
+<tr>
+<td align="left"><code>date_from</code></td>
+<td align="left">строка</td>
+<td></td>
+<td>нет</td>
+<td>нет</td>
+<td>Дата начала поставки</td>
+</tr>
+<tr>
+<td align="left"><code>date_to</code></td>
+<td align="left">строка</td>
+<td></td>
+<td>нет</td>
+<td>нет</td>
+<td>Дата окончания поставки</td>
+</tr>
 </tbody>
 </table>
 
