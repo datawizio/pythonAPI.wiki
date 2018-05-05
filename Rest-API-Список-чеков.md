@@ -196,7 +196,7 @@
 <td><code>original_price</code></td>
 <td align="left">число</td>
 <td></td>
-<td>нет</td>
+<td>да</td>
 <td align="left">нет</td>
 <td>себестоимость позиции</td>
 </tr>
