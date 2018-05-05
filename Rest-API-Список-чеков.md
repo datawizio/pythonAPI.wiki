@@ -193,6 +193,14 @@
 <td>реальная цена позиции (если это поле отсутствует, или <code>price</code>*<code>qty</code> &lt;&gt; <code>total_price</code>, то вычисляется, как <code>total_price</code>/<code>qty</code>)</td>
 </tr>
 <tr>
+<td><code>original_price</code></td>
+<td align="left">число</td>
+<td></td>
+<td>нет</td>
+<td align="left">нет</td>
+<td>себестоимость позиции</td>
+</tr>
+<tr>
 <td><code>qty</code></td>
 <td align="left">число</td>
 <td></td>
