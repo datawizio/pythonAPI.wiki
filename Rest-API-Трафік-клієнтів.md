@@ -261,6 +261,12 @@ Vary: Accept
                 "required": true,
                 "read_only": false,
                 "label": "Date"
+            },
+            "qty": {
+                "type": "integer",
+                "required": true,
+                "read_only": false,
+                "label": "Qty"
             }
         }
     }
