@@ -118,21 +118,25 @@ Vary: Accept
             "traffic_id": "123",
             "shop_id": "157",
             "shop_url": "https://api.datawiz.io/api/v1/shops/157/",
-            "date": "2018-04-11T01:00:00"
+            "date": "2018-04-11T01:00:00",
+            "qty": 10
+
         },
         {
             "url": "https://api.datawiz.io/api/v1/people-traffic/124/",
             "traffic_id": "124",
             "shop_id": "157",
             "shop_url": "https://api.datawiz.io/api/v1/shops/157/",
-            "date": "2018-04-11T01:00:00"
+            "date": "2018-04-11T01:00:00",
+            "qty": 10
         },
         {
             "url": "https://api.datawiz.io/api/v1/people-traffic/125/",
             "traffic_id": "125",
             "shop_id": "157",
             "shop_url": "https://api.datawiz.io/api/v1/shops/157/",
-            "date": "2018-04-11T01:00:00"
+            "date": "2018-04-11T01:00:00",
+            "qty": 10
         }
     ]
 }
@@ -170,7 +174,8 @@ Allow: GET, PUT, DELETE, HEAD, OPTIONS, PATCH
 <pre><code>{
     "traffic_id": "124",
     "shop_id": "157",
-    "date": "2018-04-11T01:00:00"
+    "date": "2018-04-11T01:00:00",
+    "qty": 10
 }
 </code></pre>
 
