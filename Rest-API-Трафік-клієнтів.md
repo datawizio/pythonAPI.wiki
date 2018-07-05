@@ -48,6 +48,14 @@
 <td>ні</td>
 <td>дата та час відвідування магазину</td>
 </tr>
+<tr>
+<td align="left"><code>qty</code></td>
+<td align="left">число</td>
+<td></td>
+<td>так</td>
+<td>ні</td>
+<td>кількість відвудувачів</td>
+</tr>
 </tbody>
 </table>
 
